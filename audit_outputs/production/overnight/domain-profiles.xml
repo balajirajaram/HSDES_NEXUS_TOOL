@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="5" failures="0" skipped="0" tests="5" time="3.372" timestamp="2026-11-25T11:45:50.260251+05:30" hostname="soc-5CG52405C2"><testcase classname="" name="tests.test_router_analyze_integration" time="0.000"><error message="collection failure">tests\test_router_analyze_integration.py:7: in &lt;module&gt;
+    from app import analyzer
+app\analyzer.py:26: in &lt;module&gt;
+    from .hsdes_client import HSDESClient
+app\hsdes_client.py:925: in &lt;module&gt;
+    hsdes = HSDESClient()
+            ^^^^^^^^^^^^^
+app\hsdes_client.py:101: in __init__
+    self._tls_settings = build_tls_settings(
+app\tls_security.py:77: in build_tls_settings
+    path, context = _load_ca_context(ca_bundle, base_dir)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\tls_security.py:56: in _load_ca_context
+    raise TLSConfigurationError("TLS_TRUST_NOT_CONFIGURED")
+E   app.tls_security.TLSConfigurationError: TLS_TRUST_NOT_CONFIGURED</error></testcase><testcase classname="" name="tests.test_actor_identity" time="0.000"><error message="collection failure">tests\test_actor_identity.py:7: in &lt;module&gt;
+    from app import main
+app\main.py:30: in &lt;module&gt;
+    from .analyzer import analyze, extract_ownership, kb, update_hsd_report
+app\analyzer.py:26: in &lt;module&gt;
+    from .hsdes_client import HSDESClient
+app\hsdes_client.py:925: in &lt;module&gt;
+    hsdes = HSDESClient()
+            ^^^^^^^^^^^^^
+app\hsdes_client.py:101: in __init__
+    self._tls_settings = build_tls_settings(
+app\tls_security.py:77: in build_tls_settings
+    path, context = _load_ca_context(ca_bundle, base_dir)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\tls_security.py:56: in _load_ca_context
+    raise TLSConfigurationError("TLS_TRUST_NOT_CONFIGURED")
+E   app.tls_security.TLSConfigurationError: TLS_TRUST_NOT_CONFIGURED</error></testcase><testcase classname="" name="tests.test_mcp_routing" time="0.000"><error message="collection failure">tests\test_mcp_routing.py:22: in &lt;module&gt;
+    from app import analyzer as A  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\analyzer.py:26: in &lt;module&gt;
+    from .hsdes_client import HSDESClient
+app\hsdes_client.py:925: in &lt;module&gt;
+    hsdes = HSDESClient()
+            ^^^^^^^^^^^^^
+app\hsdes_client.py:101: in __init__
+    self._tls_settings = build_tls_settings(
+app\tls_security.py:77: in build_tls_settings
+    path, context = _load_ca_context(ca_bundle, base_dir)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\tls_security.py:56: in _load_ca_context
+    raise TLSConfigurationError("TLS_TRUST_NOT_CONFIGURED")
+E   app.tls_security.TLSConfigurationError: TLS_TRUST_NOT_CONFIGURED</error></testcase><testcase classname="" name="tests.test_bulk_learning_api" time="0.000"><error message="collection failure">tests\test_bulk_learning_api.py:8: in &lt;module&gt;
+    from app import main
+app\main.py:30: in &lt;module&gt;
+    from .analyzer import analyze, extract_ownership, kb, update_hsd_report
+app\analyzer.py:26: in &lt;module&gt;
+    from .hsdes_client import HSDESClient
+app\hsdes_client.py:925: in &lt;module&gt;
+    hsdes = HSDESClient()
+            ^^^^^^^^^^^^^
+app\hsdes_client.py:101: in __init__
+    self._tls_settings = build_tls_settings(
+app\tls_security.py:77: in build_tls_settings
+    path, context = _load_ca_context(ca_bundle, base_dir)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\tls_security.py:56: in _load_ca_context
+    raise TLSConfigurationError("TLS_TRUST_NOT_CONFIGURED")
+E   app.tls_security.TLSConfigurationError: TLS_TRUST_NOT_CONFIGURED</error></testcase><testcase classname="" name="tests.test_batch1_query_contract" time="0.000"><error message="collection failure">tests\test_batch1_query_contract.py:11: in &lt;module&gt;
+    from app.hsdes_client import HSDESClient
+app\hsdes_client.py:925: in &lt;module&gt;
+    hsdes = HSDESClient()
+            ^^^^^^^^^^^^^
+app\hsdes_client.py:101: in __init__
+    self._tls_settings = build_tls_settings(
+app\tls_security.py:77: in build_tls_settings
+    path, context = _load_ca_context(ca_bundle, base_dir)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\tls_security.py:56: in _load_ca_context
+    raise TLSConfigurationError("TLS_TRUST_NOT_CONFIGURED")
+E   app.tls_security.TLSConfigurationError: TLS_TRUST_NOT_CONFIGURED</error></testcase></testsuite></testsuites>

@@ -1,0 +1,60 @@
+{
+    "content-type": "application/json",
+    "size": 25780,
+    "version": 1,
+    "nga_execution": {
+        "CleanupPath": null,
+        "FailureId": null,
+        "Goal": null,
+        "IterationCount": null,
+        "ProjectName": "nga_xpiv_gnr",
+        "RetryCount": null,
+        "RetryInProgress": null,
+        "StageName": null,
+        "StationName": null,
+        "StepId": null,
+        "SystemName": null,
+        "SystemRole": null,
+        "TestRunId": null,
+        "TestRunPathRelative": null,
+        "ValidationLogPath": null,
+        "WebdavUrl": null,
+        "WebdavValLogUrl": null,
+        "failures": null,
+        "base_url": "https://nga.laas.icloud.intel.com",
+        "lab_automation_solution": "NGA",
+        "user_specified_failure_id": null
+    },
+    "host_info": {
+        "hostname": "RG32OD1010N0401"
+    },
+    "user_inputs": {
+        "idsid": "unknown",
+        "idsid_verified": false,
+        "idsid_timeout": true,
+        "sighting": "unknown",
+        "sighting_verified": false,
+        "debug_notes": ""
+    },
+    "pysv_config": {
+        "ini": {
+            "baseaccess": {
+                "access": "ipc",
+                "project": "graniterapids"
+            }
+        },
+        "graniterapids": {
+            "peer_discoveries_pch": "None",
+            "stepping": "auto",
+            "ipc_config": "Auto",
+            "pcudata_io_patch_option": "Auto",
+            "pcudata_compute_patch_option": "Auto",
+            "visa_component": "No",
+            "oobmsm_access_mode": "tap",
+            "oobmsm_reg_portid": "0x82",
+            "tap2sb_tap": "IO.*_V1_IOW_GLBW_IDFTTOP_TAP2IOSFSB0",
+            "oobmsm_instance_id": "gpsb_0"
+        }
+    },
+    "sha256": "ef652f82f7f4a706714589377c89cfc9e8cf8d56c4c467d53d50262ee900315b"
+}

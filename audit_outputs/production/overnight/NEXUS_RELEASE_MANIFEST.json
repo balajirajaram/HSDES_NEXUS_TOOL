@@ -1,0 +1,17 @@
+﻿{
+    "version":  "1.0.0-rc.4",
+    "commit":  "6cd6f7168500c02ba0033719683ebcbca23b8b46",
+    "base":  "a3c053dcd5f1b6e0f03a18fb1cf0f2113b51098e",
+    "tree":  "a2a8027da666352bdfd57e65cf256994071e6ca9",
+    "tracked":  599,
+    "source_sha256":  "875ced1bce0d6ca2f8bbe149676d89870c14adcaa61f3a93ec6806dbce0b18f6",
+    "configuration_sha256":  "0749e589ab136e0b44f4c396ca58b52d5552755d3a6160e0873b70fb85c35745",
+    "configuration_scope":  "preflight fingerprint over version, commit, flag defaults and dependency hashes (not the canary runtime fingerprint)",
+    "tree_state":  "CLEAN",
+    "required":  142,
+    "verdict":  "IMPLEMENTATION_INCOMPLETE_INTERNAL_GAPS",
+    "production_validation":  "NOT_STARTED",
+    "scanner":  "6cd6f71/scan.json",
+    "sbom":  "6cd6f71/sbom.json",
+    "test_evidence":  "6cd6f71/; fixture_trace.csv, NEXUS_CORE_RCA_FALSE_ATTRIBUTIONS.csv, Golden and clean regression receipts"
+}

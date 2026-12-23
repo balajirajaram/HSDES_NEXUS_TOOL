@@ -1,0 +1,11 @@
+{
+  "before": 137,
+  "TOTAL_REQUIRED_CAPABILITIES": 142,
+  "required_status_counts": {
+    "IMPLEMENTED_NOT_QUALIFIED": 98,
+    "INTEGRATED_VALIDATION_FAILED": 6,
+    "NOT_CONFIGURED": 8,
+    "ACCESS_BLOCKED": 25,
+    "DEPENDENCY_BLOCKED": 5
+  }
+}

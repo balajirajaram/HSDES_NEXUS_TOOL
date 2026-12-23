@@ -1,0 +1,31 @@
+hsd_id,platform,owning_ip,failure_mechanism,verdict,confidence,raw_confidence,ceiling_applied,contradictions_found,evidence_completeness_pct,report_path,needs_human_review,status,error,tag_failure_type,triggering_workload,available_log_index,node_state,skipped_ssh_reason
+14028550515,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028550515.html,N,succeeded,,Kernel Panic,unknown,sol,lost,node_marked_lost_in_tag
+14028551563,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028551563.html,N,succeeded,,Kernel Panic,unknown,sol,lost,node_marked_lost_in_tag
+14028551564,Clearwater Forest,,coredump/segfault,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028551564.html,N,succeeded,,Coredump,paiv-mixer,qpool,lost,node_marked_lost_in_tag
+14028553051,Clearwater Forest,,coredump/segfault,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028553051.html,N,succeeded,,Coredump,paiv-mixer,qpool,lost,node_marked_lost_in_tag
+14028553053,Clearwater Forest,D2D,other,WORKING HYPOTHESIS,60,69,decoder source provenance is not fully audited,textual ownership conflict,40,bulk_validation_27\hsd_14028553053.html,Y,succeeded,,MCE Without Reboot,paiv-mixer,sol,lost,node_marked_lost_in_tag
+14028553056,Clearwater Forest,,coredump/segfault,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028553056.html,N,succeeded,,Coredump,paiv-mixer,qpool,lost,node_marked_lost_in_tag
+14028553061,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028553061.html,N,succeeded,,Kernel Panic,unknown,sol,lost,node_marked_lost_in_tag
+14028553062,Clearwater Forest,,coredump/segfault,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028553062.html,N,succeeded,,Coredump,paiv-mixer,qpool,lost,node_marked_lost_in_tag
+14028558968,Clearwater Forest,,coredump/segfault,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028558968.html,N,succeeded,,Coredump,paiv-mixer,qpool,lost,node_marked_lost_in_tag
+14028558969,Clearwater Forest,,coredump/segfault,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028558969.html,N,succeeded,,Coredump,paiv-mixer,qpool,lost,node_marked_lost_in_tag
+14028570174,Clearwater Forest,,3-strike,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028570174.html,N,succeeded,,MCE Without Reboot,jasper-combo-01,sol,lost,node_marked_lost_in_tag
+14028586136,Clearwater Forest,,coredump/segfault,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028586136.html,N,succeeded,,Coredump,paiv-mixer,qpool,lost,node_marked_lost_in_tag
+14028586138,Clearwater Forest,,coredump/segfault,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028586138.html,N,succeeded,,Coredump,paiv-mixer,qpool,lost,node_marked_lost_in_tag
+14028586139,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028586139.html,N,succeeded,,Kernel Panic,ras-unified,sol,lost,node_marked_lost_in_tag
+14028587688,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028587688.html,N,succeeded,,Kernel Panic,unknown,sol,lost,node_marked_lost_in_tag
+14028587689,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028587689.html,N,succeeded,,Kernel Panic,unknown,sol,lost,node_marked_lost_in_tag
+14028592605,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028592605.html,N,succeeded,,Kernel Panic,unknown,sol,lost,node_marked_lost_in_tag
+14028592607,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028592607.html,N,succeeded,,Kernel Panic,unknown,sol,lost,node_marked_lost_in_tag
+14028600842,Clearwater Forest,,IERR/CATERR,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028600842.html,N,succeeded,,IERR,sandstone-rf-cold,eventlog,lost,node_marked_lost_in_tag
+14028600846,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028600846.html,N,succeeded,,Kernel Panic,sandstone-rf-cold,sol,lost,node_marked_lost_in_tag
+14028600854,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028600854.html,N,succeeded,,Kernel Panic,sandstone-rf-cold,sol,lost,node_marked_lost_in_tag
+14028611049,Clearwater Forest,,IERR/CATERR,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028611049.html,N,succeeded,,IERR,paiv-mixer,eventlog,lost,node_marked_lost_in_tag
+14028611054,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028611054.html,N,succeeded,,Kernel Panic,sandstone-rf-warm,sol,lost,node_marked_lost_in_tag
+14028611056,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028611056.html,N,succeeded,,Kernel Panic,sandstone-rf-warm,sol,lost,node_marked_lost_in_tag
+14028611059,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028611059.html,N,succeeded,,Kernel Panic,sandstone-rf-warm,sol,lost,node_marked_lost_in_tag
+14028611061,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028611061.html,N,succeeded,,Kernel Panic,sandstone-rf-warm,sol,lost,node_marked_lost_in_tag
+14028611071,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028611071.html,N,succeeded,,Kernel Panic,sandstone-rf-warm,sol,lost,node_marked_lost_in_tag
+14028618364,Clearwater Forest,,IERR/CATERR,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028618364.html,N,succeeded,,IERR,sgx-ras,eventlog,lost,node_marked_lost_in_tag
+14028618366,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028618366.html,N,succeeded,,Kernel Panic,sandstone-rf-cold,sol,lost,node_marked_lost_in_tag
+14028618367,Clearwater Forest,,kernel_panic,couldn't be analyzed,0,0,,N,0,bulk_validation_27\hsd_14028618367.html,N,succeeded,,Kernel Panic,sandstone-rf-cold,sol,lost,node_marked_lost_in_tag

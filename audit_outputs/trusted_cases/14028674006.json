@@ -1,0 +1,31 @@
+{
+  "hsd_id": "14028674006",
+  "retrieval_status": "SUCCESS",
+  "pass1_blind_decoded_evidence": {
+    "owning_ip": "IFU (Core)",
+    "owner_family": "core",
+    "bank": "0",
+    "mcacod": "0x040A",
+    "mscod": "0x000F",
+    "reporting_ip": "IFU (Core)",
+    "first_error": "N/A",
+    "chronology": "CHRONOLOGY_NOT_ESTABLISHED",
+    "verdict": "WORKING HYPOTHESIS",
+    "confidence_state": "65",
+    "evidence_blocked": false,
+    "machine_evidence_present": true,
+    "lines_scanned": 14353,
+    "attachments_fetched": 5,
+    "contradiction": true,
+    "next_action": ""
+  },
+  "pass2_historical_claims": {
+    "title": "[CSE_DAIV BEAT][REL][Dell/Wistron]System will hang on MRC stage after changing BIOS knob AVX P1 level when using GNR CPU 6725P.",
+    "component": "platform",
+    "owner": "tiangeng",
+    "status": "implemented",
+    "report_type": "escape_analysis",
+    "reason": "",
+    "comments_count": 17
+  }
+}

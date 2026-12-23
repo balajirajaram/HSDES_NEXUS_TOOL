@@ -1,0 +1,35 @@
+{
+  "initial": {
+    "owning_ip": "",
+    "reporting_ip": "",
+    "first_error": "",
+    "bank": "",
+    "socket": "",
+    "mcacod": "",
+    "mscod": "",
+    "verdict": "",
+    "confidence": 0,
+    "contradiction": false
+  },
+  "final": {
+    "owning_ip": "",
+    "reporting_ip": "",
+    "first_error": "",
+    "bank": "",
+    "socket": "",
+    "mcacod": "",
+    "mscod": "",
+    "verdict": "",
+    "confidence": 0,
+    "contradiction": false
+  },
+  "node_status": "UNAVAILABLE",
+  "collection_status": "NOT RUN",
+  "remaining_blockers": [
+    "Attachments already present; direct collection skipped",
+    null
+  ],
+  "evidence_status": "ATTACHMENTS_PRESENT",
+  "bmc_status": "SKIPPED_ATTACHMENTS",
+  "rca_changed_after_collection": false
+}

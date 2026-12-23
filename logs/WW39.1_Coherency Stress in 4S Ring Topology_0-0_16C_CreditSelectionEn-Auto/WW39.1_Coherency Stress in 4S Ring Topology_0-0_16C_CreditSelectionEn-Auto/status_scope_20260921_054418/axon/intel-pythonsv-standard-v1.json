@@ -1,0 +1,798 @@
+{
+    "pysv2axon": {
+        "version": "6.0.0",
+        "datetime": "2026-09-21 05:42:05.952207",
+        "failure_creator": [
+            "svtools.pysv2axon.status_scope",
+            "run_status_scope"
+        ]
+    },
+    "user_inputs": {
+        "idsid": "mankanax",
+        "idsid_verified": true,
+        "idsid_timeout": false,
+        "sighting": "unknown",
+        "sighting_verified": false,
+        "debug_notes": ""
+    },
+    "jtag_device_summary": {
+        "chipleveltap": [
+            {
+                "idcode": 3759309075,
+                "devicetype": "IO_V1_CLTAP",
+                "devicesubtype": "iow_glbw_paridfttop.cltap_gnrio",
+                "stepping": "E0",
+                "count": 8
+            },
+            {
+                "idcode": 1483027,
+                "devicetype": "GNR_CLTAP",
+                "devicesubtype": "CLTAP",
+                "stepping": "L0",
+                "count": 4
+            }
+        ],
+        "core": [
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT0_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT2_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT1_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT3_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT4_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT5_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT6_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT7_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT8_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT18_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT20_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT22_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT24_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT26_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT28_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            },
+            {
+                "idcode": null,
+                "devicetype": "GNR_CORE_C",
+                "devicesubtype": "SCF_GNR_MAXI_CORETILE_BOT30_XI_CORE_RWC_CORE_IP_TAP",
+                "stepping": "L0",
+                "count": 4
+            }
+        ],
+        "thread": [
+            {
+                "idcode": null,
+                "devicetype": "GNR",
+                "devicesubtype": null,
+                "stepping": "L0",
+                "count": 128
+            }
+        ],
+        "debugport": [
+            {
+                "probetype": "XDPA",
+                "plugintype": "XDPA",
+                "platformtype": "BirchStream"
+            }
+        ],
+        "dfx_agg_pic5": [
+            {
+                "packageid": 0,
+                "idcode": 16781585,
+                "devicetype": "IO_V1_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "iow_glbw_paridfttop.dfxagg_top"
+            },
+            {
+                "packageid": 0,
+                "idcode": 5243045,
+                "devicetype": "GNR_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "DFX_AGG_STAP"
+            },
+            {
+                "packageid": 0,
+                "idcode": 16781585,
+                "devicetype": "IO_V1_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "iow_glbw_paridfttop.dfxagg_top"
+            },
+            {
+                "packageid": 1,
+                "idcode": 16781585,
+                "devicetype": "IO_V1_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "iow_glbw_paridfttop.dfxagg_top"
+            },
+            {
+                "packageid": 1,
+                "idcode": 5243045,
+                "devicetype": "GNR_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "DFX_AGG_STAP"
+            },
+            {
+                "packageid": 1,
+                "idcode": 16781585,
+                "devicetype": "IO_V1_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "iow_glbw_paridfttop.dfxagg_top"
+            },
+            {
+                "packageid": 2,
+                "idcode": 16781585,
+                "devicetype": "IO_V1_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "iow_glbw_paridfttop.dfxagg_top"
+            },
+            {
+                "packageid": 2,
+                "idcode": 5243045,
+                "devicetype": "GNR_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "DFX_AGG_STAP"
+            },
+            {
+                "packageid": 2,
+                "idcode": 16781585,
+                "devicetype": "IO_V1_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "iow_glbw_paridfttop.dfxagg_top"
+            },
+            {
+                "packageid": 3,
+                "idcode": 16781585,
+                "devicetype": "IO_V1_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "iow_glbw_paridfttop.dfxagg_top"
+            },
+            {
+                "packageid": 3,
+                "idcode": 5243045,
+                "devicetype": "GNR_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "DFX_AGG_STAP"
+            },
+            {
+                "packageid": 3,
+                "idcode": 16781585,
+                "devicetype": "IO_V1_CLTAP",
+                "stepping": "A0",
+                "devicesubtype": "iow_glbw_paridfttop.dfxagg_top"
+            }
+        ]
+    },
+    "host_info": {
+        "hostname": "RG32OD1009N0801"
+    },
+    "pysv_config": {
+        "ini": {
+            "baseaccess": {
+                "access": "ipc",
+                "project": "graniterapids"
+            }
+        },
+        "graniterapids": {
+            "peer_discoveries_pch": "None",
+            "stepping": "A0",
+            "ipc_config": "Auto",
+            "pcudata_io_patch_option": "Auto",
+            "pcudata_compute_patch_option": "Auto",
+            "visa_component": "No",
+            "oobmsm_access_mode": "tap",
+            "oobmsm_reg_portid": "0x82",
+            "tap2sb_tap": "IO.*_V1_IOW_GLBW_IDFTTOP_TAP2IOSFSB0",
+            "oobmsm_instance_id": "gpsb_0"
+        }
+    },
+    "hexa_execution": {
+        "HexaServer": null,
+        "HexaVersion": null,
+        "Hexa_SystemType": null,
+        "Hexa_Station_SutName": null,
+        "Hexa_Station_HostName": null,
+        "Hexa_Station_location": null,
+        "Hexa_Station_site": null,
+        "Hexa_Station_pool": null,
+        "Hexa_Station_configName": null,
+        "Hexa_Station_Id": null,
+        "Hexa_Test_Id": null,
+        "Hexa_Test_Config": null,
+        "Hexa_Test_SoftwareConfig": null,
+        "Hexa_Test_LineNumber": null,
+        "Hexa_Test_TestSuite": null,
+        "Hexa_Test_TestGroup": null,
+        "TEST_LineNum": null,
+        "HEXASTATION": null,
+        "OrigamiAgentName": null,
+        "TEST_Suite": null,
+        "TEST_Cfg": null,
+        "TEST_StartDate": null,
+        "TEST_Stage": null,
+        "HexaServerUrl": null,
+        "TEST_ID": null
+    },
+    "nga_execution": {
+        "CleanupPath": null,
+        "FailureId": null,
+        "Goal": null,
+        "IterationCount": null,
+        "ProjectName": "nga_xpiv_gnr",
+        "RetryCount": null,
+        "RetryInProgress": null,
+        "StageName": null,
+        "StationName": null,
+        "StepId": null,
+        "SystemName": null,
+        "SystemRole": null,
+        "TestRunId": null,
+        "TestRunPathRelative": null,
+        "ValidationLogPath": null,
+        "WebdavUrl": null,
+        "WebdavValLogUrl": null,
+        "failures": null,
+        "base_url": "https://nga.laas.icloud.intel.com",
+        "lab_automation_solution": "NGA",
+        "user_specified_failure_id": null
+    },
+    "callstack": [
+        {
+            "index": 0,
+            "filename": "C:\\Python38\\Lib\\site-packages\\IPython\\core\\interactiveshell.py",
+            "line": "if await self.run_code(code, result, async_=asy):",
+            "name": "run_ast_nodes"
+        },
+        {
+            "index": 1,
+            "filename": "C:\\Python38\\Lib\\site-packages\\IPython\\core\\interactiveshell.py",
+            "line": "exec(code_obj, self.user_global_ns, self.user_ns)",
+            "name": "run_code"
+        },
+        {
+            "index": 2,
+            "filename": "<ipython-input-27-d1c10de2dc8b>",
+            "line": "status_scope.run(collectors=['namednodes'], analyzers=[\"auto\"])",
+            "name": "<module>"
+        },
+        {
+            "index": 3,
+            "filename": "C:\\pythonsv\\graniterapids\\toolext\\status_scope\\__init__.py",
+            "line": "archive = run_status_scope(*args, **kwargs)",
+            "name": "run"
+        },
+        {
+            "index": 4,
+            "filename": "C:\\Python38\\lib\\site-packages\\svtools\\pysv2axon\\status_scope.py",
+            "line": "pysv_data = get_all()",
+            "name": "run_status_scope"
+        },
+        {
+            "index": 5,
+            "filename": "C:\\Python38\\lib\\site-packages\\svtools\\pysv2axon\\__init__.py",
+            "line": "get_standard_data()",
+            "name": "get_all"
+        },
+        {
+            "index": 6,
+            "filename": "C:\\Python38\\lib\\site-packages\\svtools\\pysv2axon\\standard_data.py",
+            "line": "get_stack_information()",
+            "name": "get_standard_data"
+        },
+        {
+            "index": 7,
+            "filename": "C:\\Python38\\lib\\site-packages\\svtools\\pysv2axon\\standard_data.py",
+            "line": "stack = traceback.extract_stack(limit=limit)",
+            "name": "get_stack_information"
+        }
+    ],
+    "wrap": {
+        "status_scope": {
+            "filepath": "c:\\temp\\status_scope\\status_scope_20260921_054418.zip",
+            "filename": "status_scope_20260921_054418.zip",
+            "file_sha256": "e4f87ba309b1af13f88f048cd226b0643a0520327ee71cee3005d40fd3b52773"
+        }
+    },
+    "status_scope": {
+        "project": "graniterapids",
+        "config": {
+            "analyzers": [
+                "graniterapids.toolext.status_scope.ip_plugins.cha:Cha",
+                "graniterapids.toolext.status_scope.ip_plugins.cms:Cms",
+                "graniterapids.toolext.status_scope.ip_plugins.llc:Llc",
+                "graniterapids.toolext.status_scope.ip_plugins.core:BigCore",
+                "graniterapids.toolext.status_scope.ip_plugins.core_pma:CorePma",
+                "graniterapids.toolext.status_scope.ip_plugins.b2hot:B2Hot",
+                "graniterapids.toolext.status_scope.ip_plugins.b2upi:B2Upi",
+                "graniterapids.toolext.status_scope.ip_plugins.b2cxl:B2Cxl",
+                "graniterapids.toolext.status_scope.ip_plugins.b2ubox:B2Ubox",
+                "graniterapids.toolext.status_scope.ip_plugins.b2cmi:B2Cmi",
+                "graniterapids.toolext.status_scope.ip_plugins.hiop:HIOP",
+                "graniterapids.toolext.status_scope.ip_plugins.pm:Pm",
+                "graniterapids.toolext.status_scope.ip_plugins.ubox:Ubox",
+                "graniterapids.toolext.status_scope.ip_plugins.ieh:Ieh",
+                "graniterapids.toolext.status_scope.ip_plugins.ras:RAS",
+                "graniterapids.toolext.status_scope.ip_plugins.dsa:Dsa",
+                "graniterapids.toolext.status_scope.ip_plugins.drng:Drng",
+                "graniterapids.toolext.status_scope.ip_plugins.iax:Iax",
+                "graniterapids.toolext.status_scope.ip_plugins.hqm:Hqm",
+                "graniterapids.toolext.status_scope.ip_plugins.cpm:Cpm",
+                "graniterapids.toolext.status_scope.ip_plugins.psf_hca:Psf",
+                "graniterapids.toolext.status_scope.ip_plugins.mdf:Mdf",
+                "graniterapids.toolext.status_scope.ip_plugins.ev_mdfi:EV_MDFI",
+                "graniterapids.toolext.status_scope.ip_plugins.fivr:Fivr",
+                "graniterapids.toolext.status_scope.ip_plugins.fivr_basic:FivrBasic",
+                "graniterapids.toolext.status_scope.ip_plugins.auto:Auto",
+                "graniterapids.toolext.status_scope.ip_plugins.sys_cfg:Sys",
+                "graniterapids.toolext.status_scope.ip_plugins.s3m:S3M",
+                "graniterapids.toolext.status_scope.ip_plugins.oobmsm:Oobmsm",
+                "graniterapids.toolext.status_scope.ip_plugins.mktme:Mktme",
+                "graniterapids.toolext.status_scope.ip_plugins.sgx:Sgx",
+                "graniterapids.toolext.status_scope.ip_plugins.tdx:Tdx",
+                "graniterapids.toolext.status_scope.ip_plugins.telemetry_oob:TelemetryOob",
+                "graniterapids.toolext.status_scope.ip_plugins.npk_spk:NorthPeakSierraPeak",
+                "graniterapids.toolext.status_scope.ip_plugins.cxl:Cxl",
+                "graniterapids.toolext.status_scope.ip_plugins.pcie:Pcie",
+                "graniterapids.toolext.status_scope.ip_plugins.ev_pcie:ev_Pcie",
+                "graniterapids.toolext.status_scope.ip_plugins.fuseip:FuseIP",
+                "graniterapids.toolext.status_scope.ip_plugins.fusedump:FuseDump",
+                "graniterapids.toolext.status_scope.ip_plugins.mcchnl:McChnl",
+                "graniterapids.toolext.status_scope.ip_plugins.mem:Mem",
+                "graniterapids.toolext.status_scope.ip_plugins.upi:UPI",
+                "graniterapids.toolext.status_scope.ip_plugins.crashlog_rpt:Crashlog",
+                "graniterapids.toolext.status_scope.ip_plugins.hwrs:HWRS",
+                "graniterapids.toolext.status_scope.ip_plugins.rsu:RSU",
+                "graniterapids.toolext.status_scope.ip_plugins.isclk:ISCLK",
+                "pysvtools.status_scope.plugins.mca:McaPlugin",
+                "graniterapids.toolext.status_scope.ip_plugins.crashdump_live:CrashDumpLive"
+            ],
+            "post_processors": [
+                "graniterapids.toolext.status_scope.ip_plugins.crashdump:CrashDump",
+                "graniterapids.toolext.status_scope.ip_plugins.support:Support"
+            ],
+            "legacy_functions": [],
+            "groups": {
+                "all": [
+                    "auto",
+                    "sys_cfg",
+                    "pm",
+                    "cha",
+                    "cms",
+                    "b2upi",
+                    "b2hot",
+                    "b2cxl",
+                    "b2ubox",
+                    "b2cmi",
+                    "llc",
+                    "s3m",
+                    "ieh",
+                    "ras",
+                    "ubox",
+                    "oobmsm",
+                    "pcie",
+                    "cxl",
+                    "hiop",
+                    "upi",
+                    "cpm",
+                    "iax",
+                    "dsa",
+                    "hqm",
+                    "psf_hca",
+                    "mdf",
+                    "mcchnl",
+                    "mem",
+                    "fuseip",
+                    "fusedump",
+                    "fivr",
+                    "npk_spk",
+                    "drng",
+                    "mktme",
+                    "mca",
+                    "sgx",
+                    "tdx"
+                ],
+                "basic": [
+                    "cha",
+                    "mdf",
+                    "ubox",
+                    "mca",
+                    "sys_cfg",
+                    "hiop"
+                ],
+                "scf": [
+                    "cha",
+                    "cms",
+                    "b2upi",
+                    "b2hot",
+                    "b2cxl",
+                    "b2ubox",
+                    "b2cmi",
+                    "llc"
+                ],
+                "iio": [
+                    "pcie",
+                    "cxl",
+                    "hiop",
+                    "upi"
+                ],
+                "accel": [
+                    "cpm",
+                    "iax",
+                    "dsa",
+                    "hqm",
+                    "psf_hca"
+                ],
+                "memory": [
+                    "mcchnl",
+                    "mem",
+                    "b2cmi"
+                ],
+                "fuse": [
+                    "fuseip",
+                    "fusedump"
+                ],
+                "iosf": [
+                    "hiop",
+                    "ubox",
+                    "pcie"
+                ],
+                "mesh": [
+                    "hiop",
+                    "ubox"
+                ],
+                "ras": [
+                    "ieh",
+                    "ubox",
+                    "ras",
+                    "sys_cfg",
+                    "mca"
+                ],
+                "locks": [
+                    "cha",
+                    "hiop",
+                    "cms",
+                    "ubox",
+                    "sys_cfg"
+                ],
+                "security": [
+                    "mktme",
+                    "tdx",
+                    "sgx"
+                ]
+            },
+            "collectors": {
+                "state_dump": {
+                    "capture_function_name": "capture_only",
+                    "sd_logger_name": "state_dump"
+                }
+            },
+            "run_params": {}
+        },
+        "settings": {
+            "DEBUG": false,
+            "FAILFAST": false,
+            "PRE_EXECUTION_ENABLED": true,
+            "ANALYSIS_ENABLED": true,
+            "USE_DEV_LR_DATABASE": false,
+            "OFFLINE_USE_METADATA": true,
+            "PICKLE_PROTOCOL": 5,
+            "ADD_DEFAULT_COLLECTORS": true,
+            "AUTO_CAPTURE_TABLES": false,
+            "CHECK_ENTRY_POINT": true,
+            "DISABLE_PLUGIN_AUTOLOAD": true,
+            "DISABLE_CONFIG_INCLUDES": true,
+            "REDUCE_ARCHIVE_SIZE": false,
+            "SAFE_WORKDIR_REMOVE": true
+        },
+        "run_params": {
+            "ADAPTIVE": 1
+        },
+        "versions": {
+            "pysvtools.status_scope": "4.7.2",
+            "pysvtools.nanoscope": "3.2609.0.600",
+            "pysvtools.crashlog": "3.165.26152.600",
+            "pysvtools.debug_mca": "3.12.2",
+            "pysvtools.asciitable": "2.1.1.600",
+            "namednodes": "6.6.0.600",
+            "svtools.pysv2axon": "6.0.0.600",
+            "svtools.report": "2.10.0.600",
+            "svtools.chassis-fuse": "5.11.0.600",
+            "svtools.axon-ingest": "4.4.1.600",
+            "ipccli": "4.26.22904.600"
+        },
+        "executed_plugins": [
+            [
+                "auto",
+                "graniterapids.toolext.status_scope.ip_plugins.auto:Auto"
+            ],
+            [
+                "isclk",
+                "graniterapids.toolext.status_scope.ip_plugins.isclk:ISCLK"
+            ],
+            [
+                "sys_cfg",
+                "graniterapids.toolext.status_scope.ip_plugins.sys_cfg:Sys"
+            ],
+            [
+                "cha",
+                "graniterapids.toolext.status_scope.ip_plugins.cha:Cha"
+            ],
+            [
+                "llc",
+                "graniterapids.toolext.status_scope.ip_plugins.llc:Llc"
+            ],
+            [
+                "hiop",
+                "graniterapids.toolext.status_scope.ip_plugins.hiop:HIOP"
+            ],
+            [
+                "core_pma",
+                "graniterapids.toolext.status_scope.ip_plugins.core_pma:CorePma"
+            ],
+            [
+                "mem",
+                "graniterapids.toolext.status_scope.ip_plugins.mem:Mem"
+            ],
+            [
+                "mcchnl",
+                "graniterapids.toolext.status_scope.ip_plugins.mcchnl:McChnl"
+            ],
+            [
+                "b2cmi",
+                "graniterapids.toolext.status_scope.ip_plugins.b2cmi:B2Cmi"
+            ],
+            [
+                "oobmsm",
+                "graniterapids.toolext.status_scope.ip_plugins.oobmsm:Oobmsm"
+            ],
+            [
+                "pcie",
+                "graniterapids.toolext.status_scope.ip_plugins.pcie:Pcie"
+            ],
+            [
+                "ieh",
+                "graniterapids.toolext.status_scope.ip_plugins.ieh:Ieh"
+            ],
+            [
+                "mca",
+                "pysvtools.status_scope.plugins.mca:McaPlugin"
+            ],
+            [
+                "support",
+                "graniterapids.toolext.status_scope.ip_plugins.support:Support"
+            ],
+            [
+                "crashdump",
+                "graniterapids.toolext.status_scope.ip_plugins.crashdump:CrashDump"
+            ]
+        ],
+        "extensions": {
+            "plugin_registration_graph": {
+                "format": "node_link",
+                "data": {
+                    "directed": true,
+                    "multigraph": false,
+                    "graph": {},
+                    "nodes": [
+                        {
+                            "default": true,
+                            "id": "auto"
+                        },
+                        {
+                            "default": true,
+                            "id": "support"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "isclk"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "sys_cfg"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "cha"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "llc"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "hiop"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "core_pma"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "mem"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "mcchnl"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "b2cmi"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "oobmsm"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "pcie"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "ieh"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "mca"
+                        },
+                        {
+                            "dynamic": true,
+                            "id": "crashdump"
+                        }
+                    ],
+                    "links": [
+                        {
+                            "source": "auto",
+                            "target": "isclk"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "sys_cfg"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "cha"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "llc"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "hiop"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "core_pma"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "mem"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "mcchnl"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "b2cmi"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "oobmsm"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "pcie"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "ieh"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "mca"
+                        },
+                        {
+                            "source": "auto",
+                            "target": "crashdump"
+                        },
+                        {
+                            "source": "mem",
+                            "target": "b2cmi"
+                        },
+                        {
+                            "source": "mem",
+                            "target": "mcchnl"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

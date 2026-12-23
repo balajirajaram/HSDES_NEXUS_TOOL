@@ -1,0 +1,2571 @@
+{
+  "aborted": null,
+  "capabilities": {
+    "AGT-001": {
+      "capability_name": "Capability registry (data-only)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "AGT-002": {
+      "capability_name": "Evidence-based intent detection",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "AGT-003": {
+      "capability_name": "Capability selection with recorded reason",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "AGT-004": {
+      "capability_name": "Routed execution with failure isolation",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "synthetic_e2e"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "synthetic_e2e"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "AGT-005": {
+      "capability_name": "Provenance validation and evidence merge",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "AGT-006": {
+      "capability_name": "Iterative re-routing when evidence is missing",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "AGT-007": {
+      "capability_name": "Cross-capability contradiction check after merge",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "AGT-008": {
+      "capability_name": "Deterministic-vs-agentic qualification harness",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "BLK-001": {
+      "capability_name": "Query discovery and HSD deduplication",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "BLK-002": {
+      "capability_name": "Job manager (create, pause, resume, stop)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "BLK-003": {
+      "capability_name": "PASS1 blind reconstruction and freeze",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "BLK-004": {
+      "capability_name": "Historical outcome comparison after freeze",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "BLK-005": {
+      "capability_name": "Self-qualification into knowledge classes",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "BLK-006": {
+      "capability_name": "Value classification (HIGH/MEDIUM/LOW) before retrieval",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub",
+        "live_read_only"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub",
+        "live_read_only"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "BLK-007": {
+      "capability_name": "Validation holdout with answer-key isolation",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub",
+        "live_read_only"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub",
+        "live_read_only"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "BLK-008": {
+      "capability_name": "Throttle protection: retry/backoff, Retry-After, circuit breaker, request dedup, cache",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-001": {
+      "capability_name": "HSDES ticket metadata retrieval",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-002": {
+      "capability_name": "Comment retrieval and comment analysis",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-003": {
+      "capability_name": "Attachment enumeration",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-004": {
+      "capability_name": "Enumeration failure raised as verdict-gate blocker",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-005": {
+      "capability_name": "Bounded attachment retrieval (concurrency, per-file and total byte caps)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-006": {
+      "capability_name": "PARTIAL_ATTACHMENT marking, coverage and gate propagation",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-007": {
+      "capability_name": "Complete evidence access for attachments over the 8 MB cap (targeted search over the full file)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-008": {
+      "capability_name": "Credential redaction at ingestion, return and write",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "security"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "security"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-009": {
+      "capability_name": "MCA/MCE parsing and decode (bank, MCACOD, MSCOD, MCA status)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-010": {
+      "capability_name": "Bank to reporting-IP mapping per platform",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-011": {
+      "capability_name": "Originating IP where provable (fabric scope)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-012": {
+      "capability_name": "Failure mechanism classification",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-013": {
+      "capability_name": "First-error / first proven failure",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-014": {
+      "capability_name": "CHRONOLOGY_NOT_ESTABLISHED abstention",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-015": {
+      "capability_name": "Owning IP determination",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "synthetic_e2e"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "synthetic_e2e"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-016": {
+      "capability_name": "Owner family normalization",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-017": {
+      "capability_name": "OWNER_NOT_ESTABLISHED abstention",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-018": {
+      "capability_name": "PRIMARY_BANK_NOT_ESTABLISHED abstention",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-019": {
+      "capability_name": "Contradiction detection (falsification)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-020": {
+      "capability_name": "RCA_BLOCKED state",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-021": {
+      "capability_name": "Canonical verdict gate",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-022": {
+      "capability_name": "Next-debug recommendations",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-023": {
+      "capability_name": "Report generation (markdown and HTML)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-024": {
+      "capability_name": "Single-HSD analysis",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-025": {
+      "capability_name": "Batch HSD analysis",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-026": {
+      "capability_name": "Saved query retrieval with pagination",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub",
+        "live_read_only",
+        "skill_offline",
+        "query_synthetic"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub",
+        "live_read_only",
+        "skill_offline",
+        "query_synthetic"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-027": {
+      "capability_name": "Checkpoint and resume",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-028": {
+      "capability_name": "Cluster Log Extractor retrieval",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd",
+        "tls_synthetic"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd",
+        "tls_synthetic"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-029": {
+      "capability_name": "Axon record retrieval",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-030": {
+      "capability_name": "Log analysis and triage",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-031": {
+      "capability_name": "Platform and system-type routing (cluster vs benchtop)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-033": {
+      "capability_name": "Error-injection awareness",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-034": {
+      "capability_name": "Fix validation and verification",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "CORE-035": {
+      "capability_name": "Historical reproduction matching",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "DEC-001": {
+      "capability_name": "BIOS POST code decoder (native)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "DEC-002": {
+      "capability_name": "Machine-check (mcheck) decoder",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "DEC-003": {
+      "capability_name": "EWL (enhanced warning log) decoder",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "DEC-004": {
+      "capability_name": "MRC/RC fatal-error database",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "DEC-005": {
+      "capability_name": "DMR PUNIT MCA decode",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "DEC-006": {
+      "capability_name": "MCA supplemental tables",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "DEC-007": {
+      "capability_name": "IPSD code database",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "KNW-001": {
+      "capability_name": "KB store with mechanism identity (SQLite)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "KNW-002": {
+      "capability_name": "Separate knowledge-class stores (11 classes)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "KNW-003": {
+      "capability_name": "Debug knowledge base and spec corpus",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "KNW-005": {
+      "capability_name": "Mechanism library (identity from platform, bank, MCACOD, MSCOD, IP, trigger, fix)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "KNW-006": {
+      "capability_name": "Historical retrieval ranked by mechanism, platform, bank, MCACOD/MSCOD, IP, trigger, fix (not title)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "KNW-007": {
+      "capability_name": "Negative knowledge and conflict records",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-001": {
+      "capability_name": "HSDES / Co-Design HSDES agent MCP",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "live_read_only",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "live_read_only",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-002": {
+      "capability_name": "Geni HSDES MCP",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-003": {
+      "capability_name": "Intel Specs MCP (HAS/MAS projects)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-004": {
+      "capability_name": "Wiki MCP",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-005": {
+      "capability_name": "BIOS/S3M expert MCP",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-006": {
+      "capability_name": "Linux kernel crash MCP",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-007": {
+      "capability_name": "Redfish/iDRAC MCP",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "live_read_only",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "live_read_only",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-008": {
+      "capability_name": "Axon MCP (AxonTool)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-009": {
+      "capability_name": "SharePoint / internal knowledge",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-010": {
+      "capability_name": "MCP enrichment framework (mcp_enrich) and routing policy (mcp_routing)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd",
+        "mcp_synthetic"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd",
+        "mcp_synthetic"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "MCP-012": {
+      "capability_name": "AI Asset Catalog discovery",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-001": {
+      "capability_name": "Health endpoint",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-002": {
+      "capability_name": "Release identity (version, commit, dirty flag)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-003": {
+      "capability_name": "Dependency locking",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-004": {
+      "capability_name": "Process isolation and case-level hard timeout",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-005": {
+      "capability_name": "Retention cleanup of data and run artifacts",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-006": {
+      "capability_name": "Log rotation",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-007": {
+      "capability_name": "Knowledge backup and restore",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "operations",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "operations",
+        "real_hsd",
+        "integration_stub"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-008": {
+      "capability_name": "Rollback procedure",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-009": {
+      "capability_name": "Kill switch",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "operations",
+        "integration_stub"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "operations",
+        "integration_stub"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-010": {
+      "capability_name": "Observability and unattended health watchdog",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "OPS-011": {
+      "capability_name": "Release gate and release metrics tooling",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "operations"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SEC-001": {
+      "capability_name": "TLS verification with Intel CA (HSDES)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SEC-002": {
+      "capability_name": "Extractor TLS trust resolution (fail closed)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SEC-003": {
+      "capability_name": "Kerberos authentication",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SEC-004": {
+      "capability_name": "Actor identity (process OS user)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SEC-005": {
+      "capability_name": "Read-only enforcement (HSDES write, posting gate)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SEC-006": {
+      "capability_name": "Secret scanning (source and data root)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SEC-007": {
+      "capability_name": "Data ACL and per-user data isolation",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B01": {
+      "capability_name": "BugScout hsd-triage",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B02": {
+      "capability_name": "BugScout cached log search",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B03": {
+      "capability_name": "BugScout crash-parser",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B04": {
+      "capability_name": "BugScout handbook-rag",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B06": {
+      "capability_name": "BugScout live-debug (init and report)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B07": {
+      "capability_name": "BugScout pythonsv-debug runner",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B08": {
+      "capability_name": "BugScout batch/offline analysis",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B09": {
+      "capability_name": "BugScout axon-fetcher",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B10": {
+      "capability_name": "BugScout hsd-log-fetcher",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B11": {
+      "capability_name": "BugScout statusscope parser/ingest",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-B12": {
+      "capability_name": "BugScout mcp-enrichment",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D01": {
+      "capability_name": "DAIV BIOS POST code decoder",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D02": {
+      "capability_name": "DAIV MCA/MCE/RAS skills",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D03": {
+      "capability_name": "DAIV Memory skill",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D04": {
+      "capability_name": "DAIV UPI/coherency skill",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D05": {
+      "capability_name": "DAIV CXL/PCIe skill",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D06": {
+      "capability_name": "DAIV ACPI/power skill",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D07": {
+      "capability_name": "DAIV Axon skill",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D08": {
+      "capability_name": "DAIV PythonSV/register debug skill",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D09": {
+      "capability_name": "DAIV firmware/log analysis skills",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-D10": {
+      "capability_name": "Other DAIV hardware-debug skills (enumeration not possible without access)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N01": {
+      "capability_name": "Targeted log search adapter",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N02": {
+      "capability_name": "External crash/MCA structural parser adapter (BugScout crashdump_router)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N03": {
+      "capability_name": "MCA specialist adapter (native decoder via router)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N04": {
+      "capability_name": "Handbook guidance adapter (BugScout handbook_rag)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N05": {
+      "capability_name": "PythonSV read-only register collection adapter",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "live_read_only",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "live_read_only",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N06": {
+      "capability_name": "Axon specialist adapter",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N07": {
+      "capability_name": "BIOS POST decoder adapter",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N08": {
+      "capability_name": "ACPI/power/reset specialist adapter",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N09": {
+      "capability_name": "CPLD/firmware specialist adapter",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N10": {
+      "capability_name": "Security/TDX specialist adapter",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-N11": {
+      "capability_name": "Manageability/BMC specialist adapter",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P01": {
+      "capability_name": "Perceptor / Optimising your AI Agents",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P02": {
+      "capability_name": "Repo As Memory",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P03": {
+      "capability_name": "Silicon Handbook (PSE source)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P04": {
+      "capability_name": "Sift Sense",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P05": {
+      "capability_name": "CPLD Debug (PSE source)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P06": {
+      "capability_name": "GitHub Actions Log Triage pattern",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P07": {
+      "capability_name": "Accelerator Fleet Preliminary Triage",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P08": {
+      "capability_name": "Core/Security SLE and TransientWatch patterns",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-P09": {
+      "capability_name": "Other PSE/SkillSearch silicon-debug skills (enumeration not performed)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-R01": {
+      "capability_name": "bios-log-analyzer",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-R02": {
+      "capability_name": "bios-source-analysis",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-R03": {
+      "capability_name": "linux-kernel-analysis",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-R04": {
+      "capability_name": "hsdes-full-investigation",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "SKL-R05": {
+      "capability_name": "openbmc-source-analysis",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd",
+        "skill_offline"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "UIA-001": {
+      "capability_name": "Web UI (static app)",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "UIA-003": {
+      "capability_name": "Bulk-learning API",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "UIA-004": {
+      "capability_name": "Bulk query analysis API and tool",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "live_read_only",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    },
+    "UIA-006": {
+      "capability_name": "BugScout API endpoints",
+      "derived_status": "NOT_EVALUATED",
+      "failed": [],
+      "missing": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "passed": [],
+      "required_profiles": [
+        "offline_unit",
+        "integration_stub",
+        "real_hsd"
+      ],
+      "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a"
+    }
+  },
+  "execution_blocker": "OFFLINE_WORKER_ISOLATION_BLOCKED",
+  "generated_utc": "2026-11-27T05:58:54Z",
+  "source_commit": "aa23b95352bf79c17587699be4f9a868c4dd940a",
+  "status_source": "DERIVED_FROM_HARNESS_RESULTS_ONLY"
+}

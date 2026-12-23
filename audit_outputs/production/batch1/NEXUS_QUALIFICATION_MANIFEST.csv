@@ -1,0 +1,10 @@
+capability_id,capability_name,source_repository,source_commit,implementation_module,required_profiles,profile_offline_unit,profile_integration_stub,profile_live_read_only,profile_real_hsd,profile_operations,timeout_s
+OPS-007,Knowledge backup and restore,nexus,,app/knowledge_backup.py,offline_unit;operations;real_hsd,tests/test_batch1_knowledge_backup.py,,,,,300
+BLK-006,In-product learning-value classifier,nexus,,app/value_classifier.py,offline_unit;real_hsd,tests/test_batch1_value_classifier.py,,,,,300
+SKL-N05,PythonSV read-only adapter (offline + gated live),nexus,,app/pythonsv_policy.py,offline_unit;live_read_only,tests/test_batch1_pythonsv_policy.py,,,,,300
+CORE-026,Saved query retrieval with strict paging,nexus,,app/query_pager.py;app/hsdes_client.py,offline_unit;real_hsd,tests/test_batch1_query_contract.py tests/test_batch1_query_export_import.py,,,,,300
+MCP-010,MCP client foundation (stdio/HTTP),nexus,,app/mcp_client,offline_unit;live_read_only,tests/test_batch1_mcp_client.py,,,,,600
+OPS-009,Global kill switch,nexus,,app/kill_switch.py,offline_unit;operations,tests/test_rc4_kill_switch.py,,,,,300
+BLK-007,Validation holdout and answer-key isolation,nexus,,app/holdout.py,offline_unit;real_hsd,tests/test_rc4_holdout.py,,,,,300
+CORE-004,Enumeration failure gates CONFIRMED,nexus,,app/verdict_gate.py,offline_unit;real_hsd,tests/test_rc4_enumeration_gate.py,,,,,300
+KNW-002,Separate knowledge-class namespaces (12 classes),nexus,,app/bulk_learning.py,offline_unit;real_hsd,tests/test_bulk_learning_workflow.py,,,,,300

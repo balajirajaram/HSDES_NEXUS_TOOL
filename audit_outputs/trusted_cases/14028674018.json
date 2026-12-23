@@ -1,0 +1,31 @@
+{
+  "hsd_id": "14028674018",
+  "retrieval_status": "SUCCESS",
+  "pass1_blind_decoded_evidence": {
+    "owning_ip": "IFU (Core)",
+    "owner_family": "core",
+    "bank": "0",
+    "mcacod": "0x0134",
+    "mscod": "0x0007",
+    "reporting_ip": "IFU (Core)",
+    "first_error": "N/A",
+    "chronology": "CHRONOLOGY_NOT_ESTABLISHED",
+    "verdict": "WORKING HYPOTHESIS",
+    "confidence_state": "60",
+    "evidence_blocked": false,
+    "machine_evidence_present": true,
+    "lines_scanned": 2981,
+    "attachments_fetched": 2,
+    "contradiction": true,
+    "next_action": ""
+  },
+  "pass2_historical_claims": {
+    "title": "[CSE_DAIV BEAT][RAS][H3C] [BHS] EINJ UCNA injection on cacheline-unaligned address is classified as Processor Error instead of Memory Error when CSMI is disabled",
+    "component": "platform.ras",
+    "owner": "tiangeng",
+    "status": "open",
+    "report_type": "escape_analysis",
+    "reason": "clone",
+    "comments_count": 6
+  }
+}

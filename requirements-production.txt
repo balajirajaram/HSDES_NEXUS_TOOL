@@ -1,0 +1,17 @@
+# Read-only NEXUS server runtime pins observed in the validated Python 3.14.3 environment.
+# This is a conservative direct-dependency lock, not a fully transitive hash lock.
+fastapi==0.139.0
+uvicorn==0.50.2
+httpx==0.28.1
+pydantic==2.13.4
+python-dotenv==1.2.2
+itsdangerous==2.2.0
+python-multipart==0.0.32
+requests==2.34.2
+requests-kerberos==0.15.0
+requests-negotiate-sspi==0.5.2; platform_system == "Windows"
+Markdown==3.10.3
+
+# Deliberately excluded from the read-only service image:
+# paramiko and pywinrm (interactive NUC/PythonSV collection dependencies).
+# Install only under a separately reviewed, non-production debug environment.

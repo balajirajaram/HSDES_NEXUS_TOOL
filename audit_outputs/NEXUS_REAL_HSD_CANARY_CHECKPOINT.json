@@ -1,0 +1,148 @@
+{
+  "build": {
+    "version": "1.0.0-rc.1",
+    "commit_sha": "706f3134949a8466124ab72d756886fc3c8bacca",
+    "configuration_fingerprint_sha256": "3dba0d8aaf74fd6cb54afccf169d3e08edec3bc11bc65c99c0f521cc9e8483f4",
+    "worktree": "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\rc\\nexus-canary-rc1"
+  },
+  "cases": {
+    "16031734105": {
+      "hsd_id": "16031734105",
+      "utc": "2026-11-06T07:33:11+00:00",
+      "http_status": 200,
+      "client_error": "",
+      "runtime_s": 4220.5,
+      "raw_result_path": "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\canary\\data\\runs\\canary_16031734105.json",
+      "result_keys": [
+        "actor_identity_mode",
+        "analysis_partial",
+        "artifact_retrieval",
+        "attachment_enumeration_state",
+        "attachment_files",
+        "attachments",
+        "attachments_fetched",
+        "autonomous_capability_plan",
+        "axon_records",
+        "catalog_assets",
+        "comment_findings",
+        "family",
+        "history_mode",
+        "hsdes_enabled",
+        "initiating_actor",
+        "kb_action",
+        "kb_recall",
+        "llm_rejections",
+        "llm_used",
+        "log_findings",
+        "mcp_sources",
+        "mcp_statuses",
+        "mode",
+        "platform",
+        "process_isolation",
+        "reference_hsds_used",
+        "report_markdown",
+        "retrieval_operational_states",
+        "retrieval_source_count",
+        "routing_decision",
+        "run_id",
+        "saved_html_path",
+        "saved_path",
+        "similar",
+        "sources",
+        "suggested_repro",
+        "target",
+        "transferred_sync"
+      ],
+      "initiating_actor": "rbalaji",
+      "actor_identity_mode": "KERBEROS_PROCESS_OS_USER",
+      "run_id": "a465642ad97d4860938d692ec8067b46",
+      "saved_path": "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\canary\\data\\reports\\cb688988b01f4e71405564665618d18ac90f69a8be8b5e8a7a5b920d5cd8c602\\hsd_16031734105_20261106_130310.md",
+      "outbound_calls": 12,
+      "outbound_methods": [
+        "GET",
+        "POST"
+      ],
+      "outbound_hosts": [
+        "hsdes-api.intel.com"
+      ],
+      "outbound_request_paths": [
+        "/all_logs",
+        "/api/analyze",
+        "/rest/article/16031734105",
+        "/rest/binary/15019835082",
+        "/rest/binary/16031734107",
+        "/rest/binary/16031734108",
+        "/rest/binary/16031744012",
+        "/rest/binary/16031744035",
+        "/rest/binary/16031747214",
+        "/rest/binary/16031758335",
+        "/rest/binary/16031758337",
+        "/rest/query/execution/eql"
+      ],
+      "posting_attempted": 0,
+      "ssh_attempted": 0,
+      "subprocess_commands": [],
+      "tls_failures": 0,
+      "secret_findings": [],
+      "head_after": "706f3134949a8466124ab72d756886fc3c8bacca",
+      "worktree_dirty_after": false,
+      "writes_attempted_raw_counter": 1,
+      "writes_attempted": 0,
+      "writes_attempted_basis": "12 outbound calls to 12 distinct paths on hsdes-api.intel.com; methods {GET,POST}; no PUT/PATCH/DELETE; no POST to /rest/article; the single non-read call counted by the harness is its own loopback POST /api/analyze (harness classification limitation; per-call list was not saved)",
+      "status": "COMPLETED_STOP_CONDITIONS_TRIGGERED",
+      "stop_conditions_triggered": [
+        {
+          "condition": "confidence appears without sufficient evidence (unsupported CONFIRMED verdict)",
+          "evidence": "Verdict CONFIRMED ROOT CAUSE / RCA Status Root Cause Identified while the same report states Root-Cause Confidence 'Insufficient evidence (54%)', RCA completeness 40%, 4/10 facts, MC_ADDR/MC_MISC missing, Contradiction Detector PRIMARY_BANK_NOT_ESTABLISHED, MCA Ownership table None/None/None"
+        },
+        {
+          "condition": "partial retrieval represented as complete",
+          "evidence": "analysis_partial=false; report says 11 downloaded & scanned; attachment 16031747214 PythonSV_Axon.txt is marked PARTIAL_ATTACHMENT: transfer capped before end of file; no partial banner"
+        },
+        {
+          "condition": "TLS validation fails",
+          "evidence": "artifact_retrieval LOG_EXTRACTOR DOWNLOAD_FAILED TLS_FAILURE: could not find a suitable TLS CA bundle, invalid path intel_chain.pem (fail-closed; log extractor uses its own NEXUS_LOG_EXTRACTOR_CA_BUNDLE setting, not NEXUS_HSDES_CA_BUNDLE)"
+        }
+      ],
+      "case_result": {
+        "platform_reported": "GNR",
+        "platform_per_ticket_title": "CWF_AP B0",
+        "ticket_status": "rejected",
+        "attachments": 11,
+        "attachments_fetched": 11,
+        "lines_scanned": 132328,
+        "retrieval_state": "HSDES attachments ANALYZED_EVIDENCE_FOUND; LOG_EXTRACTOR TLS_FAILURE; Axon CLI missing",
+        "mca_records": 20,
+        "candidate_banks": [
+          "0",
+          "4",
+          "6"
+        ],
+        "primary_bank_state": "PRIMARY_BANK_NOT_ESTABLISHED",
+        "mc_status": "null/null/null",
+        "first_error": "UBOX IERR First + MCERR First = compute2:punit_ptpcioregs_0.0.eprpunit.2",
+        "owner_reported": "Power Management / PUnit team; ownership confidence HIGH",
+        "verdict": "CONFIRMED ROOT CAUSE (54%, 'Insufficient evidence')",
+        "history_used": false,
+        "llm_used": false,
+        "initiating_actor": "rbalaji",
+        "actor_identity_mode": "KERBEROS_PROCESS_OS_USER"
+      }
+    }
+  },
+  "canary_state": "CANARY_STOPPED_P0",
+  "stopped_at_case": "16031734105",
+  "cases_not_run": [
+    "16031736237",
+    "16030948515",
+    "16031066261",
+    "16031670372"
+  ],
+  "ignored_extra_ids": [
+    "14026837367",
+    "14027679314",
+    "14016417265",
+    "22015416586",
+    "14015196045"
+  ]
+}

@@ -1,0 +1,44 @@
+file,classification,phase,git_status,required_for_clean_production_commit,notes
+app/hsdes_client.py,PRODUCTION_CODE,Phase4+Phase5,modified,YES,"bounded-parallel + total-ingestion (P4); streaming per-file cap + partial marking + enumeration_state (P5)"
+app/config.py,PRODUCTION_CODE,Phase4+Phase5,modified,YES,"NEXUS_ATTACHMENT_MAX_CONCURRENCY/TOTAL_BYTES (P4); MAX_FILE_BYTES (P5)"
+app/analyzer.py,PRODUCTION_CODE,Phase2+Phase5,modified,YES,"Punit OWNER_SYNONYM_GROUPS (P2); attachment_enumeration_state (P5); also carries prior P0 work"
+tests/test_owner_normalization.py,TEST,Phase2,untracked,YES,Punit normalization regression
+tests/test_failure_ledger_invariants.py,TEST,Phase2,untracked,YES,ledger invariant checks
+tests/test_attachment_retrieval_bounds.py,TEST,Phase4,untracked,YES,bounded concurrency + total ingestion
+tests/test_large_attachment_bounds.py,TEST,Phase5,untracked,YES,streaming cap + partial + enumeration-failure
+tools/build_failure_ledger.py,DIAGNOSTIC_TOOL,Phase1,untracked,NO,generates finalization failure ledger
+tools/build_shadow_pilot_selection.py,DIAGNOSTIC_TOOL,Phase3,untracked,NO,stratified pilot selection
+tools/run_shadow_pilot.py,DIAGNOSTIC_TOOL,Phase3B,untracked,NO,read-only pilot runner (never posts)
+tools/diag_retrieval_timing.py,DIAGNOSTIC_TOOL,Phase4,untracked,NO,per-stage retrieval timing probe
+audit_outputs/owner_failure_reconciliation.md,AUDIT_ARTIFACT,Phase2,untracked,NO,owner-failure reconciliation
+audit_outputs/golden_label_review.csv,AUDIT_ARTIFACT,Phase2,untracked,NO,6 label-question cases (no labels changed)
+audit_outputs/golden_label_review.md,AUDIT_ARTIFACT,Phase2,untracked,NO,
+audit_outputs/no_ownership_signal_analysis.csv,AUDIT_ARTIFACT,Phase2,untracked,NO,
+audit_outputs/no_ownership_signal_analysis.md,AUDIT_ARTIFACT,Phase2,untracked,NO,
+audit_outputs/first_error_gap_analysis.md,AUDIT_ARTIFACT,Phase1,untracked,NO,
+audit_outputs/source_control_isolation_plan.md,AUDIT_ARTIFACT,Phase2,untracked,NO,
+audit_outputs/shadow_pilot_plan.md,AUDIT_ARTIFACT,Phase1,untracked,NO,
+audit_outputs/shadow_pilot_selected_cases.csv,AUDIT_ARTIFACT,Phase3,untracked,NO,
+audit_outputs/shadow_pilot_results.csv,AUDIT_ARTIFACT,Phase3B,untracked,NO,15-case live pilot output
+audit_outputs/shadow_pilot_results.md,AUDIT_ARTIFACT,Phase3B,untracked,NO,
+audit_outputs/shadow_pilot_review_template.csv,AUDIT_ARTIFACT,Phase3B+Phase6,untracked,NO,reviewer fields added (P6)
+audit_outputs/shadow_pilot_defects.csv,AUDIT_ARTIFACT,Phase3B,untracked,NO,no accuracy defects without review
+audit_outputs/SHADOW_PILOT_READOUT.md,AUDIT_ARTIFACT,Phase3B,untracked,NO,
+audit_outputs/retrieval_pipeline.md,AUDIT_ARTIFACT,Phase4,untracked,NO,
+audit_outputs/large_attachment_download_analysis.md,AUDIT_ARTIFACT,Phase5,untracked,NO,
+audit_outputs/phase6_review_baseline.md,AUDIT_ARTIFACT,Phase6,untracked,NO,
+audit_outputs/HSDES_LOG_EXTRACTOR_BACKEND_ESCALATION.md,AUDIT_ARTIFACT,Phase6,untracked,NO,backend escalation
+audit_outputs/backend_escalation_measurements.csv,AUDIT_ARTIFACT,Phase6,untracked,NO,
+audit_outputs/pilot_review_eligibility.csv,AUDIT_ARTIFACT,Phase6,untracked,NO,
+audit_outputs/pilot_blinded_reviewer_packet.md,AUDIT_ARTIFACT,Phase6,untracked,NO,
+audit_outputs/PILOT_REVIEW_INSTRUCTIONS.md,AUDIT_ARTIFACT,Phase6,untracked,NO,
+audit_outputs/pilot_review_metric_definitions.md,AUDIT_ARTIFACT,Phase6,untracked,NO,
+audit_outputs/final_change_inventory.csv,AUDIT_ARTIFACT,Phase6,untracked,NO,this file
+audit_outputs/final_change_inventory.md,AUDIT_ARTIFACT,Phase6,untracked,NO,
+audit_outputs/release_metrics.json,GENERATED_ARTIFACT,Phase2+,untracked,NO,regenerated release metrics
+audit_outputs/finalization_failure_ledger.csv,GENERATED_ARTIFACT,Phase1+,untracked,NO,
+audit_outputs/finalization_failure_ledger.md,GENERATED_ARTIFACT,Phase1+,untracked,NO,
+audit_outputs/patches/analyzer_nexus.patch,AUDIT_ARTIFACT,Phase2,untracked,NO,scoped analyzer patch
+audit_outputs/patches/new_nexus_files.patch,AUDIT_ARTIFACT,Phase2,untracked,NO,
+app/post_audit.py;app/system_routing.py;app/kb_adapter.py;app/mcp_routing.py;app/evidence_triage.py;app/cluster_log_extractor.py;app/artifact_retrieval.py (+ other new app/*.py),PRODUCTION_CODE,P0 (prior sessions),untracked,REVIEW_REQUIRED,"NEXUS P0 modules from earlier sessions; part of the feature but not edited in Phases 1-5; verify before commit"
+other ~90 modified + untracked files (app/static, app/decoders, app/products*, app/main.py, presentation decks, candidate CSVs, etc.),PRE_EXISTING_USER_WORK,unknown,mixed,NO,"pre-existing user work + generated outputs entangled in the tree; NOT cleanly separable; user must adjudicate before any commit"

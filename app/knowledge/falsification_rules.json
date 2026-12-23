@@ -1,0 +1,30 @@
+{
+  "_about": "Reporting-only falsification rules. These rules neither calculate RCA confidence nor affect verdict or posting-gate decisions.",
+  "reporting_bank_is_origin": {
+    "prediction": "first-error source register should name the same IP as the reporting bank",
+    "disproof": "first-error source names a DIFFERENT IP",
+    "command": "sv.socketN.uncore.ubox first/second error table",
+    "real_example": "HSD 16031734105 -- reporting bank CCF, first-error source PUNIT -> FALSIFIED, and PUNIT was confirmed correct via PPIN swap"
+  },
+  "injected_error_is_the_failure": {
+    "prediction": "failing MC_ADDR should match injected phys_addr in the SAME run",
+    "disproof": "failing address differs, or same channel fails at different addresses across runs",
+    "command": "compare per-run injected phys_addr vs MC_ADDR",
+    "real_example": "HSD 16031736237 -- MCCHAN7 failed at 3 different addresses across runs -> injection-artifact hypothesis FALSIFIED"
+  },
+  "seating_or_contact_issue": {
+    "prediction": "failure should NOT recur after reseat",
+    "disproof": "failure recurs on same channel after reseat",
+    "command": "check comments for reseat/swap + subsequent failure"
+  },
+  "single_component_defect": {
+    "prediction": "failure should follow the component across swaps",
+    "disproof": "failure stays with the slot/socket, not the part",
+    "command": "socket swap / platform swap, track PPIN"
+  },
+  "spontaneous_hardware_failure": {
+    "prediction": "no deliberate injection markers should be present",
+    "disproof": "APEI EINJ / fisher markers found in logs",
+    "command": "search the complete per-run log for APEI EINJ and fisher markers"
+  }
+}

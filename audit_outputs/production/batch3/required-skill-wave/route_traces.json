@@ -1,0 +1,667 @@
+[
+  {
+    "skill": "mca-log-analyzer",
+    "capability_id": "SKL-N03",
+    "input_kind": "synthetic; pinned disposable source tree",
+    "detected_intents": [
+      "MCA_DECODE"
+    ],
+    "selected": [
+      {
+        "capability_id": "SKL-N03",
+        "adapter": "mca-log-analyzer",
+        "type": "DOMAIN_SKILL",
+        "evidence_class": "MACHINE_DERIVED_DECODE",
+        "selection_reason": "matched evidence intents: MCA_DECODE"
+      },
+      {
+        "capability_id": "SKL-N03",
+        "adapter": "mca-log-analyzer",
+        "type": "DOMAIN_SKILL",
+        "evidence_class": "MACHINE_DERIVED_DECODE",
+        "selection_reason": "matched evidence intents: MCA_DECODE"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "candidates": [
+          "SKL-N03"
+        ],
+        "selected": "SKL-N03",
+        "rejected": [],
+        "selection_reason": "unresolved intent MCA_DECODE; best available SKILL by priority",
+        "intent": "MCA_DECODE",
+        "new_evidence": [
+          "SKL-N03"
+        ],
+        "contradictions": 0,
+        "remaining_intents": [
+          "MCA_DECODE"
+        ],
+        "termination": "",
+        "status": "PARTIAL"
+      },
+      {
+        "round": 2,
+        "candidates": [
+          "SKL-N03"
+        ],
+        "selected": "SKL-N03",
+        "rejected": [],
+        "selection_reason": "unresolved intent MCA_DECODE; best available SKILL by priority",
+        "intent": "MCA_DECODE",
+        "new_evidence": [
+          "SKL-N03"
+        ],
+        "contradictions": 0,
+        "remaining_intents": [],
+        "termination": "EVIDENCE_BLOCKED",
+        "status": "PARTIAL"
+      }
+    ],
+    "results": [
+      {
+        "skill_name": "mca-log-analyzer",
+        "skill_version": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+        "execution_status": "PARTIAL",
+        "evidence_records": [
+          {
+            "status": "0xBA00000C4A000402",
+            "bank": 4,
+            "mscod": 18944,
+            "mcacod": 1026,
+            "uncorrected": true,
+            "processor_context_corrupt": true,
+            "database_matches": 0,
+            "parser": "mca-log-analyzer",
+            "source": "provided_log",
+            "input_sha256": "5f9d7476e6386c4a853451e907e171421bb5726834e59ad3c36b7c81b3822d86"
+          }
+        ],
+        "derived_findings": {},
+        "provenance": {
+          "capability_id": "SKL-N03",
+          "intent": "MCA_DECODE",
+          "source": "plugins/dcg/xve/mca-log-analyzer/skills/mca-log-analyzer",
+          "verdict_authority": "NONE",
+          "input_sha256": "5f9d7476e6386c4a853451e907e171421bb5726834e59ad3c36b7c81b3822d86",
+          "implementation": "NEXUS native MCA variant",
+          "platform": "DMR"
+        },
+        "partial": true,
+        "warnings": [],
+        "errors": [],
+        "duration_ms": 92,
+        "evidence_class": "MACHINE_DERIVED_DECODE"
+      },
+      {
+        "skill_name": "mca-log-analyzer",
+        "skill_version": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+        "execution_status": "PARTIAL",
+        "evidence_records": [
+          {
+            "status": "0xBA00000C4A000402",
+            "bank": 4,
+            "mscod": 18944,
+            "mcacod": 1026,
+            "uncorrected": true,
+            "processor_context_corrupt": true,
+            "database_matches": 0,
+            "parser": "mca-log-analyzer",
+            "source": "provided_log",
+            "input_sha256": "5f9d7476e6386c4a853451e907e171421bb5726834e59ad3c36b7c81b3822d86"
+          }
+        ],
+        "derived_findings": {},
+        "provenance": {
+          "capability_id": "SKL-N03",
+          "intent": "MCA_DECODE",
+          "source": "plugins/dcg/xve/mca-log-analyzer/skills/mca-log-analyzer",
+          "verdict_authority": "NONE",
+          "input_sha256": "5f9d7476e6386c4a853451e907e171421bb5726834e59ad3c36b7c81b3822d86",
+          "implementation": "NEXUS native MCA variant",
+          "platform": "DMR"
+        },
+        "partial": true,
+        "warnings": [],
+        "errors": [],
+        "duration_ms": 75,
+        "evidence_class": "MACHINE_DERIVED_DECODE"
+      }
+    ],
+    "elapsed_s": 0.995,
+    "termination": "EVIDENCE_BLOCKED",
+    "requires_verdict_gate": true,
+    "confirmed_allowed": false,
+    "comparison_scope": "one requested implementation available per fixture",
+    "worker_faults": [
+      "WORKER_CRASHED",
+      "UNEXPECTED_SKILL_OUTPUT"
+    ]
+  },
+  {
+    "skill": "bios-log-analyzer",
+    "capability_id": "SKL-R01",
+    "input_kind": "synthetic; pinned disposable source tree",
+    "detected_intents": [
+      "BIOS_LOG_ANALYSIS"
+    ],
+    "selected": [
+      {
+        "capability_id": "SKL-R01",
+        "adapter": "bios-log-analyzer",
+        "type": "DOMAIN_SKILL",
+        "evidence_class": "MACHINE_DERIVED_DECODE",
+        "selection_reason": "matched evidence intents: BIOS_LOG_ANALYSIS"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "candidates": [
+          "SKL-R01"
+        ],
+        "selected": "SKL-R01",
+        "rejected": [],
+        "selection_reason": "unresolved intent BIOS_LOG_ANALYSIS; best available SKILL by priority",
+        "intent": "BIOS_LOG_ANALYSIS",
+        "new_evidence": [
+          "SKL-R01"
+        ],
+        "contradictions": 0,
+        "remaining_intents": [],
+        "termination": "COMPLETE",
+        "status": "SUCCESS"
+      }
+    ],
+    "results": [
+      {
+        "skill_name": "bios-log-analyzer",
+        "skill_version": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+        "execution_status": "SUCCESS",
+        "evidence_records": [
+          {
+            "type": "MCHECK",
+            "code": "0x250E",
+            "parser": "bios-log-analyzer",
+            "source": "provided_log",
+            "input_sha256": "77de6fe7cf0278367cf31bbe5ff2939afd153b40171976ece5a4999fc7101413"
+          }
+        ],
+        "derived_findings": {},
+        "provenance": {
+          "capability_id": "SKL-R01",
+          "intent": "BIOS_LOG_ANALYSIS",
+          "source": "plugins/dcg/xve/bios-log-analyzer/skills/bios-log-analyzer",
+          "verdict_authority": "NONE",
+          "input_sha256": "77de6fe7cf0278367cf31bbe5ff2939afd153b40171976ece5a4999fc7101413",
+          "implementation": "NEXUS bundled XVE parser",
+          "platform": "DMR"
+        },
+        "partial": false,
+        "warnings": [],
+        "errors": [],
+        "duration_ms": 145,
+        "evidence_class": "MACHINE_DERIVED_DECODE"
+      }
+    ],
+    "elapsed_s": 0.714,
+    "termination": "COMPLETE",
+    "requires_verdict_gate": true,
+    "confirmed_allowed": false,
+    "comparison_scope": "one requested implementation available per fixture",
+    "worker_faults": [
+      "WORKER_CRASHED",
+      "UNEXPECTED_SKILL_OUTPUT"
+    ]
+  },
+  {
+    "skill": "bios-source-analysis",
+    "capability_id": "SKL-R02",
+    "input_kind": "synthetic; pinned disposable source tree",
+    "detected_intents": [
+      "BIOS_LOG_ANALYSIS",
+      "BIOS_SOURCE_ANALYSIS"
+    ],
+    "selected": [
+      {
+        "capability_id": "SKL-R02",
+        "adapter": "bios-source-analysis",
+        "type": "DOMAIN_SKILL",
+        "evidence_class": "SOURCE_CONTEXT",
+        "selection_reason": "matched evidence intents: BIOS_SOURCE_ANALYSIS"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "candidates": [
+          "SKL-R02"
+        ],
+        "selected": "SKL-R02",
+        "rejected": [],
+        "selection_reason": "unresolved intent BIOS_SOURCE_ANALYSIS; best available SKILL by priority",
+        "intent": "BIOS_SOURCE_ANALYSIS",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [
+          "BIOS_LOG_ANALYSIS"
+        ],
+        "termination": "",
+        "status": "SUCCESS"
+      },
+      {
+        "round": 2,
+        "candidates": [],
+        "selected": null,
+        "rejected": [],
+        "selection_reason": "none justified",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [
+          "BIOS_LOG_ANALYSIS"
+        ],
+        "termination": "NO_ADDITIONAL_CAPABILITY"
+      }
+    ],
+    "results": [
+      {
+        "skill_name": "bios-source-analysis",
+        "skill_version": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+        "execution_status": "SUCCESS",
+        "evidence_records": [
+          {
+            "source_file": "Example.c",
+            "function_or_symbol": "InitDriver",
+            "source_line": 1,
+            "source_commit": "a95c6e2301e8afcb68d80ca747088e975e3b2a5f"
+          }
+        ],
+        "derived_findings": {},
+        "provenance": {
+          "capability_id": "SKL-R02",
+          "intent": "BIOS_SOURCE_ANALYSIS",
+          "source": "plugins/dcg/sfe/intel-prompt-plugin/skills/bios-source-analysis",
+          "verdict_authority": "NONE",
+          "input_sha256": "1b37de4969c98e3fbdbd51284435ea5ff032844af0fc85167e3db7bc2dec941a",
+          "implementation": "NEXUS pinned local source lookup; symbol matches only"
+        },
+        "partial": false,
+        "warnings": [],
+        "errors": [],
+        "duration_ms": 660,
+        "evidence_class": "SOURCE_CONTEXT"
+      }
+    ],
+    "elapsed_s": 1.304,
+    "termination": "NO_ADDITIONAL_CAPABILITY",
+    "requires_verdict_gate": true,
+    "confirmed_allowed": false,
+    "comparison_scope": "one requested implementation available per fixture",
+    "worker_faults": [
+      "WORKER_CRASHED",
+      "UNEXPECTED_SKILL_OUTPUT"
+    ]
+  },
+  {
+    "skill": "linux-kernel-analysis",
+    "capability_id": "SKL-R03",
+    "input_kind": "synthetic; pinned disposable source tree",
+    "detected_intents": [
+      "KERNEL_ANALYSIS",
+      "FIND_FIRST_FAILURE",
+      "FIND_SPEC_CONTEXT"
+    ],
+    "selected": [
+      {
+        "capability_id": "SKL-R03",
+        "adapter": "linux-kernel-analysis",
+        "type": "DOMAIN_SKILL",
+        "evidence_class": "MACHINE_AND_SOURCE_CONTEXT",
+        "selection_reason": "matched evidence intents: KERNEL_ANALYSIS"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "candidates": [
+          "SKL-R03"
+        ],
+        "selected": "SKL-R03",
+        "rejected": [],
+        "selection_reason": "unresolved intent KERNEL_ANALYSIS; best available SKILL by priority",
+        "intent": "KERNEL_ANALYSIS",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [
+          "FIND_FIRST_FAILURE",
+          "FIND_SPEC_CONTEXT"
+        ],
+        "termination": "",
+        "status": "SUCCESS"
+      },
+      {
+        "round": 2,
+        "candidates": [],
+        "selected": null,
+        "rejected": [],
+        "selection_reason": "none justified",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [
+          "FIND_FIRST_FAILURE",
+          "FIND_SPEC_CONTEXT"
+        ],
+        "termination": "EVIDENCE_BLOCKED"
+      }
+    ],
+    "results": [
+      {
+        "skill_name": "linux-kernel-analysis",
+        "skill_version": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+        "execution_status": "SUCCESS",
+        "evidence_records": [
+          {
+            "source_file": "Example.c",
+            "function_or_symbol": "InitDriver",
+            "source_line": 1,
+            "source_commit": "a95c6e2301e8afcb68d80ca747088e975e3b2a5f"
+          }
+        ],
+        "derived_findings": {
+          "stack_symbols": [],
+          "first_failure_marker": "kernel panic",
+          "first_failure_line": 1,
+          "machine_check_marker_present": false,
+          "machine_check_causality": "NOT_ESTABLISHED"
+        },
+        "provenance": {
+          "capability_id": "SKL-R03",
+          "intent": "KERNEL_ANALYSIS",
+          "source": "plugins/dcg/sfe/intel-prompt-plugin/skills/linux-kernel-analysis",
+          "verdict_authority": "NONE",
+          "input_sha256": "4ac9d67c8cfa546c2d6b2da284324186cea53f2b19cbc9ab46b60dfc73392f81",
+          "implementation": "NEXUS pinned local source lookup; symbol matches only"
+        },
+        "partial": false,
+        "warnings": [],
+        "errors": [],
+        "duration_ms": 625,
+        "evidence_class": "MACHINE_AND_SOURCE_CONTEXT"
+      }
+    ],
+    "elapsed_s": 1.124,
+    "termination": "EVIDENCE_BLOCKED",
+    "requires_verdict_gate": true,
+    "confirmed_allowed": false,
+    "comparison_scope": "one requested implementation available per fixture",
+    "worker_faults": [
+      "WORKER_CRASHED",
+      "UNEXPECTED_SKILL_OUTPUT"
+    ]
+  },
+  {
+    "skill": "hsdes-full-investigation",
+    "capability_id": "SKL-R04",
+    "input_kind": "synthetic; pinned disposable source tree",
+    "detected_intents": [
+      "HSD_FULL_INVESTIGATION"
+    ],
+    "selected": [
+      {
+        "capability_id": "SKL-R04",
+        "adapter": "hsdes-full-investigation",
+        "type": "DOMAIN_SKILL",
+        "evidence_class": "HISTORICAL_CONTEXT",
+        "selection_reason": "matched evidence intents: HSD_FULL_INVESTIGATION"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "candidates": [
+          "SKL-R04"
+        ],
+        "selected": "SKL-R04",
+        "rejected": [],
+        "selection_reason": "unresolved intent HSD_FULL_INVESTIGATION; best available SKILL by priority",
+        "intent": "HSD_FULL_INVESTIGATION",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [
+          "HSD_FULL_INVESTIGATION"
+        ],
+        "termination": "",
+        "status": "PARTIAL"
+      },
+      {
+        "round": 2,
+        "candidates": [],
+        "selected": null,
+        "rejected": [
+          {
+            "capability_id": "SKL-R04",
+            "intent": "HSD_FULL_INVESTIGATION",
+            "reason": "DUPLICATE_ROUTE"
+          }
+        ],
+        "selection_reason": "none justified",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [
+          "HSD_FULL_INVESTIGATION"
+        ],
+        "termination": "DUPLICATE_ROUTE_PREVENTED"
+      }
+    ],
+    "results": [
+      {
+        "skill_name": "hsdes-full-investigation",
+        "skill_version": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+        "execution_status": "PARTIAL",
+        "evidence_records": [],
+        "derived_findings": {
+          "present_sections": [
+            "metadata"
+          ],
+          "missing_sections": [
+            "description",
+            "comments",
+            "attachments",
+            "related",
+            "history"
+          ],
+          "next_debug": "Collect missing evidence before evaluating a hypothesis"
+        },
+        "provenance": {
+          "capability_id": "SKL-R04",
+          "intent": "HSD_FULL_INVESTIGATION",
+          "source": "plugins/dcg/sfe/intel-prompt-plugin/skills/hsdes-full-investigation",
+          "verdict_authority": "NONE",
+          "input_sha256": "1354bed79db0b593d19c99ae47955d8594cf8c13a9c35db5421c8bb64bb942d5",
+          "implementation": "NEXUS offline completeness projection only"
+        },
+        "partial": true,
+        "warnings": [],
+        "errors": [],
+        "duration_ms": 0,
+        "evidence_class": "HISTORICAL_CONTEXT"
+      }
+    ],
+    "elapsed_s": 0.48,
+    "termination": "DUPLICATE_ROUTE_PREVENTED",
+    "requires_verdict_gate": true,
+    "confirmed_allowed": false,
+    "comparison_scope": "one requested implementation available per fixture",
+    "worker_faults": [
+      "WORKER_CRASHED",
+      "UNEXPECTED_SKILL_OUTPUT"
+    ]
+  },
+  {
+    "skill": "hsdes-query-progress",
+    "capability_id": "CORE-026",
+    "input_kind": "synthetic; pinned disposable source tree",
+    "detected_intents": [
+      "HSD_QUERY_PROGRESS"
+    ],
+    "selected": [
+      {
+        "capability_id": "CORE-026",
+        "adapter": "hsdes-query-progress",
+        "type": "DOMAIN_SKILL",
+        "evidence_class": "RETRIEVAL_METADATA",
+        "selection_reason": "matched evidence intents: HSD_QUERY_PROGRESS"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "candidates": [
+          "CORE-026"
+        ],
+        "selected": "CORE-026",
+        "rejected": [],
+        "selection_reason": "unresolved intent HSD_QUERY_PROGRESS; best available SKILL by priority",
+        "intent": "HSD_QUERY_PROGRESS",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [
+          "HSD_QUERY_PROGRESS"
+        ],
+        "termination": "",
+        "status": "PARTIAL"
+      },
+      {
+        "round": 2,
+        "candidates": [],
+        "selected": null,
+        "rejected": [
+          {
+            "capability_id": "CORE-026",
+            "intent": "HSD_QUERY_PROGRESS",
+            "reason": "DUPLICATE_ROUTE"
+          }
+        ],
+        "selection_reason": "none justified",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [
+          "HSD_QUERY_PROGRESS"
+        ],
+        "termination": "DUPLICATE_ROUTE_PREVENTED"
+      }
+    ],
+    "results": [
+      {
+        "skill_name": "hsdes-query-progress",
+        "skill_version": "UNVERIFIED",
+        "execution_status": "PARTIAL",
+        "evidence_records": [],
+        "derived_findings": {
+          "state": "PAUSED_TIMEOUT",
+          "pages": null,
+          "next_start": null,
+          "raw_rows_fetched": null,
+          "unique_rows": null,
+          "total_reported": null
+        },
+        "provenance": {
+          "capability_id": "CORE-026",
+          "intent": "HSD_QUERY_PROGRESS",
+          "source": "",
+          "verdict_authority": "NONE",
+          "input_sha256": "7ca9ef398c8718de5e25029190782b5b8c3a33effd1aff43f28e8c89b75ab233",
+          "implementation": "NEXUS pager metadata projection; exact skill unverified"
+        },
+        "partial": true,
+        "warnings": [],
+        "errors": [],
+        "duration_ms": 87,
+        "evidence_class": "RETRIEVAL_METADATA"
+      }
+    ],
+    "elapsed_s": 0.47,
+    "termination": "DUPLICATE_ROUTE_PREVENTED",
+    "requires_verdict_gate": true,
+    "confirmed_allowed": false,
+    "comparison_scope": "one requested implementation available per fixture",
+    "worker_faults": [
+      "WORKER_CRASHED",
+      "UNEXPECTED_SKILL_OUTPUT"
+    ]
+  },
+  {
+    "skill": "openbmc-source-analysis",
+    "capability_id": "SKL-R05",
+    "input_kind": "synthetic; pinned disposable source tree",
+    "detected_intents": [
+      "OPENBMC_SOURCE_ANALYSIS"
+    ],
+    "selected": [
+      {
+        "capability_id": "SKL-R05",
+        "adapter": "openbmc-source-analysis",
+        "type": "DOMAIN_SKILL",
+        "evidence_class": "SOURCE_CONTEXT",
+        "selection_reason": "matched evidence intents: OPENBMC_SOURCE_ANALYSIS"
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "candidates": [
+          "SKL-R05"
+        ],
+        "selected": "SKL-R05",
+        "rejected": [],
+        "selection_reason": "unresolved intent OPENBMC_SOURCE_ANALYSIS; best available SKILL by priority",
+        "intent": "OPENBMC_SOURCE_ANALYSIS",
+        "new_evidence": [],
+        "contradictions": 0,
+        "remaining_intents": [],
+        "termination": "COMPLETE",
+        "status": "SUCCESS"
+      }
+    ],
+    "results": [
+      {
+        "skill_name": "openbmc-source-analysis",
+        "skill_version": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+        "execution_status": "SUCCESS",
+        "evidence_records": [
+          {
+            "source_file": "Example.c",
+            "function_or_symbol": "InitDriver",
+            "source_line": 1,
+            "source_commit": "a95c6e2301e8afcb68d80ca747088e975e3b2a5f"
+          }
+        ],
+        "derived_findings": {},
+        "provenance": {
+          "capability_id": "SKL-R05",
+          "intent": "OPENBMC_SOURCE_ANALYSIS",
+          "source": "plugins/dcg/sfe/intel-prompt-plugin/skills/openbmc-source-analysis",
+          "verdict_authority": "NONE",
+          "input_sha256": "0752c8c215073b269dc80f6a0355e0546d8652616cccabecf7b2be82b96772dc",
+          "implementation": "NEXUS pinned local source lookup; symbol matches only"
+        },
+        "partial": false,
+        "warnings": [],
+        "errors": [],
+        "duration_ms": 556,
+        "evidence_class": "SOURCE_CONTEXT"
+      }
+    ],
+    "elapsed_s": 0.99,
+    "termination": "COMPLETE",
+    "requires_verdict_gate": true,
+    "confirmed_allowed": false,
+    "comparison_scope": "one requested implementation available per fixture",
+    "worker_faults": [
+      "WORKER_CRASHED",
+      "UNEXPECTED_SKILL_OUTPUT"
+    ]
+  }
+]

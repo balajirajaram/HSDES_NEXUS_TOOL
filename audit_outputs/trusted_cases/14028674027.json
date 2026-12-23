@@ -1,0 +1,31 @@
+{
+  "hsd_id": "14028674027",
+  "retrieval_status": "PARTIAL",
+  "pass1_blind_decoded_evidence": {
+    "owning_ip": "N/A",
+    "owner_family": "N/A",
+    "bank": "N/A",
+    "mcacod": "N/A",
+    "mscod": "N/A",
+    "reporting_ip": "N/A",
+    "first_error": "N/A",
+    "chronology": "CHRONOLOGY_NOT_ESTABLISHED",
+    "verdict": "WORKING HYPOTHESIS",
+    "confidence_state": "48",
+    "evidence_blocked": false,
+    "machine_evidence_present": true,
+    "lines_scanned": 307551,
+    "attachments_fetched": 4,
+    "contradiction": false,
+    "next_action": ""
+  },
+  "pass2_historical_claims": {
+    "title": "[CSE_DAIV BEAT][RAS][Alibaba] [GNR-AP] [Xuanwu3.0] [Lab] OS crash probabilistically after UCE Fatal error injected into Alibaba 128GB memory",
+    "component": "platform.ras",
+    "owner": "tiangeng",
+    "status": "open",
+    "report_type": "escape_analysis",
+    "reason": "clone",
+    "comments_count": 5
+  }
+}

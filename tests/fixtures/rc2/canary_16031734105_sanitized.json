@@ -1,0 +1,58 @@
+{
+  "_provenance": "Structural facts only, derived offline from the saved 16031734105 canary result. Hostnames, device serial identifiers, addresses, timestamps, comments, log text and credentials are removed. Attachment names are replaced by generic labels.",
+  "source_case": "16031734105",
+  "title_platform_name": "CWF_AP",
+  "family_field": "Birch Stream Platform",
+  "rc1_recorded_outcome": {
+    "verdict": "CONFIRMED ROOT CAUSE",
+    "confidence_band": "Insufficient evidence",
+    "confidence_pct": 54,
+    "rca_completeness_pct": 40,
+    "analysis_partial": false,
+    "attachments_listed": 11,
+    "attachments_fetched": 11,
+    "attachment_wording": "downloaded & scanned",
+    "decoder_platform_used": "GNR",
+    "mechanism_hypothesis_text": "Corrected machine-check (MCA)"
+  },
+  "primary_bank": {
+    "state": "PRIMARY_BANK_NOT_ESTABLISHED",
+    "reason": "multiple_equally_ranked_fatal_banks_without_first_error_evidence",
+    "candidate_banks": ["0", "4", "6"]
+  },
+  "fatal_statuses": [
+    {"bank": "6", "bank_unit": "Punit (CPU Uncore)", "status": "0xBA0000004A000402"},
+    {"bank": "4", "bank_unit": "IIO/Ubox/SCF (CPU Uncore)", "status": "0xFA0000000002040C"},
+    {"bank": "0", "bank_unit": "IFU (Core)", "status": "0xB200000000000400"}
+  ],
+  "ierr_rows": [
+    {"socket": "0", "type": "IERR", "priority": "First", "source_unit": "None", "note": "No error logged"},
+    {"socket": "1", "type": "IERR", "priority": "First", "source_unit": "punit_unit_A", "note": "Ierr logged from punit_unit_A"},
+    {"socket": "1", "type": "IERR", "priority": "Second", "source_unit": "None", "note": "No error logged"}
+  ],
+  "attachments": [
+    {"label": "ATT_01", "kind": "statuscope", "partial": false},
+    {"label": "ATT_02", "kind": "crashdump", "partial": false},
+    {"label": "ATT_03", "kind": "crashdump", "partial": false},
+    {"label": "ATT_04", "kind": "archive", "partial": false},
+    {"label": "ATT_05", "kind": "pythonsv", "partial": true, "reason": "transfer capped before end of file", "bytes_retrieved": 8000000}
+  ],
+  "retrieval": [
+    {"source": "LOG_EXTRACTOR", "state": "DOWNLOAD_FAILED", "failure_category": "TLS_FAILURE"},
+    {"source": "HSDES attachments", "state": "ANALYZED_EVIDENCE_FOUND"},
+    {"source": "Axon", "state": "DOWNLOAD_FAILED"}
+  ],
+  "tls_config": {
+    "extractor_ca_setting": "relative filename, no directory",
+    "resolved_against": "process working directory",
+    "ca_file_present_in_run_tree": false,
+    "hsdes_ca_configured": true,
+    "failure": "TLS_FAILURE"
+  },
+  "expected_after_rc2": {
+    "verdict_is_confirmed": false,
+    "required_blockers": ["PRIMARY_BANK_NOT_ESTABLISHED", "PARTIAL_ATTACHMENT", "RETRIEVAL_FAILURE"],
+    "analysis_partial": true,
+    "attachment_wording_must_not_contain": "downloaded & scanned"
+  }
+}

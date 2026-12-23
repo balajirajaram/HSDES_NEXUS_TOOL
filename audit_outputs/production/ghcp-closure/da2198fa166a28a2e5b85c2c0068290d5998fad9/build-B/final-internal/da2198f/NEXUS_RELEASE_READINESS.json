@@ -1,0 +1,33 @@
+{
+  "blind_golden": {
+    "fixture_identities": 48,
+    "inputs": {
+      "NO_SEPARATE_MACHINE_ARTIFACT": 48
+    },
+    "result": "NOT_RUN",
+    "truth_sources": 46
+  },
+  "capabilities": {
+    "DEPENDENCY_BLOCKED": 20,
+    "IMPLEMENTATION_INCOMPLETE": 1,
+    "IMPLEMENTED_NOT_YET_QUALIFIED": 121
+  },
+  "components": {
+    "core_benchmark": "NOT_RUN",
+    "pytest": "NOT_RUN",
+    "release_metrics": "NOT_RUN",
+    "tracked_source_scan": "PASS (standalone)",
+    "unittest": "NOT_RUN"
+  },
+  "full_regression": "NOT_RUN",
+  "live_authority": "NOT_GRANTED: separate provider, READ operation, exact target digest, SHA, budget, deadline, audit and kill switch required",
+  "operations_drills": {
+    "PASS": 11
+  },
+  "profiles": {
+    "NOT_RUN": 259,
+    "PASS": 241
+  },
+  "source_commit": "da2198fa166a28a2e5b85c2c0068290d5998fad9",
+  "verdict": "QUALIFICATION_INCOMPLETE"
+}

@@ -1,0 +1,48 @@
+﻿{
+    "utc":  "2026-11-19T11:13:38.4936066Z",
+    "steps":  [
+
+              ],
+    "archived_previous_run":  {
+                                  "archive_path":  "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\canary\\archive\\rc1_failed_canary_20261119_164338",
+                                  "files_before":  4,
+                                  "files_after_move":  4,
+                                  "bytes_after_move":  19659599,
+                                  "old_root_exists_after":  false
+                              },
+    "new_root":  "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\canary\\data_rc2",
+    "new_root_total_files":  0,
+    "new_root_directories":  [
+                                 "bulk",
+                                 "kb",
+                                 "logs",
+                                 "reports",
+                                 "runs",
+                                 "temporary",
+                                 "temporary\\axon"
+                             ],
+    "store_file_counts":  {
+                              "kb":  0,
+                              "reports":  0,
+                              "bulk_checkpoints":  0,
+                              "run_state":  0,
+                              "temporary":  0,
+                              "logs":  0
+                          },
+    "retrieval_cache":  "in-memory only (no disk path); empty at process start",
+    "CANARY_DATA_ROOT_CLEAN":  "PASS",
+    "acl":  [
+                "NT AUTHORITY\\SYSTEM:FullControl",
+                "GAR\\rbalaji:FullControl"
+            ],
+    "acl_inheritance_removed":  true,
+    "answer_key":  {
+                       "dev_answer_key_path":  "C:\\Users\\rbalaji\\OneDrive - Intel Corporation\\Documents\\Intel\\projects_GHCP\\Auto_HSD_analyser_RDT and UPI\\golden_cases",
+                       "dev_answer_key_inside_data_root":  false,
+                       "rc_answer_key_path":  "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\rc\\nexus-canary-rc2\\golden_cases",
+                       "rc_answer_key_inside_data_root":  false,
+                       "answer_key_like_files_in_data_root":  0,
+                       "note":  "NEXUS_VALIDATION_DATA_DIR must point at the answer key OUTSIDE the data root; config.validate_data_isolation enforces VALIDATION_DATA_MUST_BE_SEPARATE at startup."
+                   },
+    "ANSWER_KEY_EXPOSURE_CHECK":  "PASS"
+}

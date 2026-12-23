@@ -1,0 +1,31 @@
+{
+  "hsd_id": "14028673943",
+  "retrieval_status": "SUCCESS",
+  "pass1_blind_decoded_evidence": {
+    "owning_ip": "DDR_MCCHAN7 (Memory (Uncore))",
+    "owner_family": "ddr_mcchan7 (memory (uncore))",
+    "bank": "20",
+    "mcacod": "0x0090",
+    "mscod": "0x0080",
+    "reporting_ip": "DDR_MCCHAN7 (Memory (Uncore))",
+    "first_error": "N/A",
+    "chronology": "CHRONOLOGY_NOT_ESTABLISHED",
+    "verdict": "WORKING HYPOTHESIS",
+    "confidence_state": "60",
+    "evidence_blocked": false,
+    "machine_evidence_present": true,
+    "lines_scanned": 26304,
+    "attachments_fetched": 4,
+    "contradiction": true,
+    "next_action": "capture the DDR_MCCHAN7 (Memory (Uncore)) TOR entry owner."
+  },
+  "pass2_historical_claims": {
+    "title": "[CSE_DAIV BEAT][RAS][Lenovo][BHS][GNR] MCE occurred after ADDDC bank VLS promote to Rank VLS.",
+    "component": "platform.ras",
+    "owner": "tiangeng",
+    "status": "implemented",
+    "report_type": "escape_analysis",
+    "reason": "",
+    "comments_count": 7
+  }
+}

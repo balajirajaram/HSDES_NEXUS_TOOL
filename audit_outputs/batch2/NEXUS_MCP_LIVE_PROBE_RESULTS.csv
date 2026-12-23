@@ -1,0 +1,4 @@
+adapter,server_name,server_version,transport,config_source,status,tools_total,read_tools,blocked_tools,blocked_by_class,allowlisted,schema_set_hash,probe_tool,probe_state,probe_elapsed_s,router_selected,router_termination,clean_shutdown,auth_note,failure
+hsdes_official,hsdes,3.3.0,stdio,mcp.json,BLOCKED_WRITE_CAPABILITY,17,11,6,"{""UNKNOWN"": 6}",similar,b14c4b8f05b566b8,similar,OK,11.24,cap.mcp.hsdes_official,COMPLETE,YES,,
+wiki_jira,Intel Wiki,2.14.5,stdio,mcp.json,AVAILABLE,0,0,0,{},,e3b0c44298fc1c14,,NO_SAFE_PROBE,,,,YES,AUTH_INPUT_REQUIRED:CONFLUENCE_PERSONAL_TOKEN,NO_ALLOWLISTED_READ_TOOL_WITH_SATISFIABLE_ARGS
+redfish,,,stdio,.mcp.json,MALFORMED_RESPONSE,,,,,,,,FAILED,,,,YES,,MALFORMED_RESPONSE:MALFORMED_RESPONSE:NOT_JSON

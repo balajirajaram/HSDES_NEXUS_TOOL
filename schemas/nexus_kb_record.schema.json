@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://intel.internal/nexus/schemas/nexus_kb_record.schema.json",
+  "title": "NEXUS publishable KB record",
+  "description": "A sanitized, reviewer-approved knowledge-base record eligible for publication to a shared store. Raw HSD attachments, logs, secrets, and confidential material must never appear here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "schema_version",
+    "product",
+    "platform",
+    "sanitized_signature",
+    "validated_rca_summary",
+    "provenance_refs",
+    "reviewer",
+    "approval_state",
+    "created_at",
+    "updated_at",
+    "source_hash"
+  ],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1, "description": "Stable, immutable record identifier."},
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "product": {"type": "string", "minLength": 1, "description": "Product family, e.g. GNR/SRF/CWF/DMR/COR."},
+    "platform": {"type": "string", "minLength": 1},
+    "sanitized_signature": {"type": "string", "minLength": 1, "description": "Volatile-token-stripped failure signature (no serials, UUIDs, timestamps, raw addresses)."},
+    "validated_rca_summary": {"type": "string", "minLength": 1, "description": "Reviewer-validated root-cause summary; machine evidence based."},
+    "provenance_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string"},
+      "description": "Immutable references (HSD IDs, Axon UUIDs, spec doc IDs). Never raw content."
+    },
+    "reviewer": {"type": "string", "minLength": 1, "description": "Identity of the approving reviewer."},
+    "approval_state": {"type": "string", "enum": ["DRAFT", "IN_REVIEW", "APPROVED", "REJECTED"]},
+    "validation_level": {"type": "string", "enum": ["LEVEL_1_OPINION", "LEVEL_2_AGREEMENT", "LEVEL_3_REPRODUCED", "LEVEL_4_FIX_VALIDATED", "UNKNOWN"]},
+    "created_at": {"type": "string", "description": "ISO-8601 creation timestamp."},
+    "updated_at": {"type": "string", "description": "ISO-8601 last-update timestamp."},
+    "source_hash": {"type": "string", "minLength": 1, "description": "Content hash used for duplicate/conflict detection."},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "notes": {"type": "string"}
+  }
+}

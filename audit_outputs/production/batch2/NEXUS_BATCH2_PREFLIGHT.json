@@ -1,0 +1,41 @@
+{
+  "batch1_commit_expected": "71711e3af15a8a032bbc9ad5a0f0fc3b500f3915",
+  "batch1": {
+    "worktree": "nexus-full-closure-batch1",
+    "head": "71711e3af15a8a032bbc9ad5a0f0fc3b500f3915",
+    "dirty_files": 1,
+    "dirty_ignoring_line_endings": 0
+  },
+  "rc3": {
+    "worktree": "nexus-canary-rc3",
+    "head": "702b2893e88b6a07a9fc0e4e3aab28d1254cf99d",
+    "dirty_files": 0,
+    "dirty_ignoring_line_endings": 0
+  },
+  "rc4": {
+    "worktree": "nexus-canary-rc4",
+    "head": "62f86bfc693ac63ca8520aa6fceeb4e57649e9ca",
+    "dirty_files": 0,
+    "dirty_ignoring_line_endings": 0
+  },
+  "batch2": {
+    "worktree": "nexus-full-closure-batch2",
+    "head": "f9e36888ba57256d9cfc3d2e640fb38382d117b2",
+    "dirty_files": 0,
+    "dirty_ignoring_line_endings": 0
+  },
+  "batch2_branch": "release/nexus-full-closure-batch2",
+  "batch2_parent_is_batch1": true,
+  "pse_csv_present": false,
+  "safety": {
+    "hsdes_writes": "OFF",
+    "posting": "OFF",
+    "automatic_ssh": "OFF",
+    "unsafe_pythonsv": "OFF",
+    "tls": "ON",
+    "redaction": "ON",
+    "answer_key_isolation": "ON",
+    "mcp_routing_flag_default": "OFF",
+    "false_confirmed_rca_target": 0
+  }
+}

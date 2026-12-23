@@ -1,0 +1,55 @@
+{
+  "base_commit": "ec6041376b8c4eb7e6d28faf8f988082d04b1d5a",
+  "branch": "release/nexus-overnight",
+  "commit": "6b49644b21f3919583458e80f23ededa32697245",
+  "configuration_fingerprint_sha256": "b118e2f9baef3c5b7a79fcbdbe357d9f66b50cc6bd668c0ecc078c87ce1f07a6",
+  "dependency_state": {
+    "requirements-production.txt": {
+      "entries": 11,
+      "pinned": 11,
+      "sha256": "4e0e97060225d8aeb1ccd620b3aace81f54f0cff9f50da9b88d1931a04ca62da"
+    },
+    "requirements.txt": {
+      "entries": 13,
+      "pinned": 1,
+      "sha256": "6d7de30655b491e11f84d9eed89e0e9294a7cb123657ee9cf4854575acda3277"
+    }
+  },
+  "dirty_paths": [],
+  "feature_flag_defaults": {
+    "HSDES_WRITE_ENABLED": "false",
+    "NEXUS_ENABLE_ACPI_SPECIALIST": "false",
+    "NEXUS_ENABLE_AUTONOMOUS_ROUTING": "false",
+    "NEXUS_ENABLE_AXON_SPECIALIST": "false",
+    "NEXUS_ENABLE_BIOS_POST_DECODER": "false",
+    "NEXUS_ENABLE_BULK_LEARNING": "false",
+    "NEXUS_ENABLE_CPLD_SPECIALIST": "false",
+    "NEXUS_ENABLE_EXTERNAL_CRASH_PARSER": "false",
+    "NEXUS_ENABLE_HANDBOOK_GUIDANCE": "false",
+    "NEXUS_ENABLE_HISTORICAL_LOOKUP": "false",
+    "NEXUS_ENABLE_ITERATIVE_ROUTING": "false",
+    "NEXUS_ENABLE_LOG_ROTATION": "false",
+    "NEXUS_ENABLE_MANAGEABILITY_SPECIALIST": "false",
+    "NEXUS_ENABLE_MCA_SPECIALIST": "false",
+    "NEXUS_ENABLE_MCP_ROUTING": "false",
+    "NEXUS_ENABLE_POST_MERGE_CHECK": "false",
+    "NEXUS_ENABLE_PROCESS_ISOLATION": "false",
+    "NEXUS_ENABLE_PYTHONSV_READONLY": "false",
+    "NEXUS_ENABLE_RETENTION_PLAN": "false",
+    "NEXUS_ENABLE_RETRIEVAL_CACHE": "false",
+    "NEXUS_ENABLE_SECURITY_SPECIALIST": "false",
+    "NEXUS_ENABLE_TARGETED_LOG_SEARCH": "false",
+    "NEXUS_ENABLE_VALUE_CLASSIFICATION": "false",
+    "NEXUS_HOLDOUT_FRACTION": "0",
+    "NEXUS_PYTHONSV_RUNTIME_AUTHORIZED": "false"
+  },
+  "feature_register_counts": {},
+  "fingerprint_note": "preflight fingerprint over version, commit, flag defaults and dependency hashes (not the canary runtime fingerprint)",
+  "git_tree_object": "7faeb39a92b22be6dcc36138da2cddaed846a2c9",
+  "source_tree_sha256": "27589e49f4d70b5d4cfb151efc8a0b4a2439f841a237c8f372492dff3cb5ee0c",
+  "starting_tree_state": "CLEAN",
+  "tracked_file_count": 621,
+  "version": "1.0.0-rc.4",
+  "worktree_path": "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\rc\\nexus-overnight",
+  "worktrees": []
+}

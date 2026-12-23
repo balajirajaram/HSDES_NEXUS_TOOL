@@ -1,0 +1,82 @@
+{
+  "base_commit": "a3c053dcd5f1b6e0f03a18fb1cf0f2113b51098e",
+  "branch": "release/nexus-overnight",
+  "commit": "3cecbd7c0ceec67b9aedbbcf40934096fe7500dd",
+  "configuration_fingerprint_sha256": "56a5a77062456b988f3113eed2afee3c6acdf229e11fb3cc9e86d5619e1eb3b4",
+  "dependency_state": {
+    "installed_freeze": {
+      "packages": 39,
+      "sha256": "046fb4dc4c992ca33c2e8ed8afa95a103cda810f38ed048334e30af88eb67dbc"
+    },
+    "requirements-production.txt": {
+      "entries": 11,
+      "pinned": 11,
+      "sha256": "4e0e97060225d8aeb1ccd620b3aace81f54f0cff9f50da9b88d1931a04ca62da"
+    },
+    "requirements.txt": {
+      "entries": 13,
+      "pinned": 1,
+      "sha256": "6d7de30655b491e11f84d9eed89e0e9294a7cb123657ee9cf4854575acda3277"
+    }
+  },
+  "dirty_paths": [],
+  "feature_flag_defaults": {
+    "HSDES_WRITE_ENABLED": "false",
+    "NEXUS_ENABLE_ACPI_SPECIALIST": "false",
+    "NEXUS_ENABLE_AUTONOMOUS_ROUTING": "false",
+    "NEXUS_ENABLE_AXON_SPECIALIST": "false",
+    "NEXUS_ENABLE_BIOS_POST_DECODER": "false",
+    "NEXUS_ENABLE_BULK_LEARNING": "false",
+    "NEXUS_ENABLE_CPLD_SPECIALIST": "false",
+    "NEXUS_ENABLE_EXTERNAL_CRASH_PARSER": "false",
+    "NEXUS_ENABLE_HANDBOOK_GUIDANCE": "false",
+    "NEXUS_ENABLE_HISTORICAL_LOOKUP": "false",
+    "NEXUS_ENABLE_ITERATIVE_ROUTING": "false",
+    "NEXUS_ENABLE_LOG_ROTATION": "false",
+    "NEXUS_ENABLE_MANAGEABILITY_SPECIALIST": "false",
+    "NEXUS_ENABLE_MCA_SPECIALIST": "false",
+    "NEXUS_ENABLE_MCP_ROUTING": "false",
+    "NEXUS_ENABLE_POST_MERGE_CHECK": "false",
+    "NEXUS_ENABLE_PROCESS_ISOLATION": "false",
+    "NEXUS_ENABLE_PYTHONSV_READONLY": "false",
+    "NEXUS_ENABLE_RETENTION_PLAN": "false",
+    "NEXUS_ENABLE_RETRIEVAL_CACHE": "false",
+    "NEXUS_ENABLE_SECURITY_SPECIALIST": "false",
+    "NEXUS_ENABLE_TARGETED_LOG_SEARCH": "false",
+    "NEXUS_ENABLE_VALUE_CLASSIFICATION": "false",
+    "NEXUS_HOLDOUT_FRACTION": "0",
+    "NEXUS_PYTHONSV_RUNTIME_AUTHORIZED": "false"
+  },
+  "feature_register_counts": {},
+  "fingerprint_note": "preflight fingerprint over version, commit, flag defaults and dependency hashes (not the canary runtime fingerprint)",
+  "generated_utc": "2026-11-25T09:13:30Z",
+  "git_tree_object": "4265037fc9527d0a9cfac4040485a23c4f1fa059",
+  "source_tree_sha256": "906856fe3b38b800827c6d49a4a3c7a4b02371d26b318b627f3e92f3eb5f4648",
+  "starting_tree_state": "CLEAN",
+  "tracked_file_count": 599,
+  "version": "1.0.0-rc.4",
+  "worktree_path": "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\rc\\nexus-overnight",
+  "worktrees": [
+    "C:/Users/rbalaji/OneDrive - Intel Corporation/Documents/Intel/projects_GHCP/Auto_HSD_analyser_RDT and UPI bd4842b [nexus-tool-import]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/nexus-canary-rc1                                                  706f313 [release/nexus-canary-rc1]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/nexus-canary-rc2                                                  04c48d2 [release/nexus-canary-rc2]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/nexus-canary-rc3                                                  702b289 [release/nexus-canary-rc3]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/nexus-canary-rc4                                                  62f86bf [release/nexus-canary-rc4]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/nexus-full-closure-batch1                                         71711e3 [release/nexus-full-closure-batch1]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/nexus-full-closure-batch2                                         f9e3688 [release/nexus-full-closure-batch2]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/nexus-full-closure-batch3                                         a3c053d [release/nexus-full-closure-batch3]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/nexus-overnight                                                   3cecbd7 [release/nexus-overnight]",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/overnight-test-1b1cfd2                                            1b1cfd2 (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/overnight-test-6ccf14b57dd942038dbc6e6151f44605                   90222be (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/overnight-test-a3a0dc1325084d85acd9e3a072217d76                   66b271b (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/NEXUS/rc/phase1-test-d25b18d2                                              a3c053d (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/Temp/nexus-events-0cc0e046f5cc46c5a2b76acc67a42c4b                         c63ee0b (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/Temp/nexus-events-522640424a674ba69a8f694a6f7eb7db                         e98e2ff (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/Temp/nexus-reg-3a6d09f62c2c46348e8861c232e6147f                            8d34c39 (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/Temp/nexus-reg-6187e92421034e1596aa7409bfbd85e5                            3cecbd7 (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/Temp/nexus-scorer-75a08a31c7fa49edb8eebb532650a1b4                         90222be (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/Temp/nexus-scorer-eba6d0f6a123467babf576733969acaf                         1b1cfd2 (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/Temp/nexus-trace-71be46a5a2934d7387c230c7d02c00f4                          3cecbd7 (detached HEAD)",
+    "C:/Users/rbalaji/AppData/Local/Temp/reporter-58b1922ea09748e9825ad7f1da450ac5                             1b1cfd2 (detached HEAD)"
+  ]
+}

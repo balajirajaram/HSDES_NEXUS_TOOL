@@ -1,0 +1,35 @@
+{
+  "initial": {
+    "owning_ip": "",
+    "reporting_ip": "",
+    "first_error": "",
+    "bank": "",
+    "socket": "",
+    "mcacod": "",
+    "mscod": "",
+    "verdict": "",
+    "confidence": 0,
+    "contradiction": false
+  },
+  "final": {
+    "owning_ip": "",
+    "reporting_ip": "",
+    "first_error": "",
+    "bank": "",
+    "socket": "",
+    "mcacod": "",
+    "mscod": "",
+    "verdict": "",
+    "confidence": 0,
+    "contradiction": false
+  },
+  "node_status": "UNAVAILABLE",
+  "collection_status": "NOT RUN",
+  "remaining_blockers": [
+    "SSH collection disabled by AUTOHSD_ALLOW_SSH_COLLECTION=false",
+    "Node unavailable -- no direct SSH evidence could be collected through the configured node or BMC paths."
+  ],
+  "evidence_status": "INSUFFICIENT_EVIDENCE",
+  "bmc_status": "BMC access not configured",
+  "rca_changed_after_collection": false
+}

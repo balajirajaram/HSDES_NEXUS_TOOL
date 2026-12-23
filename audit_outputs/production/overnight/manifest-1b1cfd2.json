@@ -1,0 +1,17 @@
+﻿{
+    "version":  "1.0.0-rc.4",
+    "commit":  "1b1cfd2266e776b410e336d1a9a3255192d51b92",
+    "base":  "a3c053dcd5f1b6e0f03a18fb1cf0f2113b51098e",
+    "tree":  "8d28584a08c4f04d9c280362398269cbfd5c203b",
+    "tracked":  599,
+    "source_sha256":  "5ffe7525c0edc95a2aeed64cf127d6cf8a011e42137dbb9d54888c1afc9dd571",
+    "configuration_sha256":  "a5e5213ffc9d15c793d13f505f6322ec04ba1ea9e3dd09df3f5f1d9e6dc6e10f",
+    "configuration_scope":  "preflight fingerprint over version, commit, flag defaults and dependency hashes (not the canary runtime fingerprint)",
+    "tree_state":  "CLEAN",
+    "required":  142,
+    "verdict":  "IMPLEMENTATION_INCOMPLETE_INTERNAL_GAPS",
+    "production_validation":  "NOT_STARTED",
+    "scanner":  "1b1cfd2/scan.json",
+    "sbom":  "1b1cfd2/sbom.json",
+    "test_evidence":  "owner-after.xml; full logs: %TEMP%/nexus-overnight-reg-1b1cfd2"
+}

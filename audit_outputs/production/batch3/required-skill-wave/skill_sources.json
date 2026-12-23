@@ -1,0 +1,283 @@
+{
+  "mca-log-analyzer": {
+    "repository": "intel-innersource/applications.agents-marketplace.plugins",
+    "path": "plugins/dcg/xve/mca-log-analyzer/skills/mca-log-analyzer",
+    "commit": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+    "owner": [
+      "lijian.zhao@intel.com",
+      "zekai.zhao@intel.com"
+    ],
+    "plugin_version": "1.0.0",
+    "files": {
+      "SKILL.md": "aa9b891f86749b8b5a38dded6b2b80465fa0b919b127e48e82538c721d1ab292",
+      "references/test_bank_extraction.md": "d69db5ea9907c7f505d1dfde7b844a5475687bbfa2e999541782356a92eb99fe",
+      "scripts/bank_mapping.json": "4398ae5aafac59d8fea6c8106887892a49a8e8ff2955cb1267ec6b93379186f2",
+      "scripts/generate_db.py": "cf914001ad57ae2f27ae76fd391b3724d2a572e1b6d570317648294205bcbbf7",
+      "scripts/main.py": "80c5cd09095f40a4f832ff842ed58786db57ec2f275052b443799b3f009b7f1d",
+      "scripts/mca_codes_database.json": "8d24526018de852dcc953e70a331cc0aaa99a05cd16672192c2eb6b955bd8950",
+      "scripts/mca_decoder.py": "baee756105dd21cf502217f2d0e41b2afa3f4739ba0a30a61a284bee285b86ac"
+    },
+    "skill_manifest": "SKILL.md",
+    "scripts": [
+      "scripts/generate_db.py",
+      "scripts/main.py",
+      "scripts/mca_decoder.py"
+    ],
+    "references_data": [
+      "references/test_bank_extraction.md",
+      "scripts/bank_mapping.json",
+      "scripts/mca_codes_database.json"
+    ],
+    "platform_scope": "DMR only",
+    "inputs": "register or machine log",
+    "outputs": "bank/status/codes, documented match if unique",
+    "dependencies": "local decoder and DMR tables",
+    "limitations": "Native VAL filter retained; malformed CCF rows abstain; no cross-platform fallback",
+    "nexus_execution": {
+      "isolation": "bounded child process",
+      "network": false,
+      "ssh": false,
+      "writes": false,
+      "credentials": false,
+      "mcp": false,
+      "filesystem": "bundled code/data and supplied in-memory evidence"
+    },
+    "source_hash": "7de178f321ab64363234cf7b05d3a4f3384fcae8525dd3746e23e917617b9602",
+    "disposition": "EXACT_SOURCE_FOUND",
+    "related": [
+      "plugins/dcg/pse/hsle-debug-agent/skills/mca-log-analyzer",
+      "plugins/dcg/sfe/intel-prompt-plugin/skills/mca-log-analyzer"
+    ]
+  },
+  "bios-log-analyzer": {
+    "repository": "intel-innersource/applications.agents-marketplace.plugins",
+    "path": "plugins/dcg/xve/bios-log-analyzer/skills/bios-log-analyzer",
+    "commit": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+    "owner": [
+      "lijian.zhao@intel.com",
+      "zekai.zhao@intel.com"
+    ],
+    "plugin_version": "1.0.0",
+    "files": {
+      "SKILL.md": "bc4be86531a710b3074da46a5105d15624b3216717e24a4d45b37a6634ec654d",
+      "scripts/decode_ewl.py": "4f19a111b70386c025c6f7b8388ef3b07af2d3d2e70a21c94ee9f4b1cc85b5a5",
+      "scripts/decode_mcheck.py": "2a7465a4e9b4ac6b4649fb8760428e21b8ab5683b918942586ec2d9b659d0156",
+      "scripts/ewl_codes_database.json": "bec936e0b73872fd1a77e8ca03bb7824a1eb6373ed2f3f54dedb9a291eebe864",
+      "scripts/ipsd_codes_database.json": "f6827b9eea0461ce2245992963e91e558f69360683a263f4b082ae528b0b64b6",
+      "scripts/main.py": "9956a8769de501e5923208925a8e6e0236805b0f72d6c395702513abfd248729",
+      "scripts/mcheck_codes_database.json": "067de4c2cad1dc5df8879a0acfa0e4eb2dc8836ec6e3939c45ab5bddda7de1a0",
+      "scripts/parse_dfx_mapping.py": "0388863bb7da1187caee888532bb14405e6c363b116d6ea04b318d1db3abc017",
+      "scripts/parse_header.py": "66c68052450567592b5f8f21a6ee8b3ba458d9db35153b746b9747cbe860c6be",
+      "scripts/parse_rc_fatal_errors.py": "52bfc99966b3d0b91f4845e59c389e57cbc29b367fc908fe01e3c00373862707",
+      "scripts/rc_fatal_errors_database.json": "8b4ffcfdb6e931ef404f448f736365dbfd3ebf7b33dd4b9f14e14a2645701cb5"
+    },
+    "skill_manifest": "SKILL.md",
+    "scripts": [
+      "scripts/decode_ewl.py",
+      "scripts/decode_mcheck.py",
+      "scripts/main.py",
+      "scripts/parse_dfx_mapping.py",
+      "scripts/parse_header.py",
+      "scripts/parse_rc_fatal_errors.py"
+    ],
+    "references_data": [
+      "scripts/ewl_codes_database.json",
+      "scripts/ipsd_codes_database.json",
+      "scripts/mcheck_codes_database.json",
+      "scripts/rc_fatal_errors_database.json"
+    ],
+    "platform_scope": "Intel BIOS; per-platform coverage not certified",
+    "inputs": "BIOS serial log",
+    "outputs": "EWL/IPSD/RC fatal/MCHECK code records",
+    "dependencies": "bundled decoder and four tables",
+    "limitations": "POST, ASSERT, training and phase chronology need native evidence; not proven by this parser",
+    "nexus_execution": {
+      "isolation": "bounded child process",
+      "network": false,
+      "ssh": false,
+      "writes": false,
+      "credentials": false,
+      "mcp": false,
+      "filesystem": "bundled code/data and supplied in-memory evidence"
+    },
+    "source_hash": "90a5989e3804bce1f8cba3e9e26b41f1b24d101254a22f836b136d0f441db0c1",
+    "disposition": "EXACT_SOURCE_FOUND",
+    "related": [
+      "plugins/dcg/sfe/intel-prompt-plugin/skills/bios-log-analyzer"
+    ]
+  },
+  "bios-source-analysis": {
+    "repository": "intel-innersource/applications.agents-marketplace.plugins",
+    "path": "plugins/dcg/sfe/intel-prompt-plugin/skills/bios-source-analysis",
+    "commit": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+    "owner": [
+      "dhaneeswaran.r@intel.com",
+      "prathviraj.p.jain@intel.com"
+    ],
+    "plugin_version": "2.0.0",
+    "files": {
+      "SKILL.md": "741a698b1bc10301b909f7d01c87b423b1b30781043a7c5f25d887027edd79f8",
+      "references/source-reference.md": "f409bb02f681c1afa90bb507098da2924621d086b773b3cd3aeb041b669427a8"
+    },
+    "skill_manifest": "SKILL.md",
+    "scripts": [],
+    "references_data": [
+      "references/source-reference.md"
+    ],
+    "platform_scope": "matching approved BIOS revision",
+    "inputs": "file.c:symbol from BIOS evidence",
+    "outputs": "file, symbol, line, commit",
+    "dependencies": "approved local BIOS Git tree",
+    "limitations": "lookup only; a symbol occurrence is not proof of executed code",
+    "nexus_execution": {
+      "isolation": "bounded child process",
+      "network": false,
+      "ssh": false,
+      "writes": false,
+      "credentials": false,
+      "mcp": false,
+      "filesystem": "pinned local Git blob only"
+    },
+    "source_hash": "7a9cb94504bc39a02841814517057b9ac2ba7b646a9cb0348010304a7f20e12c",
+    "disposition": "EXACT_SOURCE_FOUND",
+    "related": []
+  },
+  "linux-kernel-analysis": {
+    "repository": "intel-innersource/applications.agents-marketplace.plugins",
+    "path": "plugins/dcg/sfe/intel-prompt-plugin/skills/linux-kernel-analysis",
+    "commit": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+    "owner": [
+      "dhaneeswaran.r@intel.com",
+      "prathviraj.p.jain@intel.com"
+    ],
+    "plugin_version": "2.0.0",
+    "files": {
+      "SKILL.md": "22d4004a94f3cd2288828f875a001c546157d6a56b6f9620d4f40d289842d70b",
+      "references/crash-patterns.md": "d27db221722832d36a2388322526213e374d28648b48695b0688569d6f8b302d"
+    },
+    "skill_manifest": "SKILL.md",
+    "scripts": [],
+    "references_data": [
+      "references/crash-patterns.md"
+    ],
+    "platform_scope": "matching approved kernel revision",
+    "inputs": "kernel evidence with file:symbol",
+    "outputs": "pinned kernel source context",
+    "dependencies": "approved local kernel Git tree",
+    "limitations": "source lookup alone does not reconstruct a stack or establish hardware causality; oops parser is distinct",
+    "nexus_execution": {
+      "isolation": "bounded child process",
+      "network": false,
+      "ssh": false,
+      "writes": false,
+      "credentials": false,
+      "mcp": false,
+      "filesystem": "pinned local Git blob only"
+    },
+    "source_hash": "5c9e1558359899ebd1b7967d4b4b124085bde0ac7871edd8567c514c17accca9",
+    "disposition": "EXACT_SOURCE_FOUND",
+    "related": []
+  },
+  "hsdes-full-investigation": {
+    "repository": "intel-innersource/applications.agents-marketplace.plugins",
+    "path": "plugins/dcg/sfe/intel-prompt-plugin/skills/hsdes-full-investigation",
+    "commit": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+    "owner": [
+      "dhaneeswaran.r@intel.com",
+      "prathviraj.p.jain@intel.com"
+    ],
+    "plugin_version": "2.0.0",
+    "files": {
+      "SKILL.md": "d9574826d1be8e4d37e3325eb8d3771baade3bb5c256ec5f6cd030e351cc52f8",
+      "references/report-template.md": "12c08959085457ef3136a634b15ae5a520ec4021f11995a0c051608374cd2837"
+    },
+    "skill_manifest": "SKILL.md",
+    "scripts": [],
+    "references_data": [
+      "references/report-template.md"
+    ],
+    "platform_scope": "offline snapshots",
+    "inputs": "supplied HSD metadata/description/comments/attachments/related/history sections",
+    "outputs": "completeness and next evidence",
+    "dependencies": "supplied snapshot; live workflow requires approved HSD retrieval",
+    "limitations": "source includes submit phase; NEXUS excludes it entirely",
+    "nexus_execution": {
+      "isolation": "bounded child process",
+      "network": false,
+      "ssh": false,
+      "writes": false,
+      "credentials": false,
+      "mcp": false,
+      "filesystem": "bundled code/data and supplied in-memory evidence"
+    },
+    "source_hash": "830067ca57c4075b7195d5f17a305b98106b64c6194df5c5a9d7996eaa02ea87",
+    "disposition": "EXACT_SOURCE_FOUND",
+    "related": []
+  },
+  "hsdes-query-progress": {
+    "repository": "",
+    "path": "",
+    "commit": "",
+    "owner": "UNVERIFIED",
+    "plugin_version": null,
+    "files": {},
+    "skill_manifest": null,
+    "scripts": [],
+    "references_data": [],
+    "platform_scope": "NEXUS query pager",
+    "inputs": "supplied native pager checkpoint metadata",
+    "outputs": "counts and state; unknown values null",
+    "dependencies": "native keyset pager; exact upstream unavailable",
+    "limitations": "read-only projection only; no saved-query discovery or comparative superiority claim",
+    "nexus_execution": {
+      "isolation": "bounded child process",
+      "network": false,
+      "ssh": false,
+      "writes": false,
+      "credentials": false,
+      "mcp": false,
+      "filesystem": "bundled code/data and supplied in-memory evidence"
+    },
+    "source_hash": "",
+    "disposition": "RELATED_SOURCE_FOUND_REQUIRES_COMPARISON",
+    "related": [
+      "plugins/dcg/dcee/hsdes-plugin/skills/hsdes-query"
+    ]
+  },
+  "openbmc-source-analysis": {
+    "repository": "intel-innersource/applications.agents-marketplace.plugins",
+    "path": "plugins/dcg/sfe/intel-prompt-plugin/skills/openbmc-source-analysis",
+    "commit": "ea57f1711d6b3b8454db6206f9f0f0e910c4ce4e",
+    "owner": [
+      "dhaneeswaran.r@intel.com",
+      "prathviraj.p.jain@intel.com"
+    ],
+    "plugin_version": "2.0.0",
+    "files": {
+      "SKILL.md": "0f8cd65a0ef7b33f60e0c775201fa2e53d0f77fc7a43ee538bce1a8b7e1bb7c8",
+      "references/subsystems.md": "000fa9ab1687e86c82c259f4243e4aaafbc30fe1288cc4fcb7fc306968d8e719"
+    },
+    "skill_manifest": "SKILL.md",
+    "scripts": [],
+    "references_data": [
+      "references/subsystems.md"
+    ],
+    "platform_scope": "matching approved OpenBMC revision",
+    "inputs": "BMC evidence with file:symbol",
+    "outputs": "file, symbol, line, commit",
+    "dependencies": "approved local OpenBMC Git tree",
+    "limitations": "no remote debug or Redfish transport; source match is not firmware-state evidence",
+    "nexus_execution": {
+      "isolation": "bounded child process",
+      "network": false,
+      "ssh": false,
+      "writes": false,
+      "credentials": false,
+      "mcp": false,
+      "filesystem": "pinned local Git blob only"
+    },
+    "source_hash": "8c468da593a7bc4682f014bcc4d13d6b4f625d17c956cbd800112f6dcdaa288d",
+    "disposition": "EXACT_SOURCE_FOUND",
+    "related": []
+  }
+}

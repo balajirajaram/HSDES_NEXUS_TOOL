@@ -1,0 +1,15 @@
+{
+  "candidate": "fb7bca2d30523cce8514681acdd2faa1dbe72d5e",
+  "branch": "release/nexus-overnight",
+  "candidate_worktree_clean": true,
+  "regression_directory": "fb7bca2",
+  "pytest": {"passed": 990, "failed": 2, "skipped": 5, "subtests_passed": 226},
+  "unittest": {"ran": 992, "failures": 2, "skipped": 5},
+  "failures_in_both": ["test_d7_llm_decision_invariance_measured_two_runs", "test_valid_complete_direct_evidence_is_confirmed"],
+  "golden": {"cases": 48, "core": 0, "full_field": 0, "owner_abstentions": 48, "false_confirmed_rca": 0},
+  "required_feature_register": {"CURRENT_COMMIT_NOT_FULLY_ADJUDICATED": 142},
+  "last_reconciled_manifest_candidate": "6cd6f7168500c02ba0033719683ebcbca23b8b46",
+  "provider_stress_receipt": "64afe77/provider-stress.jsonl",
+  "tls_implementation": "INCOMPLETE",
+  "production_validation": "NOT_STARTED"
+}

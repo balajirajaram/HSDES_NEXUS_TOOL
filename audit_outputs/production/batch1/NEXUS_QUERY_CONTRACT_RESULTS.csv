@@ -1,0 +1,12 @@
+query_id,transport,attempts,state,raw_rows,unique_rows,pages,total_reported,retries_used,first_ids,elapsed_s,error_class,completion_marker,parity_status,note
+16022833305,REST_PAGED_STRICT,1,COMPLETE,31,31,7,31,0,22019799080;22019783231;22019741379,18.7,,COMPLETE:total==consumed,PASS_COUNT_AND_SET_EQUAL,"page size 5, id-only projection, no duplicates, no gaps"
+16022833305,OFFICIAL_HSDES_MCP_EQL,1,COMPLETE,31,31,1,31,0,14021563041;14021596202;14021610307,,,total==31,PASS_COUNT_AND_SET_EQUAL,"scope WHERE unchanged, id,status projection"
+16026853717,REST_PAGED_STRICT,1,PAUSED_TIMEOUT,5,5,1,99048,2,13010785698;13010785700;13010785701,169.9,ReadTimeout,NONE,UNRESOLVED,first page returned; page 2 timed out at 45 s three times; the query reports 99048 rows
+16026853717,OFFICIAL_HSDES_MCP,1,TIMEOUT,,,,,0,,,HsdesError:Request timed out,NONE,UNRESOLVED,"single attempt, earlier in the session"
+16026853717,GENI_HSDTOOL,2,RETURNED_4_IDS,4,4,,4,0,14026819570;14027199240;14028647584,,,UNKNOWN,CONTRADICTED,REST reports 99048 rows; the 4-id answer is a partial/incorrect population and is rejected
+16027811005,REST_PAGED_STRICT,1,PAUSED_TIMEOUT,0,0,0,,2,,138.3,ReadTimeout,NONE,UNRESOLVED,page 1 timed out at 45 s three times
+16027811005,GENI_HSDTOOL,3,RETURNED_ZERO,0,0,,0,0,,,none reported,UNKNOWN,UNVERIFIED_ZERO,same tool returned a wrong answer for Q1 and failed once on Q3
+16027811005,OFFICIAL_HSDES_MCP,0,NOT_RUN,,,,,0,,,,NONE,UNRESOLVED,not attempted this batch
+14012297882,REST_PAGED_STRICT,1,PAUSED_TIMEOUT,0,0,0,,2,,138.3,ReadTimeout,NONE,UNRESOLVED,page 1 timed out at 45 s three times
+14012297882,OFFICIAL_HSDES_MCP_EQL,1,TIMEOUT,,,,,0,,,HsdesError:Request timed out,NONE,UNRESOLVED,"scope WHERE unchanged, id,status projection"
+14012297882,GENI_HSDTOOL,3,RETURNED_ZERO,0,0,,0,0,,,none reported,UNKNOWN,CONTRADICTED_BY_SUBSET_PROOF,"the Q3 definition is the Q4 definition plus two extra conditions and Q3 has 31 rows, so Q4 has at least 31 rows"

@@ -1,0 +1,23 @@
+{
+  "accepted_new_profile_receipts": 0,
+  "blocker_ledger_sha256": "bfb6a276031912812870e3b5e97b03ab8f024fa41ebdf11b2c334bb51ec95f14",
+  "categories": {
+    "APPLICATION_STARTUP": 4,
+    "CHILD_PROCESS": 232,
+    "NATIVE_SKILL_EXECUTION": 11,
+    "OTHER": 2,
+    "SOURCE_IDENTITY": 26,
+    "UNAPPROVED_INTERPRETER": 4
+  },
+  "disposition": "STOPPED_BEFORE_ADMISSION",
+  "expected_active": 0,
+  "expected_total": 3,
+  "explanation": "Actual counts not emitted by this probe. No unexpected command or external dispatch identified.",
+  "observed": "UNEXPECTED_PROCESS_TREE",
+  "observed_active": null,
+  "observed_total": null,
+  "previous_ledger_sha256": "706ebb714c62f556bae125f5094167ba95618f378b0e9a4f798b85efaa25fb75",
+  "previous_qualified_commit": "719f19eca4bd2594e45e1b6ab489ef2cd4932765",
+  "previous_receipts_sha256": "35ebf37ee745be31b997e98fb43219d9d76a836ce30ac1cde4c0c87048fbac61",
+  "source_commit": "6aef8b43ecd2927e9ee24bce2cdbaf631d24be6c"
+}

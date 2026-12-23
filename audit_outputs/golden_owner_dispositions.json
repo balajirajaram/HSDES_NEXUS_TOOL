@@ -1,0 +1,106 @@
+{
+  "_schema": "fixture_key (hsd_id|fixture) or hsd_id -> {disposition, rationale}. Dispositions are audit metadata consumed by audit_outputs/build_final_golden_failure_ledger.py only; nothing here is read at runtime.",
+  "_allowed": ["DETERMINISTIC_PARSER_FIX", "DETERMINISTIC_PRIMARY_SELECTION_FIX", "DETERMINISTIC_BANK_MAPPING_FIX", "NORMALIZATION_FIX", "TAXONOMY_EQUIVALENCE", "GOLDEN_FIXTURE_LIMITATION", "INSUFFICIENT_EVIDENCE", "SPECIFICATION_REQUIRED", "NO_FIX_REQUIRED", "RESOLVED_FROM_SPEC", "PRIMARY_BANK_NOT_ESTABLISHED"],
+  "_spr_source": "SPR EDS Vol 1, Doc. No. 611488, Rev 0.9 (March 2021), Table 107 'Processor Error Reporting Banks And MSR Addresses' printed pp.243-244; Table 110 p.248; section 13.1.7.2 / Table 114 pp.253-254 (UPI MSCODs). Requested Rev 2.4 was not available anywhere inspectable; re-verify when supplied. SHA256 1A96FC398AD8474AEE67D511B615438B23BC107DF15104D3840FDCD122CB9BE8.",
+
+  "16031734105": {
+    "disposition": "SPECIFICATION_REQUIRED",
+    "rationale": "CWF errordump holds three equally ranked VAL/UC/PCC records: bank 6 PUnit (0x402), bank 0 core (0x400) and bank 4 Ubox (0x40C/0x2). No first-error source is present. Ranking PUnit above the core/Ubox records would need an authoritative reporting-vs-originating bank specification for Ubox 0x40C / PUnit 0x402 summary records; none exists in app/decoders. Previously selected PUnit only because the database happened to decode that record. NEXUS now abstains (PRIMARY_BANK_NOT_ESTABLISHED)."
+  },
+  "14026093607": {
+    "disposition": "INSUFFICIENT_EVIDENCE",
+    "rationale": "Machine evidence is 'Bank 6' with a DMR status word. The fixture is DMR ('[DMR][BugNinja]' title tag); the earlier 'Punit (CPU Uncore)' label came from a platform-detection tie that resolved to GNR because body text mentions GNR as a comparison platform (fixed: ties resolve to the earliest mention). DMR MCA bank map (authoritative for DMR) resolves bank 6 to CCF. Expected owner DSA is the human diagnosis and is not present in any register path or status word; owner is not derivable from machine evidence."
+  },
+  "14026464067": {
+    "disposition": "TAXONOMY_EQUIVALENCE",
+    "rationale": "Register path socket0.cbb0.compute2.module22.ml2_cr_mc3_status names the MLC (bank 3) of a core module. Expected 'Core' is the owning team; MLC is the core-private mid-level cache (category Core on every bank map in app/decoders). Equivalent at family level; strict string difference is component-vs-team granularity. Platform dependency: none. Generalization risk: low (MLC always core-private)."
+  },
+  "15019342741|DMR\\15019342741_bugeco.json": {
+    "disposition": "TAXONOMY_EQUIVALENCE",
+    "rationale": "Bank 0 with MCACOD 0x0150 / MSCOD 0x0005 resolves to IFU via the DMR map. Expected 'Core/FE/BPU' names the core front-end team; the IFU is the front-end instruction fetch unit that hosts the BPU. Same causal unit family (Core FE). Platform dependency: none (bank 0 = IFU on all repo maps). Generalization risk: low."
+  },
+  "15019357856|DMR\\15019357856_bugeco.json": {
+    "disposition": "TAXONOMY_EQUIVALENCE",
+    "rationale": "Bank 0 / MCACOD 0x0150 / MSCOD 0x0035 -> IFU (Core). Expected Core/FE/BPU is the front-end team label for the same unit family. See 15019342741."
+  },
+  "15019358385|DMR\\15019358385_bugeco.json": {
+    "disposition": "TAXONOMY_EQUIVALENCE",
+    "rationale": "Bank 0 / MCACOD 0x0150 / MSCOD 0x0005 -> IFU (Core). Expected Core/FE/BPU is the front-end team label for the same unit family. See 15019342741."
+  },
+  "15019382716|DMR\\15019382716_bugeco.json": {
+    "disposition": "TAXONOMY_EQUIVALENCE",
+    "rationale": "Bank 0 / MCACOD 0x0150 / MSCOD 0x0005 -> IFU (Core). Expected Core/FE/BPU is the front-end team label for the same unit family. See 15019342741."
+  },
+  "15019383400|DMR\\15019383400_bugeco.json": {
+    "disposition": "TAXONOMY_EQUIVALENCE",
+    "rationale": "Bank 0 / MCACOD 0x0150 / MSCOD 0x0005 -> IFU (Core). Expected Core/FE/BPU is the front-end team label for the same unit family. See 15019342741."
+  },
+  "14020056414": {
+    "disposition": "INSUFFICIENT_EVIDENCE",
+    "rationale": "After the jammed-token parser fix the evidence is McBank = 0x1 with status 0xBD80000000100134 (SRAR/DCU) -> DCU (Core) via the GNR map. Expected owner 'Security' is a diagnosis category, not a hardware unit named anywhere in the machine evidence. Decode is correct; owner not derivable."
+  },
+  "16024409170": {
+    "disposition": "INSUFFICIENT_EVIDENCE",
+    "rationale": "Flattened errordump row |BUS|4|...|socket0...|0xfa...| gives bank 4 -> IIO/Ubox/SCF via the authoritative GNR map. Expected owner MDF is the downstream human diagnosis; no MDF register, bank or first-error source exists in the fixture. Previously no prediction at all; now the literal reporting bank is named."
+  },
+  "22019405820|GNR\\22019405820.json": {
+    "disposition": "GOLDEN_FIXTURE_LIMITATION",
+    "rationale": "Two validated fixtures for the same HSD expect different owner families (Uncore vs Acode). Machine evidence resolves bank 3 -> MLC (Core) via the GNR map. The expected truth is internally inconsistent; Golden truth is not modified."
+  },
+  "22019405820|GNR\\22019405820_bugeco.json": {
+    "disposition": "GOLDEN_FIXTURE_LIMITATION",
+    "rationale": "Duplicate fixture of 22019405820 expecting Acode while its sibling expects Uncore; see sibling record."
+  },
+  "14013775827": {
+    "disposition": "TAXONOMY_EQUIVALENCE",
+    "rationale": "Register path socket1.cpu.core22.dtlb_cr_mc2_status literally names the DTLB of a core and bank 2 (MCREG fix). SPR EDS Table 107 bank 2 = DTLB (Core per Table 108 'Core-DTLB'). Expected 'Core' is the team; DTLB is a core-private unit."
+  },
+  "14013789944": {
+    "disposition": "RESOLVED_FROM_SPEC",
+    "rationale": "Bank 3 from mc3_status / MC3_ADDR register names with MCACOD 0x0400 / MSCOD 0x0080. SPR EDS Table 107 bank 3 = MLC, Table 108 'Core-MLC' -> label 'MLC (Core)'; strict and normalized match with expected 'Core'. Previously the DMR fallback produced 'MLC (Module)'."
+  },
+  "14012462331": {
+    "disposition": "INSUFFICIENT_EVIDENCE",
+    "rationale": "Bank 12 record; SPR EDS Table 107 bank 12 = M2Mem(0-3) (merged, Bank_Index not recoverable from Bank_ID). Previously the DMR fallback labelled it HA/MVF. Expected owner 'ConfigROM' is a firmware/diagnosis label that appears in no bank, status word or first-error register; the reporting bank is M2Mem and the originating IP is not provable from the fixture."
+  },
+  "14015032086": {
+    "disposition": "GOLDEN_FIXTURE_LIMITATION",
+    "rationale": "Expected owner is literally 'UNKNOWN' and NEXUS emits no owner. Nothing to compare; no fix required and no Golden edit."
+  },
+  "14015143476": {
+    "disposition": "PRIMARY_BANK_NOT_ESTABLISHED",
+    "rationale": "Raw: kernel mce 'Bank 3: b200000000400405' and 'Bank 8: ba00000000400405' logged in the same millisecond (r09s11), 'Bank 3' + 'Bank 7' likewise on r06s11; BIOS 'McBank = 0x3'; no ubox ierr/mcerr first-source register in the fixture. Candidate records: bank 3 (0xB2.. VAL UC EN PCC, no MISCV), bank 7 and bank 8 (0xBA.. VAL UC EN MISCV PCC, Misc 0x2086), all MCACOD 0x0405 / MSCOD 0x0040. SPR EDS Table 107: bank 3 = MLC (Core), banks 7 and 8 = 'MDF0 to MDF9' (merged; Bank_Index/physical MDF instance not recoverable from Bank_ID). REPORTING_BANKs: 3, 7, 8. ORIGINATING_IP: not provable - no FirstMCerrSrc/Port-ID evidence and equal severity across distinct units. Mapping is RESOLVED_FROM_SPEC for banks 7/8 (MDF), but the primary bank is not established and NEXUS abstains. Expected MDF is consistent with two of three candidates but is not selected without evidence."
+  },
+  "14015196045": {
+    "disposition": "RESOLVED_FROM_SPEC",
+    "rationale": "Raw: BIOS 'Skt = 0x1, McBank = 0x6' + '[CpuRas]MC status 0xB200000080000407' and kernel 'Bank 6: b200000080000407' (socket 1); separately 'Skt = 0x0, McBank = 0x1' 0xFB80000000110134 (DCU load poison, socket 0); PythonSV sv.sockets.uncore.ubox.ncevents.mcerrloggingreg.show(): socket-0 block firstmcerrsrcvalid=0 (reset decode Core.CCP.0, ignored), socket-1 block firstmcerrsrcvalid=1, firstmcerrsrcid=0x1cd -> NCEVENTS.SCF_UBOX.0. SPR EDS Table 107: bank 6 = UBOX; bank 1 = DCU. REPORTING_BANK 6 (UBOX); FIRST_REPORTED_PORT 0x1cd NCEVENTS.SCF_UBOX.0; ORIGINATING_IP UBOX (first-error Port-ID evidence matches the bank-6 unit); the bank-1 DCU record is a poison consumer. Selected bank 6, owner UBOX (CPU Uncore). Expected 'RAS' is a team/discipline label, not a hardware unit, so the strict/normalized comparison cannot match; the hardware adjudication is complete."
+  },
+  "14015263050": {
+    "disposition": "INSUFFICIENT_EVIDENCE",
+    "rationale": "Bank 3 (ml2_cr_mc3_status 0xBE000000E1C40400, MLC WDTimeout 3-strike) and bank 10 (uncore.cha 0xFE200000000C110A) are equally ranked fatal records. SPR EDS Table 107: bank 3 = MLC (Core), bank 10 = CHA_B (merged CHA1,4,7,..). The pysvtools UBOX IERR/MCerr table gives First IERR/MCERR source Core.CCP.27 (a core port), which matches only the Core candidate -> bank 3 MLC (Core) selected (first_error_source_matches_bank_unit). Multiple .show() dumps across systems disagree (Core.CCP.27, DecodingBridge.SCF_CHA.2/7/10/12, NCEVENTS.SCF_UBOX.0) and are recorded as FIRST_SOURCE_AMBIGUOUS, not used. Expected DSA is a diagnosed owner that appears in no register path, bank or first-error log (fixture note: diagnosed_owner_not_literal). Not a mapping defect."
+  },
+  "14015800984|SPR\\14015800984.json": {
+    "disposition": "RESOLVED_FROM_SPEC",
+    "rationale": "Raw: 'Socket: 1, Machine Check Bank 5: Status: 0xEA00000800130E0F' (BIOS BERT/serial) and 'UPI Bank5' in the title; MCACOD 0x0E0F, MSCOD 0x0013. SPR EDS Table 107: bank 5 = 'Intel UPI0' (non-merged, MSR 0x415). EDS 13.1.7.2 'Intel UPI Uncorrected Fatal Error Reporting' item 7: 'Error Code 13: UC LL Rx Parameter Exception (MSCOD 0x0013)' - matches the ticket text verbatim. REPORTING_BANK 5 = UPI; ORIGINATING_IP UPI link layer (per EDS MSCOD definition). Owner UPI (CPU Uncore); expected UPI -> PASS. Previously the DMR fallback labelled bank 5 'NCU'."
+  },
+  "14015800984|SPR\\14015800984_bugeco.json": {
+    "disposition": "RESOLVED_FROM_SPEC",
+    "rationale": "Duplicate fixture (expected 'UPI Initialization'); same evidence and EDS resolution as 14015800984; UPI family match."
+  },
+  "22015416586": {
+    "disposition": "INSUFFICIENT_EVIDENCE",
+    "rationale": "Raw: 'Machine Check Bank 5 Status 0xFA00000C001F0E0F' (BMC/BIOS/kernel, several cycles), BIOS 'McBank = 0x5'; MCACOD 0x0E0F, MSCOD 0x001F. SPR EDS Table 107: bank 5 = 'Intel UPI0' -> REPORTING_BANK UPI (RESOLVED_FROM_SPEC, replaces the DMR 'NCU' label). EDS 13.1.7.2 item 8: 'Error Code 1F: UC LL Detected Control Error from M3UPI (MSCOD 0x001F)' - the EDS names M3UPI as the source the UPI link layer detected the control error from. Expected owner 'Mesh/Fabric': the EDS does not define M3UPI as a member of a 'Mesh/Fabric' owner family, so the owner-family equivalence is not provable from the specification; no taxonomy entry was added. Owner reported as UPI (reporting bank) with the MSCOD decode text carrying the M3UPI attribution."
+  },
+  "14019137156": {
+    "disposition": "SPECIFICATION_REQUIRED",
+    "rationale": "SRF errordump gives bank 0 (0xB200000000000400), bank 4 Ubox (0xFA0000000002040C) and bank 6 PUnit (0xBA00000000100402) as equally ranked fatal records and no first-error row -> PRIMARY_BANK_NOT_ESTABLISHED. The earlier 'MLC (Core)' answer came from a lower-ranked bank 3 record promoted solely by database coverage. Separating reporting (Ubox/PUnit summary) from originating banks needs an authoritative specification not present in app/decoders."
+  },
+  "15016126803": {
+    "disposition": "INSUFFICIENT_EVIDENCE",
+    "rationale": "Only machine evidence is 'Bank 7 MSCOD=0x0006, MCACOD=0x0408 SAD_ERR_NON_CORRUPTING_OTHER' -> CHA (CPU Uncore) via the authoritative SRF map (bank 7 = CHA). Expected Core comes from the transferred RTL root-cause (NLP mux / WCB), which is not present in any status word, bank or first-error source. Correct decode of the reporting bank; originating owner not derivable."
+  },
+  "16022337351": {
+    "disposition": "DETERMINISTIC_PRIMARY_SELECTION_FIX",
+    "rationale": "Banks 0, 4 and 6 are equally ranked fatal errordump rows; the UBOX first-error log 'Ierr logged from compute0:core_coregp.0.cpucore.54' names a core path, which matches exactly one candidate (bank 0 IFU, category Core). Selection reason first_error_source_matches_bank_unit replaces the earlier record-order tie-break. Strict and normalized PASS retained on evidence."
+  }
+}

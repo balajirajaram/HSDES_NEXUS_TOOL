@@ -1,0 +1,13 @@
+{
+  "hsd_id": "16031734105",
+  "run_id": "20261106_100130_94b52fb1",
+  "dry_run": true,
+  "force": false,
+  "host": "cs17ca101ms0408",
+  "gate": {
+    "allow": false
+  },
+  "posted": false,
+  "execution_policy": "READ_ONLY_ALLOWLIST",
+  "collection_scope_note": "NEXUS direct collection is limited to read-only SSH commands on the node and separately configured BMC access; historical centralized logs are not collectible by this flow."
+}

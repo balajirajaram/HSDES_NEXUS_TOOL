@@ -1,0 +1,9 @@
+{
+  "provider_version": "3.3.0",
+  "url_scheme": "https",
+  "ssl_verify": true,
+  "trust_source": "NEXUS_HSDES_CA",
+  "authentication_mode": "kerberos",
+  "timestamp": "2026-11-24T08:51:41.106138+00:00",
+  "candidate_commit": "54b8e2052ff4968ced7c055f6197cb7b7ba5269e"
+}

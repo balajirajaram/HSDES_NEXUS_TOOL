@@ -1,0 +1,83 @@
+# NEXUS MCP registry (EXAMPLE — no secrets)
+#
+# MCPs are registered through configuration, not hardcoded. This example lists
+# the supported MCPs and the ENVIRONMENT VARIABLE NAMES that enable them. Never
+# put URLs with embedded credentials, tokens, usernames, cookies, or any secret
+# value in this file. Each MCP is OFF until BOTH its url_env and token_env are
+# set in the environment. Automatic routing only selects MCPs that are configured
+# and authorized, bounded by max_sources.
+
+version: 1
+max_sources: 3
+per_source_timeout_seconds: 5
+
+mcps:
+  - name: Geni HSDES
+    category: general            # always eligible when configured
+    url_env: GENI_MCP_URL
+    token_env: GENI_MCP_TOKEN
+    tool_env: GENI_MCP_TOOL
+    data_classification: HSD-internal
+    expected_use: HSDES ticket Q&A and cross-reference
+    failure_behavior: skip; deterministic local analysis continues
+
+  - name: Co-Design HSDES
+    category: general
+    url_env: CODESIGN_MCP_URL
+    token_env: CODESIGN_MCP_TOKEN
+    tool_env: CODESIGN_MCP_TOOL
+    data_classification: HSD-internal
+    expected_use: Co-Design HSDES agent corroboration
+    failure_behavior: skip
+
+  - name: Intel Specs
+    category: specs              # always eligible when configured
+    url_env: SPECS_MCP_URL
+    token_env: SPECS_MCP_TOKEN
+    tool_env: SPECS_MCP_TOOL
+    data_classification: spec-internal
+    expected_use: SOC guide / HAS / EDS-R validation of MCA/RAS/register facts
+    failure_behavior: skip
+
+  - name: Wiki KB
+    category: general
+    url_env: WIKI_MCP_URL
+    token_env: WIKI_MCP_TOKEN
+    tool_env: WIKI_MCP_TOOL
+    data_classification: wiki-internal
+    expected_use: architecture / debug-handbook retrieval
+    failure_behavior: skip
+
+  - name: BIOS/S3M expert
+    category: bios               # intent-gated (boot/POST/S3M/IFWI)
+    url_env: BIOS_MCP_URL
+    token_env: BIOS_MCP_TOKEN
+    tool_env: BIOS_MCP_TOOL
+    data_classification: internal
+    expected_use: boot-hang / POST / S3M sequencing guidance
+    failure_behavior: skip
+
+  - name: Linux kernel crash
+    category: kernel             # intent-gated (panic/oops/driver)
+    url_env: KERNEL_MCP_URL
+    token_env: KERNEL_MCP_TOKEN
+    tool_env: KERNEL_MCP_TOOL
+    data_classification: internal
+    expected_use: kernel panic / call-trace / driver decode guidance
+    failure_behavior: skip
+
+  - name: Redfish/iDRAC
+    category: redfish            # intent-gated (BMC/SEL/out-of-band)
+    url_env: REDFISH_MCP_URL
+    token_env: REDFISH_MCP_TOKEN
+    tool_env: REDFISH_MCP_TOOL
+    data_classification: internal
+    expected_use: out-of-band BMC SEL / power-state checks
+    failure_behavior: skip
+
+# Governance (enforced in code, see docs/MCP_ROUTING_POLICY.md):
+#   - MCP output is MCP_GUIDANCE only; it never raises RCA confidence.
+#   - MCP output never passes the Posting Gate on its own.
+#   - MCP output never becomes a validated KB record without human review.
+#   - MCP output never triggers an HSDES write.
+#   - An MCP-only case (no machine evidence) remains evidence-blocked.

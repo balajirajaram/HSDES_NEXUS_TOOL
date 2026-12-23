@@ -1,0 +1,6 @@
+hsd_id,tenant,attachment_name,reported_size_bytes,full_bytes_received,capped_bytes_received,bytes_reduction,full_download_ms,capped_download_ms,range_request_status,range_supported,streaming_supported,partial_marked,client_or_backend,notes
+14017597961,sighting_central,core0_enabled_boot_efi.log,0,40926643,8000000,32926643,19594,19643,N/A,no,yes,yes,BACKEND_REQUIRED,"time unchanged (TTFB); bytes/memory CLIENT_RESOLVED"
+14017597961,sighting_central,core0_enabled_boot_efi.csv,0,31546115,8000000,23546115,15863,15893,200,no,yes,yes,BACKEND_REQUIRED,"Range probe returned 200 (ignored); no Accept-Ranges/Content-Range/Content-Length"
+14017597961,sighting_central,core1_enabled_tor_timeout.csv,0,31546373,8000000,23546373,15367,15504,N/A,no,yes,yes,BACKEND_REQUIRED,"time unchanged; bytes reduced"
+14017597961,sighting_central,core1_enabled_cha_tordump1.log,0,2133416,2133416,0,3588,N/A,N/A,no,yes,no,CLIENT_RESOLVED,"small file; under 8MB cap, fully retrieved, not partial"
+14017597961,sighting_central,core1_enabled_cha_mca.log,0,16636,16636,0,1852,N/A,N/A,no,yes,no,CLIENT_RESOLVED,"small MCA log; fully retrieved"

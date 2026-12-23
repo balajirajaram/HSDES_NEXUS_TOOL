@@ -1,0 +1,20 @@
+{
+  "draft_validation": "FULL_JSON_SCHEMA_DRAFT_2020_12_VALIDATION_NOT_RUN",
+  "remaining": "validate signed payload against full Draft 2020-12, check cross-field arithmetic, challenge freshness and independent supervisor evidence",
+  "schema_sha256": "7b6d267d7919c15f1cb5f4a968b1fa970c6c8d1a842b0fdb6b216d14168eb0f8",
+  "scope": "schema structure only; not receipt validation or admission",
+  "sections": [
+    "extractor_execution",
+    "golden_execution",
+    "learning_execution",
+    "mcp_execution",
+    "operations_execution",
+    "query_execution",
+    "regression_execution",
+    "skill_execution",
+    "tls_execution",
+    "ui_execution"
+  ],
+  "validation": "FULL_JSON_SCHEMA_VALIDATION_NOT_RUN",
+  "validator_missing": "approved Draft 2020-12 instance validator in release environment"
+}

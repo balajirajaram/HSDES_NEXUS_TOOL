@@ -1,0 +1,4 @@
+hsd_id,first_failing_stage,evidence,severity,frequency,general_or_not
+N/A_QUERY_Q1_Q2_Q4,Stage1 saved-query read,ReadTimeout at the HSDES client's fixed 45 s on the first 100-row page for 3 of 4 queries; a 240 s probe then returned ConnectionError (one attempt took ~1886 s),P1_OPERATIONAL,3/4 queries,general
+N/A_QUERY_ALL,Stage1 saved-query read,"Query name is not returned by the REST query response (only paging metadata), so the query name column cannot be populated",P2,4/4 queries,general
+Q3_ALL_31,Stage2 value filter,"Q3 rows are all open/new presightings with no root_caused/implemented/verified/closed dates, so no historical outcome exists for Stage 6 or for AUTO_VERIFIED classes",DATA_FIT_LIMITATION,31/31,not_a_NEXUS_defect

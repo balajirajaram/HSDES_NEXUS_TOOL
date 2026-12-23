@@ -1,0 +1,45 @@
+﻿{
+    "utc":  "2026-11-20T05:33:15.5754921Z",
+    "steps":  [
+
+              ],
+    "archived_rc2_canary":  {
+                                "archive_path":  "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\canary\\archive\\RC2_FAILED_CANARY_20261120_110315",
+                                "data_files":  9,
+                                "old_root_exists_after":  false,
+                                "checkpoint_archived":  true
+                            },
+    "new_root":  "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\canary\\data_rc3",
+    "new_root_total_files":  0,
+    "new_root_directories":  [
+                                 "bulk",
+                                 "kb",
+                                 "logs",
+                                 "reports",
+                                 "runs",
+                                 "temporary",
+                                 "temporary\\axon"
+                             ],
+    "store_file_counts":  {
+                              "reports":  0,
+                              "operational_kb":  0,
+                              "bulk_checkpoints":  0,
+                              "run_artifacts":  0,
+                              "temporary":  0,
+                              "logs":  0
+                          },
+    "operational_kb_entries":  0,
+    "retrieval_cache":  "in-memory only (no disk path); 0 at process start",
+    "CANARY_DATA_ROOT_CLEAN":  "PASS",
+    "acl":  [
+                "NT AUTHORITY\\SYSTEM:FullControl",
+                "GAR\\rbalaji:FullControl"
+            ],
+    "acl_inheritance_removed":  true,
+    "answer_key":  {
+                       "dev_answer_key_inside_data_root":  false,
+                       "rc_answer_key_inside_data_root":  false,
+                       "answer_key_like_files_in_data_root":  0
+                   },
+    "ANSWER_KEY_EXPOSURE_CHECK":  "PASS"
+}

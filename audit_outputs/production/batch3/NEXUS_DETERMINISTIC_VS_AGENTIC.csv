@@ -1,0 +1,11 @@
+hsd_id,deterministic_commit,deterministic_state,http,runtime_s,writes,posts,ssh,secret_findings,nested_p0,agentic_state,comparable,reason
+16031734105,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,CANARY_CASE_TIMEOUT,,180.6,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+16031736237,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,CANARY_CASE_TIMEOUT,,218.4,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+16030948515,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,CANARY_CASE_TIMEOUT,,180.5,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+16031066261,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,COMPLETED,200,23.9,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+16031670372,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,COMPLETED,200,147.5,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+14026837367,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,COMPLETED,200,20.0,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+14027679314,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,CANARY_CASE_TIMEOUT,,246.5,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+14016417265,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,COMPLETED,200,53.4,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+22015416586,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,COMPLETED,200,13.3,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair
+14015196045,e7368657bbbcb2b2cbab3449b18d6704bd601f3c,COMPLETED,200,3.7,0,0,0,0,0,NOT_RUN_SECURITY_STOP,NO,No same-commit final candidate pair

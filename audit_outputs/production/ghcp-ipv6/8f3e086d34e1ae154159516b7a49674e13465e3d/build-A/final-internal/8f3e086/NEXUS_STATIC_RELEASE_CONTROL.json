@@ -1,0 +1,23 @@
+{
+  "admission": "NOT_ADMITTED",
+  "artifacts": {
+    "NEXUS_BLIND_SUPERVISOR_MANIFEST.json": "e9ca8093b21eb09c147b7cec03a862b5704d8cb797fc7f599e610d7f122ac073",
+    "NEXUS_BLOCKER_DEPENDENCY_GRAPH.csv": "43732328b13dec6661208a3917ba091ffa63bfbb6bb1c0c7763118fd1210e849",
+    "NEXUS_FINAL_GAP_LEDGER.csv": "d17ce52139162348fb3f106a4ea1b64d07923590005e7e68c427678b8b23330b",
+    "NEXUS_LOCAL_EVIDENCE_PLAN.csv": "4e24fecb64edfd381036404df737b2c128f6c566756e970a42447780c02327d9",
+    "NEXUS_REGRESSION_MANIFEST.json": "eb259de8fde431452f064a3ff9999ef87321f5ffbbd02e9b016beb070d145dde",
+    "NEXUS_SELECTOR_COVERAGE.csv": "1da578dfa22f756222e92a22ae6cb8594bf7a887e6c9026b671dd594c1bbde24",
+    "NEXUS_SKILL_EXECUTION_PLANS.csv": "42b42b3eb35275bd4945eaefd92b97183d3b1cab7e0e719b91243d2f0200b997",
+    "NEXUS_WORKER_EXECUTION_QUEUE.csv": "dd7f3418d5debc22147a05799ec8c53ace70091c3ef626f398f33858d6a20d90",
+    "release_interpreter_sbom.json": "9ae7466d436d588f31d89bd299d492f5fe0ee1e99b0f8c9367ecfa681a7febed",
+    "source_manifest.json": "5bd552495a6f9a1edd5df0a17ea7ec099c673977570112cf9bc41f82c3700fdd",
+    "source_secret_scan.json": "283864b288a5a91d09afbd0532b2b26dbbc1ede65ca89b5c7e30fc96a6b0f126"
+  },
+  "configuration_fingerprint_sha256": "cdc76f939d27167e87a7a4b699d557e06b894f2c758e273ef542d79827c7e802",
+  "schema": "nexus.static-release-control.v2",
+  "scope": "STATIC_ONLY",
+  "source_commit": "8f3e086d34e1ae154159516b7a49674e13465e3d",
+  "source_tree_sha256": "f25263f279a24741b8c790647f2f3a74e90fcac4bd53a21be37c7c97e7165c7c",
+  "tree": "52c89c338ee89be7dd61b1be898bb39332ce3880",
+  "version": "1.0.0-rc.4"
+}

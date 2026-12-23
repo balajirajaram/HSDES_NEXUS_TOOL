@@ -1,0 +1,37 @@
+{
+  "active_store_target": "RESTORE_TARGET_IS_ACTIVE_STORE",
+  "compare": {
+    "differences": [],
+    "files_compared": 13,
+    "identical": true
+  },
+  "corrupt_backup": "HASH_MISMATCH",
+  "data_is_synthetic": true,
+  "dry_run": {
+    "staging_root": "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\production_learning\\data\\batch1_drill\\staging",
+    "status": "DRY_RUN_OK",
+    "would_restore": [
+      "answer_key/holdout_answers.jsonl",
+      "index/mechanism_index.json",
+      "knowledge/auto_verified_configuration_pattern.jsonl",
+      "knowledge/auto_verified_fix_pattern.jsonl",
+      "knowledge/auto_verified_machine_pattern.jsonl",
+      "knowledge/conflict_record.jsonl",
+      "knowledge/domain_knowledge.jsonl",
+      "knowledge/historical_guidance_only.jsonl",
+      "knowledge/incomplete_retrieval.jsonl",
+      "knowledge/low_value_reference.jsonl",
+      "knowledge/rca_blocked_learning.jsonl",
+      "knowledge/strongly_supported_guidance.jsonl",
+      "knowledge/validation_holdout.jsonl"
+    ]
+  },
+  "incompatible_schema": "INCOMPATIBLE_SCHEMA",
+  "reason": "no production knowledge store exists yet (no real learning run has completed)",
+  "restore": {
+    "files": 13,
+    "isolation": "PASS",
+    "staging_root": "C:\\Users\\rbalaji\\AppData\\Local\\NEXUS\\production_learning\\data\\batch1_drill\\staging",
+    "status": "RESTORED"
+  }
+}

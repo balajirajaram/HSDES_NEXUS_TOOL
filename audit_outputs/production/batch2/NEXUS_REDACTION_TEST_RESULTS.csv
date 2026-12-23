@@ -1,0 +1,3 @@
+component,test_class,test,result,seconds
+deep_secret_key_redaction,test_batch2_redaction_keys.TestSecretKeyRedaction,test_compound_secret_key_names_are_redacted,PASS,0.001
+deep_secret_key_redaction,test_batch2_redaction_keys.TestSecretKeyRedaction,test_non_secret_keys_and_non_string_values_are_untouched,PASS,0.001

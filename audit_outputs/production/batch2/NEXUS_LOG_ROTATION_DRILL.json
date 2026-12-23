@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "writers": 4,
+  "events_expected": 1600,
+  "events_found": 1600,
+  "corrupt_lines": 0,
+  "secret_leaks": 0,
+  "files": 20,
+  "exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ]
+}

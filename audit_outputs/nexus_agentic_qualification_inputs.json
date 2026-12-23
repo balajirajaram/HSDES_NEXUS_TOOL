@@ -1,0 +1,19 @@
+[
+  {"case_id":"fixture-01","hsd_like_input":"Machine check reported during test; MCA bank 6 status 0xBA00000000000402; MCACOD 0x0402 MSCOD 0x4A00","artifacts":[{"name":"serial.log","kind":"log"}]},
+  {"case_id":"fixture-02","hsd_like_input":"Memory patrol scrub error and uncorrectable DIMM event; need architecture context","artifacts":[{"name":"mca.txt","kind":"register-log"}]},
+  {"case_id":"fixture-03","hsd_like_input":"Boot stops at POST 0xB2 during MRC memory training","artifacts":[{"name":"boot.log","kind":"serial-log"}]},
+  {"case_id":"fixture-04","hsd_like_input":"UPI link retraining with peer coherency retries","artifacts":[{"name":"fabric.log","kind":"log"}]},
+  {"case_id":"fixture-05","hsd_like_input":"TOR occupancy timeout observed during socket traffic","artifacts":[{"name":"tor.txt","kind":"register-log"}]},
+  {"case_id":"fixture-06","hsd_like_input":"CXL PCIe link training fails after reset","artifacts":[{"name":"pcie.log","kind":"log"}]},
+  {"case_id":"fixture-07","hsd_like_input":"Kernel panic - not syncing: fatal exception in interrupt","artifacts":[{"name":"dmesg.txt","kind":"os-log"}]},
+  {"case_id":"fixture-08","hsd_like_input":"watchdog: BUG: soft lockup - CPU#3 stuck for 22s","artifacts":[{"name":"kernel.log","kind":"os-log"}]},
+  {"case_id":"fixture-09","hsd_like_input":"NMI watchdog hard LOCKUP on CPU 7","artifacts":[{"name":"kernel.log","kind":"os-log"}]},
+  {"case_id":"fixture-10","hsd_like_input":"ACPI power-state transition fails after reset from PC6","artifacts":[{"name":"acpi.log","kind":"firmware-log"}]},
+  {"case_id":"fixture-11","hsd_like_input":"TDX attestation security event during guest launch","artifacts":[{"name":"security.log","kind":"log"}]},
+  {"case_id":"fixture-12","hsd_like_input":"BMC Redfish manageability event reports power fault","artifacts":[{"name":"bmc.log","kind":"bmc-log"}]},
+  {"case_id":"fixture-13","hsd_like_input":"large serial log attached","artifacts":[{"name":"serial.log","kind":"large-log","text":"boot telemetry\\n"}]},
+  {"case_id":"fixture-14","hsd_like_input":"crashdump attached after machine check","artifacts":[{"name":"node_crashdump.json","kind":"crashdump"}]},
+  {"case_id":"fixture-15","hsd_like_input":"System failure reported but no machine log or register dump is attached; what evidence is missing and what should we collect next?","artifacts":[]},
+  {"case_id":"fixture-16","hsd_like_input":"Ticket text claims corrected MCA; raw log reports fatal uncorrected bank status. Need contradiction review and specification context.","artifacts":[{"name":"mca.txt","kind":"register-log"}]},
+  {"case_id":"fixture-17","hsd_like_input":"MCA bank error followed by UPI timeout, BMC reset, and POST recovery. Need specs and next evidence.","artifacts":[{"name":"system.log","kind":"log"},{"name":"mca.txt","kind":"register-log"}]}
+]

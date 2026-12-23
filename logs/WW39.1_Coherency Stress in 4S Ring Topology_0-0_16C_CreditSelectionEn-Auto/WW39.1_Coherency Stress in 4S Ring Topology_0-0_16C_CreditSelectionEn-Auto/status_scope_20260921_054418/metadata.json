@@ -1,0 +1,416 @@
+{
+    "project": "graniterapids",
+    "config": {
+        "analyzers": [
+            "graniterapids.toolext.status_scope.ip_plugins.cha:Cha",
+            "graniterapids.toolext.status_scope.ip_plugins.cms:Cms",
+            "graniterapids.toolext.status_scope.ip_plugins.llc:Llc",
+            "graniterapids.toolext.status_scope.ip_plugins.core:BigCore",
+            "graniterapids.toolext.status_scope.ip_plugins.core_pma:CorePma",
+            "graniterapids.toolext.status_scope.ip_plugins.b2hot:B2Hot",
+            "graniterapids.toolext.status_scope.ip_plugins.b2upi:B2Upi",
+            "graniterapids.toolext.status_scope.ip_plugins.b2cxl:B2Cxl",
+            "graniterapids.toolext.status_scope.ip_plugins.b2ubox:B2Ubox",
+            "graniterapids.toolext.status_scope.ip_plugins.b2cmi:B2Cmi",
+            "graniterapids.toolext.status_scope.ip_plugins.hiop:HIOP",
+            "graniterapids.toolext.status_scope.ip_plugins.pm:Pm",
+            "graniterapids.toolext.status_scope.ip_plugins.ubox:Ubox",
+            "graniterapids.toolext.status_scope.ip_plugins.ieh:Ieh",
+            "graniterapids.toolext.status_scope.ip_plugins.ras:RAS",
+            "graniterapids.toolext.status_scope.ip_plugins.dsa:Dsa",
+            "graniterapids.toolext.status_scope.ip_plugins.drng:Drng",
+            "graniterapids.toolext.status_scope.ip_plugins.iax:Iax",
+            "graniterapids.toolext.status_scope.ip_plugins.hqm:Hqm",
+            "graniterapids.toolext.status_scope.ip_plugins.cpm:Cpm",
+            "graniterapids.toolext.status_scope.ip_plugins.psf_hca:Psf",
+            "graniterapids.toolext.status_scope.ip_plugins.mdf:Mdf",
+            "graniterapids.toolext.status_scope.ip_plugins.ev_mdfi:EV_MDFI",
+            "graniterapids.toolext.status_scope.ip_plugins.fivr:Fivr",
+            "graniterapids.toolext.status_scope.ip_plugins.fivr_basic:FivrBasic",
+            "graniterapids.toolext.status_scope.ip_plugins.auto:Auto",
+            "graniterapids.toolext.status_scope.ip_plugins.sys_cfg:Sys",
+            "graniterapids.toolext.status_scope.ip_plugins.s3m:S3M",
+            "graniterapids.toolext.status_scope.ip_plugins.oobmsm:Oobmsm",
+            "graniterapids.toolext.status_scope.ip_plugins.mktme:Mktme",
+            "graniterapids.toolext.status_scope.ip_plugins.sgx:Sgx",
+            "graniterapids.toolext.status_scope.ip_plugins.tdx:Tdx",
+            "graniterapids.toolext.status_scope.ip_plugins.telemetry_oob:TelemetryOob",
+            "graniterapids.toolext.status_scope.ip_plugins.npk_spk:NorthPeakSierraPeak",
+            "graniterapids.toolext.status_scope.ip_plugins.cxl:Cxl",
+            "graniterapids.toolext.status_scope.ip_plugins.pcie:Pcie",
+            "graniterapids.toolext.status_scope.ip_plugins.ev_pcie:ev_Pcie",
+            "graniterapids.toolext.status_scope.ip_plugins.fuseip:FuseIP",
+            "graniterapids.toolext.status_scope.ip_plugins.fusedump:FuseDump",
+            "graniterapids.toolext.status_scope.ip_plugins.mcchnl:McChnl",
+            "graniterapids.toolext.status_scope.ip_plugins.mem:Mem",
+            "graniterapids.toolext.status_scope.ip_plugins.upi:UPI",
+            "graniterapids.toolext.status_scope.ip_plugins.crashlog_rpt:Crashlog",
+            "graniterapids.toolext.status_scope.ip_plugins.hwrs:HWRS",
+            "graniterapids.toolext.status_scope.ip_plugins.rsu:RSU",
+            "graniterapids.toolext.status_scope.ip_plugins.isclk:ISCLK",
+            "pysvtools.status_scope.plugins.mca:McaPlugin",
+            "graniterapids.toolext.status_scope.ip_plugins.crashdump_live:CrashDumpLive"
+        ],
+        "post_processors": [
+            "graniterapids.toolext.status_scope.ip_plugins.crashdump:CrashDump",
+            "graniterapids.toolext.status_scope.ip_plugins.support:Support"
+        ],
+        "legacy_functions": [],
+        "groups": {
+            "all": [
+                "auto",
+                "sys_cfg",
+                "pm",
+                "cha",
+                "cms",
+                "b2upi",
+                "b2hot",
+                "b2cxl",
+                "b2ubox",
+                "b2cmi",
+                "llc",
+                "s3m",
+                "ieh",
+                "ras",
+                "ubox",
+                "oobmsm",
+                "pcie",
+                "cxl",
+                "hiop",
+                "upi",
+                "cpm",
+                "iax",
+                "dsa",
+                "hqm",
+                "psf_hca",
+                "mdf",
+                "mcchnl",
+                "mem",
+                "fuseip",
+                "fusedump",
+                "fivr",
+                "npk_spk",
+                "drng",
+                "mktme",
+                "mca",
+                "sgx",
+                "tdx"
+            ],
+            "basic": [
+                "cha",
+                "mdf",
+                "ubox",
+                "mca",
+                "sys_cfg",
+                "hiop"
+            ],
+            "scf": [
+                "cha",
+                "cms",
+                "b2upi",
+                "b2hot",
+                "b2cxl",
+                "b2ubox",
+                "b2cmi",
+                "llc"
+            ],
+            "iio": [
+                "pcie",
+                "cxl",
+                "hiop",
+                "upi"
+            ],
+            "accel": [
+                "cpm",
+                "iax",
+                "dsa",
+                "hqm",
+                "psf_hca"
+            ],
+            "memory": [
+                "mcchnl",
+                "mem",
+                "b2cmi"
+            ],
+            "fuse": [
+                "fuseip",
+                "fusedump"
+            ],
+            "iosf": [
+                "hiop",
+                "ubox",
+                "pcie"
+            ],
+            "mesh": [
+                "hiop",
+                "ubox"
+            ],
+            "ras": [
+                "ieh",
+                "ubox",
+                "ras",
+                "sys_cfg",
+                "mca"
+            ],
+            "locks": [
+                "cha",
+                "hiop",
+                "cms",
+                "ubox",
+                "sys_cfg"
+            ],
+            "security": [
+                "mktme",
+                "tdx",
+                "sgx"
+            ]
+        },
+        "collectors": {
+            "state_dump": {
+                "capture_function_name": "capture_only",
+                "sd_logger_name": "state_dump"
+            }
+        },
+        "run_params": {}
+    },
+    "settings": {
+        "DEBUG": false,
+        "FAILFAST": false,
+        "PRE_EXECUTION_ENABLED": true,
+        "ANALYSIS_ENABLED": true,
+        "USE_DEV_LR_DATABASE": false,
+        "OFFLINE_USE_METADATA": true,
+        "PICKLE_PROTOCOL": 5,
+        "ADD_DEFAULT_COLLECTORS": true,
+        "AUTO_CAPTURE_TABLES": false,
+        "CHECK_ENTRY_POINT": true,
+        "DISABLE_PLUGIN_AUTOLOAD": true,
+        "DISABLE_CONFIG_INCLUDES": true,
+        "REDUCE_ARCHIVE_SIZE": false,
+        "SAFE_WORKDIR_REMOVE": true
+    },
+    "run_params": {
+        "ADAPTIVE": 1
+    },
+    "versions": {
+        "pysvtools.status_scope": "4.7.2",
+        "pysvtools.nanoscope": "3.2609.0.600",
+        "pysvtools.crashlog": "3.165.26152.600",
+        "pysvtools.debug_mca": "3.12.2",
+        "pysvtools.asciitable": "2.1.1.600",
+        "namednodes": "6.6.0.600",
+        "svtools.pysv2axon": "6.0.0.600",
+        "svtools.report": "2.10.0.600",
+        "svtools.chassis-fuse": "5.11.0.600",
+        "svtools.axon-ingest": "4.4.1.600",
+        "ipccli": "4.26.22904.600"
+    },
+    "executed_plugins": [
+        [
+            "auto",
+            "graniterapids.toolext.status_scope.ip_plugins.auto:Auto"
+        ],
+        [
+            "isclk",
+            "graniterapids.toolext.status_scope.ip_plugins.isclk:ISCLK"
+        ],
+        [
+            "sys_cfg",
+            "graniterapids.toolext.status_scope.ip_plugins.sys_cfg:Sys"
+        ],
+        [
+            "cha",
+            "graniterapids.toolext.status_scope.ip_plugins.cha:Cha"
+        ],
+        [
+            "llc",
+            "graniterapids.toolext.status_scope.ip_plugins.llc:Llc"
+        ],
+        [
+            "hiop",
+            "graniterapids.toolext.status_scope.ip_plugins.hiop:HIOP"
+        ],
+        [
+            "core_pma",
+            "graniterapids.toolext.status_scope.ip_plugins.core_pma:CorePma"
+        ],
+        [
+            "mem",
+            "graniterapids.toolext.status_scope.ip_plugins.mem:Mem"
+        ],
+        [
+            "mcchnl",
+            "graniterapids.toolext.status_scope.ip_plugins.mcchnl:McChnl"
+        ],
+        [
+            "b2cmi",
+            "graniterapids.toolext.status_scope.ip_plugins.b2cmi:B2Cmi"
+        ],
+        [
+            "oobmsm",
+            "graniterapids.toolext.status_scope.ip_plugins.oobmsm:Oobmsm"
+        ],
+        [
+            "pcie",
+            "graniterapids.toolext.status_scope.ip_plugins.pcie:Pcie"
+        ],
+        [
+            "ieh",
+            "graniterapids.toolext.status_scope.ip_plugins.ieh:Ieh"
+        ],
+        [
+            "mca",
+            "pysvtools.status_scope.plugins.mca:McaPlugin"
+        ],
+        [
+            "support",
+            "graniterapids.toolext.status_scope.ip_plugins.support:Support"
+        ],
+        [
+            "crashdump",
+            "graniterapids.toolext.status_scope.ip_plugins.crashdump:CrashDump"
+        ]
+    ],
+    "extensions": {
+        "plugin_registration_graph": {
+            "format": "node_link",
+            "data": {
+                "directed": true,
+                "multigraph": false,
+                "graph": {},
+                "nodes": [
+                    {
+                        "default": true,
+                        "id": "auto"
+                    },
+                    {
+                        "default": true,
+                        "id": "support"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "isclk"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "sys_cfg"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "cha"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "llc"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "hiop"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "core_pma"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "mem"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "mcchnl"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "b2cmi"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "oobmsm"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "pcie"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "ieh"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "mca"
+                    },
+                    {
+                        "dynamic": true,
+                        "id": "crashdump"
+                    }
+                ],
+                "links": [
+                    {
+                        "source": "auto",
+                        "target": "isclk"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "sys_cfg"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "cha"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "llc"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "hiop"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "core_pma"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "mem"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "mcchnl"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "b2cmi"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "oobmsm"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "pcie"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "ieh"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "mca"
+                    },
+                    {
+                        "source": "auto",
+                        "target": "crashdump"
+                    },
+                    {
+                        "source": "mem",
+                        "target": "b2cmi"
+                    },
+                    {
+                        "source": "mem",
+                        "target": "mcchnl"
+                    }
+                ]
+            }
+        }
+    }
+}

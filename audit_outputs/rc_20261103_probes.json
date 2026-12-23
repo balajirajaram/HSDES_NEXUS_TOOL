@@ -1,0 +1,1990 @@
+{
+  "date": "2026-11-03",
+  "import_ms": 493.974,
+  "checks": [
+    {
+      "section": "Process Isolation",
+      "check": "worker small result",
+      "status": "PASS",
+      "evidence": {
+        "status": "SUCCESS",
+        "error": "",
+        "duration_ms": 491,
+        "stage": "small_result"
+      }
+    },
+    {
+      "section": "Process Isolation",
+      "check": "worker large successful result",
+      "status": "PASS",
+      "evidence": {
+        "status": "SUCCESS",
+        "error": "",
+        "duration_ms": 429,
+        "stage": "large_result"
+      }
+    },
+    {
+      "section": "Process Isolation",
+      "check": "worker cleanup",
+      "status": "PASS",
+      "evidence": {
+        "active_children": 0
+      }
+    },
+    {
+      "section": "Security",
+      "check": "worker environment isolation",
+      "status": "PASS",
+      "evidence": {
+        "synthetic_environment_inherited": false
+      }
+    },
+    {
+      "section": "Retrieval",
+      "check": "expired cache refetches",
+      "status": "PASS",
+      "evidence": {
+        "backend_calls": 2,
+        "states": [
+          "CACHE_MISS",
+          "CACHE_MISS"
+        ],
+        "same_revision": false
+      }
+    },
+    {
+      "section": "Retrieval",
+      "check": "concurrent request deduplication",
+      "status": "PASS",
+      "evidence": {
+        "backend_calls": 1
+      }
+    },
+    {
+      "section": "Security",
+      "check": "cache sanitizes embedded credential text",
+      "status": "PASS",
+      "evidence": {
+        "synthetic_embedded_value_retained": false
+      }
+    },
+    {
+      "section": "Router",
+      "check": "autonomous handbook selection",
+      "status": "PASS",
+      "evidence": "Domain evidence automatically selected local handbook guidance"
+    },
+    {
+      "section": "Bulk",
+      "check": "changed-content reanalysis",
+      "status": "PASS",
+      "evidence": {
+        "analysis_calls": 2,
+        "job": {
+          "job_id": "c12298672f2f4ec4b0538ce1cc3649a2",
+          "owner": "",
+          "source": "list",
+          "source_fingerprint": "2540881ab0ec9242210535af315385d9786f12f0db88443c5b8b3ea8a3235624",
+          "ids": [
+            "16031734105"
+          ],
+          "status": "COMPLETED",
+          "created_at": 1793697424.5905657,
+          "updated_at": 1793697424.6590116,
+          "checkpoint_status": "SAVED",
+          "checkpoint_updated_at": 1793697424.6526666,
+          "current_hsd": "",
+          "capabilities_selected": [],
+          "error": "",
+          "counts": {
+            "total": 1,
+            "pending": 0,
+            "running": 0,
+            "completed": 1,
+            "partial": 0,
+            "failed": 0,
+            "throttled": 0,
+            "cached": 0,
+            "skipped": 0
+          },
+          "knowledge_classes": {
+            "AUTO_VERIFIED_MACHINE_PATTERN": 0,
+            "AUTO_VERIFIED_CONFIGURATION_PATTERN": 0,
+            "STRONGLY_SUPPORTED_GUIDANCE": 0,
+            "HISTORICAL_GUIDANCE_ONLY": 0,
+            "CONFLICT_RECORD": 0,
+            "RCA_BLOCKED_LEARNING": 1,
+            "DOMAIN_KNOWLEDGE": 0,
+            "INCOMPLETE_RETRIEVAL": 0
+          },
+          "source_summary": {
+            "duplicates": null,
+            "invalid_ids": null,
+            "query_id": null,
+            "id_column": null
+          }
+        }
+      }
+    },
+    {
+      "section": "Bulk",
+      "check": "saved query URL discovery and duplicate count",
+      "status": "PASS",
+      "evidence": {
+        "source_type": "saved_query",
+        "source": "123456",
+        "ids": [
+          "16031734105"
+        ],
+        "duplicates": 1,
+        "invalid_ids": [],
+        "query_id": "123456",
+        "discovered_ids": [
+          "16031734105"
+        ],
+        "cases_discovered": 1,
+        "already_completed": [],
+        "changed_since_completion": [],
+        "cases_requiring_analysis": 1,
+        "limit_applied": 10,
+        "source_fingerprint": "590bbc9ffbce59ecf58d1041c7d11967e201e7a4ce583a7a7d56789c3083b52a"
+      }
+    },
+    {
+      "section": "Bulk",
+      "check": "backend throttling pauses and checkpoints bulk",
+      "status": "PASS",
+      "evidence": {
+        "job_id": "961bf80821924ab7aa1f7b147c2de44e",
+        "owner": "",
+        "source": "list",
+        "source_fingerprint": "153eb57eb499375360d1fa9e6d351280e6530df6e0bb4aec691cd0ae7400bf3e",
+        "ids": [
+          "14026093600",
+          "14026093601",
+          "14026093602",
+          "14026093603",
+          "14026093604",
+          "14026093605",
+          "14026093606",
+          "14026093607"
+        ],
+        "status": "BATCH_PAUSED_BACKEND_THROTTLING",
+        "created_at": 1793697424.663789,
+        "updated_at": 1793697424.7976665,
+        "checkpoint_status": "SAVED",
+        "checkpoint_updated_at": 1793697424.7931228,
+        "current_hsd": "",
+        "capabilities_selected": [],
+        "error": "",
+        "counts": {
+          "total": 8,
+          "pending": 3,
+          "running": 0,
+          "completed": 0,
+          "partial": 5,
+          "failed": 0,
+          "throttled": 5,
+          "cached": 0,
+          "skipped": 0
+        },
+        "knowledge_classes": {
+          "AUTO_VERIFIED_MACHINE_PATTERN": 0,
+          "AUTO_VERIFIED_CONFIGURATION_PATTERN": 0,
+          "STRONGLY_SUPPORTED_GUIDANCE": 0,
+          "HISTORICAL_GUIDANCE_ONLY": 0,
+          "CONFLICT_RECORD": 0,
+          "RCA_BLOCKED_LEARNING": 0,
+          "DOMAIN_KNOWLEDGE": 0,
+          "INCOMPLETE_RETRIEVAL": 5
+        },
+        "source_summary": {
+          "duplicates": null,
+          "invalid_ids": null,
+          "query_id": null,
+          "id_column": null
+        }
+      }
+    },
+    {
+      "section": "Knowledge",
+      "check": "raw search hit not automatically verified",
+      "status": "PASS",
+      "evidence": {
+        "observed_class": "RCA_BLOCKED_LEARNING"
+      }
+    },
+    {
+      "section": "Holdout",
+      "check": "offline holdout answer-key separation",
+      "status": "PASS",
+      "evidence": "Inputs and answer keys are separate; fresh KB; network blocked; comparison after analysis"
+    },
+    {
+      "section": "Feature Matrix",
+      "check": "A-I semantic parity",
+      "status": "PASS",
+      "evidence": {
+        "rows": 18,
+        "changed_rows": []
+      }
+    }
+  ],
+  "routing": {
+    "large_log": {
+      "intents": [
+        "SEARCH_LARGE_LOG"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.targeted_log_search",
+          "adapter": "targeted_log_search",
+          "type": "LOG_SEARCH",
+          "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: SEARCH_LARGE_LOG"
+        }
+      ],
+      "skipped": [],
+      "results": [
+        {
+          "skill_name": "targeted_log_search",
+          "skill_version": "nexus-inmem-1",
+          "execution_status": "SUCCESS",
+          "evidence_records": [],
+          "derived_findings": {},
+          "provenance": {
+            "query": "boot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\nboot ok\n",
+            "lines_scanned": 10001,
+            "truncated": false
+          },
+          "partial": false,
+          "warnings": [
+            "NO_MATCH_IN_RETRIEVED_WINDOW"
+          ],
+          "errors": [],
+          "duration_ms": 4,
+          "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE"
+        }
+      ],
+      "runtime_ms": 111.887
+    },
+    "crashdump": {
+      "intents": [
+        "PARSE_CRASHDUMP",
+        "FETCH_ATTACHMENTS",
+        "DECODE_MCA",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.external_crash_parser",
+          "adapter": "external_crash_parser",
+          "type": "CRASH_PARSER",
+          "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: PARSE_CRASHDUMP"
+        },
+        {
+          "capability_id": "cap.handbook_guidance",
+          "adapter": "handbook_guidance",
+          "type": "KNOWLEDGE_GUIDANCE",
+          "evidence_class": "DOMAIN_GUIDANCE",
+          "selection_reason": "matched evidence intents: FIND_SPEC_CONTEXT"
+        }
+      ],
+      "skipped": [
+        {
+          "capability_id": "cap.mca_specialist",
+          "adapter": "mca_specialist",
+          "type": "DETERMINISTIC_DECODER",
+          "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: DECODE_MCA",
+          "reason": "FLAG_DISABLED"
+        },
+        {
+          "capability_id": "cap.pythonsv_readonly",
+          "adapter": "pythonsv_readonly",
+          "type": "LIVE_COLLECTION",
+          "evidence_class": "DIRECT_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: DECODE_MCA",
+          "reason": "FLAG_DISABLED"
+        },
+        {
+          "capability_id": "cap.axon_specialist",
+          "adapter": "axon_specialist",
+          "type": "LIVE_COLLECTION",
+          "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: DECODE_MCA",
+          "reason": "FLAG_DISABLED"
+        }
+      ],
+      "results": [
+        {
+          "skill_name": "external_crash_parser",
+          "skill_version": "bugscout.crashdump_router",
+          "execution_status": "PARTIAL",
+          "evidence_records": [],
+          "derived_findings": {
+            "bank": null,
+            "status": "",
+            "error_type": "Unknown",
+            "platform": "Unknown"
+          },
+          "provenance": {
+            "source_file": "crashdump",
+            "parser": "bugscout.crashdump_router"
+          },
+          "partial": true,
+          "warnings": [
+            "NO_MATCH_IN_RETRIEVED_WINDOW"
+          ],
+          "errors": [],
+          "duration_ms": 6,
+          "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE"
+        },
+        {
+          "skill_name": "handbook_guidance",
+          "skill_version": "bugscout.handbook_rag",
+          "execution_status": "SUCCESS",
+          "evidence_records": [],
+          "derived_findings": {
+            "guidance_passages": 3
+          },
+          "provenance": {
+            "query": "crashdump MCA Bank 6 Status=0xBA00000C4A000402",
+            "source": "handbook_rag",
+            "note": "guidance only; not RCA evidence"
+          },
+          "partial": false,
+          "warnings": [],
+          "errors": [],
+          "duration_ms": 7,
+          "evidence_class": "DOMAIN_GUIDANCE"
+        }
+      ],
+      "runtime_ms": 14.827
+    },
+    "mca": {
+      "intents": [
+        "DECODE_MCA",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.handbook_guidance",
+          "adapter": "handbook_guidance",
+          "type": "KNOWLEDGE_GUIDANCE",
+          "evidence_class": "DOMAIN_GUIDANCE",
+          "selection_reason": "matched evidence intents: FIND_SPEC_CONTEXT"
+        }
+      ],
+      "skipped": [
+        {
+          "capability_id": "cap.mca_specialist",
+          "adapter": "mca_specialist",
+          "type": "DETERMINISTIC_DECODER",
+          "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: DECODE_MCA",
+          "reason": "FLAG_DISABLED"
+        },
+        {
+          "capability_id": "cap.pythonsv_readonly",
+          "adapter": "pythonsv_readonly",
+          "type": "LIVE_COLLECTION",
+          "evidence_class": "DIRECT_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: DECODE_MCA",
+          "reason": "FLAG_DISABLED"
+        },
+        {
+          "capability_id": "cap.axon_specialist",
+          "adapter": "axon_specialist",
+          "type": "LIVE_COLLECTION",
+          "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: DECODE_MCA",
+          "reason": "FLAG_DISABLED"
+        }
+      ],
+      "results": [
+        {
+          "skill_name": "handbook_guidance",
+          "skill_version": "bugscout.handbook_rag",
+          "execution_status": "SUCCESS",
+          "evidence_records": [],
+          "derived_findings": {
+            "guidance_passages": 3
+          },
+          "provenance": {
+            "query": "MC6_STATUS = 0xBA00000C4A000402\nMCA MCACOD 0x0402 MSCOD 0x4A00",
+            "source": "handbook_rag",
+            "note": "guidance only; not RCA evidence"
+          },
+          "partial": false,
+          "warnings": [],
+          "errors": [],
+          "duration_ms": 7,
+          "evidence_class": "DOMAIN_GUIDANCE"
+        }
+      ],
+      "runtime_ms": 7.716
+    },
+    "post_mrc": {
+      "intents": [
+        "DECODE_POST_CODE",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.handbook_guidance",
+          "adapter": "handbook_guidance",
+          "type": "KNOWLEDGE_GUIDANCE",
+          "evidence_class": "DOMAIN_GUIDANCE",
+          "selection_reason": "matched evidence intents: FIND_SPEC_CONTEXT"
+        }
+      ],
+      "skipped": [
+        {
+          "capability_id": "cap.bios_post_decoder",
+          "adapter": "bios_post_decoder",
+          "type": "DETERMINISTIC_DECODER",
+          "evidence_class": "CONFIGURATION_EVIDENCE",
+          "selection_reason": "matched evidence intents: DECODE_POST_CODE",
+          "reason": "FLAG_DISABLED"
+        }
+      ],
+      "results": [
+        {
+          "skill_name": "handbook_guidance",
+          "skill_version": "bugscout.handbook_rag",
+          "execution_status": "SUCCESS",
+          "evidence_records": [],
+          "derived_findings": {
+            "guidance_passages": 3
+          },
+          "provenance": {
+            "query": "POST code 0xB2 MRC training failed",
+            "source": "handbook_rag",
+            "note": "guidance only; not RCA evidence"
+          },
+          "partial": false,
+          "warnings": [],
+          "errors": [],
+          "duration_ms": 5,
+          "evidence_class": "DOMAIN_GUIDANCE"
+        }
+      ],
+      "runtime_ms": 5.527
+    },
+    "upi": {
+      "intents": [
+        "ANALYZE_UPI_COHERENCY",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.handbook_guidance",
+          "adapter": "handbook_guidance",
+          "type": "KNOWLEDGE_GUIDANCE",
+          "evidence_class": "DOMAIN_GUIDANCE",
+          "selection_reason": "matched evidence intents: FIND_SPEC_CONTEXT"
+        }
+      ],
+      "skipped": [
+        {
+          "capability_id": "cap.pythonsv_readonly",
+          "adapter": "pythonsv_readonly",
+          "type": "LIVE_COLLECTION",
+          "evidence_class": "DIRECT_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: ANALYZE_UPI_COHERENCY",
+          "reason": "FLAG_DISABLED"
+        }
+      ],
+      "results": [
+        {
+          "skill_name": "handbook_guidance",
+          "skill_version": "bugscout.handbook_rag",
+          "execution_status": "SUCCESS",
+          "evidence_records": [],
+          "derived_findings": {
+            "guidance_passages": 3
+          },
+          "provenance": {
+            "query": "UPI TOR coherency timeout",
+            "source": "handbook_rag",
+            "note": "guidance only; not RCA evidence"
+          },
+          "partial": false,
+          "warnings": [],
+          "errors": [],
+          "duration_ms": 3,
+          "evidence_class": "DOMAIN_GUIDANCE"
+        }
+      ],
+      "runtime_ms": 4.284
+    },
+    "cxl": {
+      "intents": [
+        "ANALYZE_CXL_PCIE",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.handbook_guidance",
+          "adapter": "handbook_guidance",
+          "type": "KNOWLEDGE_GUIDANCE",
+          "evidence_class": "DOMAIN_GUIDANCE",
+          "selection_reason": "matched evidence intents: FIND_SPEC_CONTEXT"
+        }
+      ],
+      "skipped": [
+        {
+          "capability_id": "cap.pythonsv_readonly",
+          "adapter": "pythonsv_readonly",
+          "type": "LIVE_COLLECTION",
+          "evidence_class": "DIRECT_MACHINE_EVIDENCE",
+          "selection_reason": "matched evidence intents: ANALYZE_CXL_PCIE",
+          "reason": "FLAG_DISABLED"
+        }
+      ],
+      "results": [
+        {
+          "skill_name": "handbook_guidance",
+          "skill_version": "bugscout.handbook_rag",
+          "execution_status": "SUCCESS",
+          "evidence_records": [],
+          "derived_findings": {
+            "guidance_passages": 3
+          },
+          "provenance": {
+            "query": "CXL PCIe link training error",
+            "source": "handbook_rag",
+            "note": "guidance only; not RCA evidence"
+          },
+          "partial": false,
+          "warnings": [],
+          "errors": [],
+          "duration_ms": 3,
+          "evidence_class": "DOMAIN_GUIDANCE"
+        }
+      ],
+      "runtime_ms": 4.294
+    },
+    "power": {
+      "intents": [
+        "ANALYZE_POWER_RESET",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.handbook_guidance",
+          "adapter": "handbook_guidance",
+          "type": "KNOWLEDGE_GUIDANCE",
+          "evidence_class": "DOMAIN_GUIDANCE",
+          "selection_reason": "matched evidence intents: FIND_SPEC_CONTEXT"
+        }
+      ],
+      "skipped": [
+        {
+          "capability_id": "cap.acpi_specialist",
+          "adapter": "acpi_specialist",
+          "type": "DOMAIN_SKILL",
+          "evidence_class": "CONFIGURATION_EVIDENCE",
+          "selection_reason": "matched evidence intents: ANALYZE_POWER_RESET",
+          "reason": "FLAG_DISABLED"
+        }
+      ],
+      "results": [
+        {
+          "skill_name": "handbook_guidance",
+          "skill_version": "bugscout.handbook_rag",
+          "execution_status": "SUCCESS",
+          "evidence_records": [],
+          "derived_findings": {
+            "guidance_passages": 3
+          },
+          "provenance": {
+            "query": "ACPI PC6 residency reset",
+            "source": "handbook_rag",
+            "note": "guidance only; not RCA evidence"
+          },
+          "partial": false,
+          "warnings": [],
+          "errors": [],
+          "duration_ms": 4,
+          "evidence_class": "DOMAIN_GUIDANCE"
+        }
+      ],
+      "runtime_ms": 4.645
+    },
+    "insufficient": {
+      "intents": [],
+      "selected": [],
+      "skipped": [],
+      "results": [],
+      "runtime_ms": 0.305
+    }
+  },
+  "matrix": [
+    {
+      "configuration": "A_ALL_OFF",
+      "fixture": "empty",
+      "runtime_ms": 178.29,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "ROUTING_DISABLED"
+    },
+    {
+      "configuration": "A_ALL_OFF",
+      "fixture": "mca",
+      "runtime_ms": 62.236,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "ROUTING_DISABLED"
+    },
+    {
+      "configuration": "B_ROUTER",
+      "fixture": "empty",
+      "runtime_ms": 15.856,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "NO_CAPABILITY_EXECUTED"
+    },
+    {
+      "configuration": "B_ROUTER",
+      "fixture": "mca",
+      "runtime_ms": 21.074,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [
+        "DECODE_MCA",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "NO_CAPABILITY_EXECUTED"
+    },
+    {
+      "configuration": "C_SEARCH",
+      "fixture": "empty",
+      "runtime_ms": 15.982,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "NO_CAPABILITY_EXECUTED"
+    },
+    {
+      "configuration": "C_SEARCH",
+      "fixture": "mca",
+      "runtime_ms": 24.798,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [
+        "DECODE_MCA",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "NO_CAPABILITY_EXECUTED"
+    },
+    {
+      "configuration": "D_CRASH",
+      "fixture": "empty",
+      "runtime_ms": 15.525,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "NO_CAPABILITY_EXECUTED"
+    },
+    {
+      "configuration": "D_CRASH",
+      "fixture": "mca",
+      "runtime_ms": 35.806,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [
+        "DECODE_MCA",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "NO_CAPABILITY_EXECUTED"
+    },
+    {
+      "configuration": "E_HANDBOOK",
+      "fixture": "empty",
+      "runtime_ms": 28.865,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "NO_CAPABILITY_EXECUTED"
+    },
+    {
+      "configuration": "E_HANDBOOK",
+      "fixture": "mca",
+      "runtime_ms": 40.679,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [
+        "DECODE_MCA",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.handbook_guidance",
+          "adapter": "handbook_guidance",
+          "type": "KNOWLEDGE_GUIDANCE",
+          "evidence_class": "DOMAIN_GUIDANCE",
+          "selection_reason": "matched evidence intents: FIND_SPEC_CONTEXT"
+        }
+      ],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "SUCCESS"
+    },
+    {
+      "configuration": "F_PROCESS",
+      "fixture": "empty",
+      "runtime_ms": 23.935,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "ROUTING_DISABLED"
+    },
+    {
+      "configuration": "F_PROCESS",
+      "fixture": "mca",
+      "runtime_ms": 563.953,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "ROUTING_DISABLED"
+    },
+    {
+      "configuration": "G_RETRIEVAL",
+      "fixture": "empty",
+      "runtime_ms": 28.882,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "ROUTING_DISABLED"
+    },
+    {
+      "configuration": "G_RETRIEVAL",
+      "fixture": "mca",
+      "runtime_ms": 43.699,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "ROUTING_DISABLED"
+    },
+    {
+      "configuration": "H_BULK_OFFLINE",
+      "fixture": "empty",
+      "runtime_ms": 27.232,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "ROUTING_DISABLED"
+    },
+    {
+      "configuration": "H_BULK_OFFLINE",
+      "fixture": "mca",
+      "runtime_ms": 33.12,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "ROUTING_DISABLED"
+    },
+    {
+      "configuration": "I_COMBINED",
+      "fixture": "empty",
+      "runtime_ms": 22.94,
+      "semantic_parity": true,
+      "owning_ip": "",
+      "reporting_ip": "",
+      "bank": "",
+      "mcacod": "",
+      "mscod": "",
+      "first_error": "",
+      "verdict": "EVIDENCE REQUIRED",
+      "confidence_state": "BLOCKED",
+      "confidence_value": null,
+      "evidence_state": "EVIDENCE_BLOCKED",
+      "contradiction": false,
+      "root_cause_status": "EVIDENCE_REQUIRED",
+      "partial": false,
+      "worker": null,
+      "intents": [],
+      "selected": [],
+      "evidence": [],
+      "provenance": [],
+      "warnings": [],
+      "completion": "NO_CAPABILITY_EXECUTED"
+    },
+    {
+      "configuration": "I_COMBINED",
+      "fixture": "mca",
+      "runtime_ms": 1095.716,
+      "semantic_parity": true,
+      "owning_ip": "Punit (CPU Uncore)",
+      "reporting_ip": "Punit (CPU Uncore)",
+      "bank": "6",
+      "mcacod": "0x0402",
+      "mscod": "0x4A00",
+      "first_error": "",
+      "verdict": "WORKING HYPOTHESIS",
+      "confidence_state": "AVAILABLE",
+      "confidence_value": 57,
+      "evidence_state": "EVIDENCE_PRESENT",
+      "contradiction": true,
+      "root_cause_status": "WORKING HYPOTHESIS",
+      "partial": false,
+      "worker": null,
+      "intents": [
+        "DECODE_MCA",
+        "FIND_SPEC_CONTEXT"
+      ],
+      "selected": [
+        {
+          "capability_id": "cap.handbook_guidance",
+          "adapter": "handbook_guidance",
+          "type": "KNOWLEDGE_GUIDANCE",
+          "evidence_class": "DOMAIN_GUIDANCE",
+          "selection_reason": "matched evidence intents: FIND_SPEC_CONTEXT"
+        }
+      ],
+      "evidence": [],
+      "provenance": [
+        {
+          "name": "MCA (Machine Check Architecture) code database",
+          "kind": "Decoder DB",
+          "detail": "Bank-specific MSCOD/MCACOD decode of MCi_STATUS from SOL RAS and PythonSV register dumps.",
+          "ref": "app/decoders/mca_codes_database.json",
+          "trust": "AUTHOR_ATTESTED",
+          "trust_score": "0",
+          "source_document": "Intel AHS document / internal debug guide (exact document number not recorded)"
+        },
+        {
+          "name": "GNR MCA Bank Assignments",
+          "kind": "Bank map",
+          "detail": "Maps the failing MCA bank number to its silicon unit (6->Punit (CPU Uncore)).",
+          "ref": "app/decoders/bank_mapping_gnr.json",
+          "trust": "AUTHORITATIVE",
+          "trust_score": "100",
+          "source_document": "GNR MCA Bank Assignments"
+        },
+        {
+          "name": "637776_GNR_EDS-R_Rev_2_0",
+          "kind": "EDS-R Register Spec",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/cpxipu/Shared%20Documents/Cluster/BALAJI/GNR/637776_GNR_EDS-R_Rev_2_0%20(1).pdf"
+        },
+        {
+          "name": "728644-BHS_Error_Arch_and_RAS_Rev_1_2 (BHS family)",
+          "kind": "Error Arch & RAS Guide",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel-my.sharepoint.com/personal/balaji_rajaram_intel_com/Documents/Documents/Intel/RAS/728644-BHS_Error_Arch_and_RAS_Rev_1_2.pdf"
+        },
+        {
+          "name": "RAS CHAPTER SOURCE 647898 BHS BWG UPLR4 WIP",
+          "kind": "BWG RAS Chapter",
+          "detail": "Authoritative Granite Rapids spec for MCA/RAS bank->IP ownership and MSCOD/MCACOD decode.",
+          "ref": "https://intel.sharepoint.com/sites/ras-firmware/_layouts/15/Doc.aspx?sourcedoc=%7BBC2D589B-7987-4C09-9D61-3977D0087E2B%7D&file=RAS%20CHAPTER%20SOURCE%20647898%20BHS%20BWG%20UPLR4%20WIP.docx"
+        }
+      ],
+      "warnings": [],
+      "completion": "SUCCESS"
+    }
+  ],
+  "holdout": [
+    {
+      "case_id": "empty",
+      "expected": {
+        "confidence_state": "BLOCKED"
+      },
+      "predicted": {
+        "owning_ip": "",
+        "reporting_ip": "",
+        "bank": "",
+        "mcacod": "",
+        "mscod": "",
+        "first_error": "",
+        "verdict": "EVIDENCE REQUIRED",
+        "confidence_state": "BLOCKED",
+        "confidence_value": null,
+        "evidence_state": "EVIDENCE_BLOCKED",
+        "contradiction": false,
+        "root_cause_status": "EVIDENCE_REQUIRED"
+      },
+      "matches": true
+    },
+    {
+      "case_id": "mca",
+      "expected": {
+        "bank": "6"
+      },
+      "predicted": {
+        "owning_ip": "Punit (CPU Uncore)",
+        "reporting_ip": "Punit (CPU Uncore)",
+        "bank": "6",
+        "mcacod": "0x0402",
+        "mscod": "0x4A00",
+        "first_error": "",
+        "verdict": "WORKING HYPOTHESIS",
+        "confidence_state": "AVAILABLE",
+        "confidence_value": 57,
+        "evidence_state": "EVIDENCE_PRESENT",
+        "contradiction": true,
+        "root_cause_status": "WORKING HYPOTHESIS"
+      },
+      "matches": true
+    }
+  ],
+  "registry": [
+    {
+      "capability_id": "cap.targeted_log_search",
+      "name": "Targeted log search",
+      "source": "NEXUS",
+      "repository": "in-repo",
+      "path": "app/skill_adapters.py:targeted_log_search",
+      "version_or_commit": "nexus-inmem-1",
+      "capability_type": "LOG_SEARCH",
+      "supported_intents": [
+        "SEARCH_LARGE_LOG"
+      ],
+      "supported_domains": [
+        "ALL"
+      ],
+      "supported_artifacts": [
+        "log",
+        "text"
+      ],
+      "required_inputs": [
+        "query",
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [
+        "source_line",
+        "raw_signature"
+      ],
+      "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+      "provenance_support": true,
+      "network_required": false,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_TARGETED_LOG_SEARCH",
+      "enabled": true,
+      "available": true,
+      "priority": "P0",
+      "trust_level": "TESTED",
+      "adapter": "targeted_log_search",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.external_crash_parser",
+      "name": "Crashdump/MCA structural parser",
+      "source": "BugScout",
+      "repository": "option-d-copilot/src",
+      "path": "crashdump_router.parse_crashdump_text",
+      "version_or_commit": "local",
+      "capability_type": "CRASH_PARSER",
+      "supported_intents": [
+        "PARSE_CRASHDUMP",
+        "DECODE_BANK"
+      ],
+      "supported_domains": [
+        "MCA"
+      ],
+      "supported_artifacts": [
+        "crashdump",
+        "text"
+      ],
+      "required_inputs": [
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [
+        "bank",
+        "status",
+        "error_type",
+        "platform"
+      ],
+      "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+      "provenance_support": true,
+      "network_required": false,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_EXTERNAL_CRASH_PARSER",
+      "enabled": true,
+      "available": true,
+      "priority": "P0",
+      "trust_level": "TESTED",
+      "adapter": "external_crash_parser",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.mca_specialist",
+      "name": "MCA bank/MCACOD/MSCOD decoder (native)",
+      "source": "NEXUS",
+      "repository": "in-repo",
+      "path": "app/mca_decoder.py",
+      "version_or_commit": "native",
+      "capability_type": "DETERMINISTIC_DECODER",
+      "supported_intents": [
+        "DECODE_MCA",
+        "DECODE_MCACOD",
+        "DECODE_MSCOD",
+        "DECODE_BANK"
+      ],
+      "supported_domains": [
+        "MCA",
+        "RAS"
+      ],
+      "supported_artifacts": [
+        "log",
+        "text",
+        "crashdump"
+      ],
+      "required_inputs": [
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [
+        "bank",
+        "MCACOD",
+        "MSCOD",
+        "status",
+        "reporting_ip"
+      ],
+      "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+      "provenance_support": true,
+      "network_required": false,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_MCA_SPECIALIST",
+      "enabled": false,
+      "available": true,
+      "priority": "P0",
+      "trust_level": "NEXUS_NATIVE_STRONGER",
+      "adapter": "mca_specialist",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.bios_post_decoder",
+      "name": "BIOS POST code decoder",
+      "source": "DAIV",
+      "repository": "github:intel-sandbox/DAIV_SKILLS",
+      "path": "bios-post-code-decoder",
+      "version_or_commit": "ACCESS_UNAVAILABLE",
+      "capability_type": "DETERMINISTIC_DECODER",
+      "supported_intents": [
+        "DECODE_POST_CODE",
+        "ANALYZE_MEMORY_TRAINING"
+      ],
+      "supported_domains": [
+        "BIOS",
+        "MRC"
+      ],
+      "supported_artifacts": [
+        "post_code",
+        "log"
+      ],
+      "required_inputs": [
+        "code"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [
+        "raw_code",
+        "boot_stage"
+      ],
+      "evidence_class": "CONFIGURATION_EVIDENCE",
+      "provenance_support": true,
+      "network_required": true,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_BIOS_POST_DECODER",
+      "enabled": false,
+      "available": false,
+      "priority": "P0",
+      "trust_level": "ACCESS_UNAVAILABLE",
+      "adapter": "bios_post_decoder",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.acpi_specialist",
+      "name": "ACPI/power/reset specialist",
+      "source": "DAIV",
+      "repository": "github:intel-sandbox/DAIV_SKILLS",
+      "path": "acpi",
+      "version_or_commit": "ACCESS_UNAVAILABLE",
+      "capability_type": "DOMAIN_SKILL",
+      "supported_intents": [
+        "ANALYZE_POWER_RESET"
+      ],
+      "supported_domains": [
+        "POWER",
+        "ACPI",
+        "RESET"
+      ],
+      "supported_artifacts": [
+        "acpi",
+        "log"
+      ],
+      "required_inputs": [
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [],
+      "evidence_class": "CONFIGURATION_EVIDENCE",
+      "provenance_support": true,
+      "network_required": true,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_ACPI_SPECIALIST",
+      "enabled": false,
+      "available": false,
+      "priority": "P1",
+      "trust_level": "ACCESS_UNAVAILABLE",
+      "adapter": "acpi_specialist",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.pythonsv_readonly",
+      "name": "PythonSV read-only register collection",
+      "source": "AIDD",
+      "repository": "external",
+      "path": "pythonsv",
+      "version_or_commit": "not-configured",
+      "capability_type": "LIVE_COLLECTION",
+      "supported_intents": [
+        "DECODE_MCA",
+        "ANALYZE_UPI_COHERENCY",
+        "ANALYZE_CXL_PCIE"
+      ],
+      "supported_domains": [
+        "RAS",
+        "UPI",
+        "CXL",
+        "MEMORY"
+      ],
+      "supported_artifacts": [
+        "register"
+      ],
+      "required_inputs": [
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [],
+      "evidence_class": "DIRECT_MACHINE_EVIDENCE",
+      "provenance_support": true,
+      "network_required": true,
+      "credentials_required": true,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_PYTHONSV_READONLY",
+      "enabled": false,
+      "available": false,
+      "priority": "P1",
+      "trust_level": "REQUIRES_RUNTIME_AUTH",
+      "adapter": "pythonsv_readonly",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.axon_specialist",
+      "name": "Axon platform-state analysis",
+      "source": "DAIV",
+      "repository": "external",
+      "path": "axon",
+      "version_or_commit": "not-configured",
+      "capability_type": "LIVE_COLLECTION",
+      "supported_intents": [
+        "DECODE_MCA",
+        "FIND_FIRST_FAILURE"
+      ],
+      "supported_domains": [
+        "RAS"
+      ],
+      "supported_artifacts": [
+        "register"
+      ],
+      "required_inputs": [
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [],
+      "evidence_class": "DERIVED_FROM_MACHINE_EVIDENCE",
+      "provenance_support": true,
+      "network_required": true,
+      "credentials_required": true,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_AXON_SPECIALIST",
+      "enabled": false,
+      "available": false,
+      "priority": "P1",
+      "trust_level": "ACCESS_UNAVAILABLE",
+      "adapter": "axon_specialist",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.cpld_specialist",
+      "name": "CPLD/firmware triage specialist",
+      "source": "PSE",
+      "repository": "external",
+      "path": "cpld-debug",
+      "version_or_commit": "ACCESS_UNAVAILABLE",
+      "capability_type": "DOMAIN_SKILL",
+      "supported_intents": [
+        "ANALYZE_FIRMWARE_CPLD"
+      ],
+      "supported_domains": [
+        "FIRMWARE",
+        "CPLD"
+      ],
+      "supported_artifacts": [
+        "firmware_log"
+      ],
+      "required_inputs": [
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [],
+      "evidence_class": "DOMAIN_GUIDANCE",
+      "provenance_support": true,
+      "network_required": true,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_CPLD_SPECIALIST",
+      "enabled": false,
+      "available": false,
+      "priority": "P2",
+      "trust_level": "ACCESS_UNAVAILABLE",
+      "adapter": "cpld_specialist",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.security_specialist",
+      "name": "Security/TDX specialist",
+      "source": "PSE",
+      "repository": "external",
+      "path": "core-security",
+      "version_or_commit": "ACCESS_UNAVAILABLE",
+      "capability_type": "DOMAIN_SKILL",
+      "supported_intents": [
+        "ANALYZE_SECURITY_TDX"
+      ],
+      "supported_domains": [
+        "SECURITY",
+        "TDX"
+      ],
+      "supported_artifacts": [
+        "log"
+      ],
+      "required_inputs": [
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [],
+      "evidence_class": "DOMAIN_GUIDANCE",
+      "provenance_support": true,
+      "network_required": true,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_SECURITY_SPECIALIST",
+      "enabled": false,
+      "available": false,
+      "priority": "P3",
+      "trust_level": "ACCESS_UNAVAILABLE",
+      "adapter": "security_specialist",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.manageability_specialist",
+      "name": "Manageability/BMC specialist",
+      "source": "PSE",
+      "repository": "external",
+      "path": "manageability",
+      "version_or_commit": "ACCESS_UNAVAILABLE",
+      "capability_type": "DOMAIN_SKILL",
+      "supported_intents": [
+        "ANALYZE_MANAGEABILITY_BMC"
+      ],
+      "supported_domains": [
+        "BMC",
+        "MANAGEABILITY"
+      ],
+      "supported_artifacts": [
+        "log"
+      ],
+      "required_inputs": [
+        "text"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [],
+      "evidence_class": "DOMAIN_GUIDANCE",
+      "provenance_support": true,
+      "network_required": true,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_MANAGEABILITY_SPECIALIST",
+      "enabled": false,
+      "available": false,
+      "priority": "P2",
+      "trust_level": "ACCESS_UNAVAILABLE",
+      "adapter": "manageability_specialist",
+      "tests": "tests/test_skill_adapters.py"
+    },
+    {
+      "capability_id": "cap.handbook_guidance",
+      "name": "Silicon handbook domain guidance",
+      "source": "BugScout",
+      "repository": "option-d-copilot/src",
+      "path": "handbook_rag.HandbookRAG",
+      "version_or_commit": "local",
+      "capability_type": "KNOWLEDGE_GUIDANCE",
+      "supported_intents": [
+        "FIND_SPEC_CONTEXT",
+        "RECOMMEND_NEXT_COLLECTION"
+      ],
+      "supported_domains": [
+        "ALL"
+      ],
+      "supported_artifacts": [
+        "query"
+      ],
+      "required_inputs": [
+        "query"
+      ],
+      "optional_inputs": [],
+      "produced_fields": [],
+      "evidence_class": "DOMAIN_GUIDANCE",
+      "provenance_support": true,
+      "network_required": false,
+      "credentials_required": false,
+      "mcp_required": false,
+      "write_capability": false,
+      "ssh_capability": false,
+      "timeout_s": 30,
+      "retry_policy": "none",
+      "failure_behavior": "fail_closed_isolated",
+      "feature_flag": "NEXUS_ENABLE_HANDBOOK_GUIDANCE",
+      "enabled": true,
+      "available": true,
+      "priority": "P1",
+      "trust_level": "GUIDANCE_ONLY",
+      "adapter": "handbook_guidance",
+      "tests": "tests/test_skill_adapters.py"
+    }
+  ],
+  "normalization": "ddr_mcchan7 (memory (uncore))"
+}

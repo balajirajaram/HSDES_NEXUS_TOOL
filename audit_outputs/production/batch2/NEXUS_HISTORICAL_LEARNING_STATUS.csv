@@ -1,0 +1,19 @@
+metric,value
+inventoried_hsds,"{""Q3"": 31, ""Q2_ids_checkpointed"": 300}"
+classified_hsds,200
+classifier_class_counts,"{""LOW_VALUE"": 185, ""MEDIUM_VALUE_DEBUG"": 13, ""NON_RCA"": 2}"
+status_counts,"{""rejected"": 198, ""complete"": 2}"
+deeply_analyzed_hsds,8
+knowledge_classes_generated,"{""RCA_BLOCKED_LEARNING"": 8}"
+holdout_pilot_classes,"{""AUTO_VERIFIED_MACHINE_PATTERN"": 0, ""AUTO_VERIFIED_CONFIGURATION_PATTERN"": 0, ""AUTO_VERIFIED_FIX_PATTERN"": 0, ""STRONGLY_SUPPORTED_GUIDANCE"": 0, ""HISTORICAL_GUIDANCE_ONLY"": 0, ""CONFLICT_RECORD"": 0, ""RCA_BLOCKED_LEARNING"": 0, ""DOMAIN_KNOWLEDGE"": 0, ""INCOMPLETE_RETRIEVAL"": 0, ""LOW_VALUE_REFERENCE"": 0, ""VALIDATION_HOLDOUT"": 3}"
+mechanism_index,BUILT_EMPTY (0 identities)
+negative_knowledge,BUILT_EMPTY (0 entries)
+validated_fix_index,BUILT_EMPTY (0 identities)
+checkpoint_resume,PASS (ledger skips completed ids; keyset checkpoint resumes)
+backup_restore_drill,"{""files"": 4, ""records"": {""total"": 10, ""answer_key"": 0}, ""overall_sha256"": ""e2756276ee167ff8"", ""restore_status"": ""RESTORED"", ""isolation"": ""PASS"", ""identical_after_restore"": true, ""differences"": []}"
+outcome_bearing_cases,0
+holdout_eligible_cases,3
+holdout_state,HOLDOUT_DATA_INSUFFICIENT
+holdout_minimum_required,10
+isolation_leaks,[]
+scoring_enabled,false

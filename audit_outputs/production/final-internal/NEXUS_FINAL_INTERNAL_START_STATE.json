@@ -1,0 +1,29 @@
+{
+  "branch": "release/nexus-overnight",
+  "captured_utc": "2026-11-26T10:55:13.145851+00:00",
+  "clean": true,
+  "commit": "c55308b1aab565dbb55af92ecf01c0d0fb32467c",
+  "config_fingerprint": "9161d3142971ca4e87722fbb3e5113d5bb86b8f04efa12f2b073b8ca134338ac",
+  "config_scope": "release_gate.config_fingerprint; recorder environment",
+  "evidence_sha256": {
+    "overnight\\54f6061\\qualification\\NEXUS_CAPABILITY_EVIDENCE_INDEX.json": "f29ea51f263c542a15c9a77f2875d0bdcec51623b11ce78974db30ea7d135ed6",
+    "overnight\\54f6061\\qualification\\NEXUS_QUALIFICATION_MANIFEST.csv": "36a5354e73ff3878fc29ad4b658c44628f320e5fcdc86d2339c286cdc9a45688",
+    "overnight\\NEXUS_COMPLETE_FEATURE_REGISTER.csv": "77af5ea50a9269ae7fb9342fdda50138face262cf1898f803a0fc268d10f467f",
+    "phase1\\NEXUS_BLOCKER_DEPENDENCY_GRAPH.csv": "622d29db0794e18790a684127c496080021aeb993f345990abb47b8c0765eda5"
+  },
+  "exact_candidate_regression": "NOT_RUN",
+  "previous_qualification_commit": "54f6061cf559247278a7503f59a46c959c2cd742",
+  "prior_focused_evidence": {
+    "offline_dispatch_and_presentation": "21 passed, 15 subtests",
+    "scan_routing_learning": "55 passed",
+    "source": "previous session output; not an exact-commit full regression"
+  },
+  "prior_read_only_preflight": {
+    "matching_python_sandbox_docker_vmmem_processes": [],
+    "source": "session Get-Process before recorder"
+  },
+  "source_sha256": "15c1b66f27c49a7963f6255044e72b1c26692c4834ef0552c30e400233567cdb",
+  "tracked_file_count": 604,
+  "tree": "4ba544dc218cd113ebf56d11bfcd7c36d924a31e",
+  "version": "1.0.0-rc.4"
+}

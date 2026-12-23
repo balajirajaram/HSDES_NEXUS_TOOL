@@ -1,0 +1,221 @@
+{
+  "row": {
+    "adapter": "hsdes_official",
+    "server_name": "hsdes",
+    "server_version": "3.3.0",
+    "transport": "stdio",
+    "config_source": "mcp-hsdes.exe",
+    "status": "BLOCKED_WRITE_CAPABILITY",
+    "tools_total": 17,
+    "read_tools": 11,
+    "blocked_tools": 6,
+    "blocked_by_class": "{\"UNKNOWN\": 6}",
+    "allowlisted": "similar",
+    "schema_set_hash": "b14c4b8f05b566b8",
+    "probe_tool": "similar",
+    "probe_state": "OK",
+    "probe_elapsed_s": 1.75,
+    "router_selected": "cap.mcp.hsdes_official",
+    "router_termination": "COMPLETE",
+    "clean_shutdown": "YES",
+    "auth_note": "",
+    "failure": ""
+  },
+  "detail": {
+    "adapter": "hsdes_official",
+    "tools": {
+      "config": {
+        "class": "UNKNOWN",
+        "required": [],
+        "properties": [],
+        "schema_hash": "82ded0530b0d7a42"
+      },
+      "auth": {
+        "class": "UNKNOWN",
+        "required": [],
+        "properties": [],
+        "schema_hash": "8014363defeec2a2"
+      },
+      "search": {
+        "class": "READ",
+        "required": [
+          "eql_query"
+        ],
+        "properties": [
+          "eql_query",
+          "max_results",
+          "response_format",
+          "start_at"
+        ],
+        "schema_hash": "d669e2800fdfbede"
+      },
+      "similar": {
+        "class": "READ",
+        "required": [],
+        "properties": [
+          "article_id",
+          "keywords",
+          "max_results",
+          "response_format",
+          "status"
+        ],
+        "schema_hash": "8bbb796f4dd1ee96"
+      },
+      "scope": {
+        "class": "UNKNOWN",
+        "required": [
+          "query_id"
+        ],
+        "properties": [
+          "query_id"
+        ],
+        "schema_hash": "1e9c9f2011760073"
+      },
+      "read": {
+        "class": "READ",
+        "required": [
+          "article_id"
+        ],
+        "properties": [
+          "article_id",
+          "include",
+          "response_format"
+        ],
+        "schema_hash": "03c420203f55cb73"
+      },
+      "investigate": {
+        "class": "READ",
+        "required": [
+          "article_id"
+        ],
+        "properties": [
+          "article_id",
+          "response_format"
+        ],
+        "schema_hash": "911170aa20bc8181"
+      },
+      "history": {
+        "class": "READ",
+        "required": [
+          "article_id"
+        ],
+        "properties": [
+          "article_id"
+        ],
+        "schema_hash": "8d0f4711ec017e24"
+      },
+      "links": {
+        "class": "READ",
+        "required": [
+          "article_id"
+        ],
+        "properties": [
+          "article_id",
+          "response_format"
+        ],
+        "schema_hash": "1009d0465291f35b"
+      },
+      "attachments": {
+        "class": "UNKNOWN",
+        "required": [
+          "article_id"
+        ],
+        "properties": [
+          "article_id",
+          "response_format"
+        ],
+        "schema_hash": "9af99f79bb0b4f42"
+      },
+      "trace": {
+        "class": "READ",
+        "required": [
+          "article_id"
+        ],
+        "properties": [
+          "article_id",
+          "max_level",
+          "response_format",
+          "subject"
+        ],
+        "schema_hash": "cf3361070459eea8"
+      },
+      "tree": {
+        "class": "READ",
+        "required": [
+          "article_id"
+        ],
+        "properties": [
+          "article_id",
+          "depth",
+          "direction",
+          "response_format",
+          "subject"
+        ],
+        "schema_hash": "f795bb855d198d76"
+      },
+      "comments": {
+        "class": "UNKNOWN",
+        "required": [
+          "article_id",
+          "query"
+        ],
+        "properties": [
+          "article_id",
+          "query",
+          "response_format"
+        ],
+        "schema_hash": "a3e00cb25b40b411"
+      },
+      "schema_fields": {
+        "class": "READ",
+        "required": [
+          "tenant",
+          "subject"
+        ],
+        "properties": [
+          "subject",
+          "tenant"
+        ],
+        "schema_hash": "3279a6dca9539744"
+      },
+      "lookup_release": {
+        "class": "READ",
+        "required": [
+          "tenant",
+          "subject"
+        ],
+        "properties": [
+          "subject",
+          "tenant"
+        ],
+        "schema_hash": "b4f408f773ac022a"
+      },
+      "lookup_family": {
+        "class": "READ",
+        "required": [
+          "tenant",
+          "subject"
+        ],
+        "properties": [
+          "subject",
+          "tenant"
+        ],
+        "schema_hash": "48cff428d3122024"
+      },
+      "raw": {
+        "class": "UNKNOWN",
+        "required": [
+          "method",
+          "path"
+        ],
+        "properties": [
+          "body",
+          "method",
+          "params",
+          "path"
+        ],
+        "schema_hash": "7cb86846bd15ba52"
+      }
+    }
+  }
+}

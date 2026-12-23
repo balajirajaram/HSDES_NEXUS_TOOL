@@ -1,0 +1,43 @@
+......................................................................................................................E...........Loaded 712 MCA decode entries
+.............................................
+======================================================================
+ERROR: test_d7_llm_decision_invariance_measured_two_runs (test_llm_presentation.TestLLMLayer.test_d7_llm_decision_invariance_measured_two_runs)
+D7: valid LLM presentation may add prose but cannot change decisions.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\rbalaji\OneDrive - Intel Corporation\Documents\Intel\projects_GHCP\Auto_HSD_analyser_RDT and UPI\tests\test_llm_presentation.py", line 120, in test_d7_llm_decision_invariance_measured_two_runs
+    run_a = __import__("asyncio").run(run(False))
+  File "C:\Python314\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Python314\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Python314\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\rbalaji\OneDrive - Intel Corporation\Documents\Intel\projects_GHCP\Auto_HSD_analyser_RDT and UPI\tests\test_llm_presentation.py", line 115, in run
+    return await analyzer.analyze("16031734105", "PUNIT power failure", target_override=target,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                  log_text=log, offline_mode=True)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rbalaji\OneDrive - Intel Corporation\Documents\Intel\projects_GHCP\Auto_HSD_analyser_RDT and UPI\app\analyzer.py", line 1158, in analyze
+    report_md, kb_entry = _offline_report(
+                          ~~~~~~~~~~~~~~~^
+        hsd_id, symptoms, platform, recall, target, similar, client.enabled,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        log_findings, attachments, fetched, attach_files, comment_findings,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        transferred, fetch_attempted=fetch_attachments
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rbalaji\OneDrive - Intel Corporation\Documents\Intel\projects_GHCP\Auto_HSD_analyser_RDT and UPI\app\analyzer.py", line 3864, in _offline_report
+    L.append(f"- **Confidence:** {recall['confidence']} (best score {recall['best_score']})")
+                                                                     ~~~~~~^^^^^^^^^^^^^^
+KeyError: 'best_score'
+
+----------------------------------------------------------------------
+Ran 175 tests in 0.999s
+
+FAILED (errors=1)

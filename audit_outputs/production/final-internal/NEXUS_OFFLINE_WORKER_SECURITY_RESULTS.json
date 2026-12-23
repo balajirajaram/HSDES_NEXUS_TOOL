@@ -1,0 +1,23 @@
+{
+  "approved_worker_established": false,
+  "audit_source": "NO_WORKER_NO_TELEMETRY",
+  "captured_utc": "2026-11-26T10:55:13.145851+00:00",
+  "commands_not_found": [
+    "WindowsSandbox.exe",
+    "docker.exe",
+    "podman.exe",
+    "Get-VM"
+  ],
+  "commit": "c55308b1aab565dbb55af92ecf01c0d0fb32467c",
+  "credential_attempts": null,
+  "fixture_peer_grant": "NOT_TESTED",
+  "prohibited_network_attempts": null,
+  "registered_distributions": 0,
+  "source": "session Get-Command and current-user Lxss registration inventory",
+  "state": "OFFLINE_WORKER_ISOLATION_BLOCKED",
+  "tree_cleanup": "NOT_TESTED",
+  "upstream_executions": 0,
+  "worker_launched": false,
+  "write_confinement": "NOT_TESTED",
+  "wsl_launcher": true
+}

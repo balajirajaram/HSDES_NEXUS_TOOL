@@ -1,0 +1,31 @@
+{
+  "hsd_id": "14028674034",
+  "retrieval_status": "SUCCESS",
+  "pass1_blind_decoded_evidence": {
+    "owning_ip": "N/A",
+    "owner_family": "N/A",
+    "bank": "N/A",
+    "mcacod": "N/A",
+    "mscod": "N/A",
+    "reporting_ip": "N/A",
+    "first_error": "N/A",
+    "chronology": "CHRONOLOGY_NOT_ESTABLISHED",
+    "verdict": "EVIDENCE_REQUIRED",
+    "confidence_state": "N/A",
+    "evidence_blocked": true,
+    "machine_evidence_present": false,
+    "lines_scanned": 0,
+    "attachments_fetched": 0,
+    "contradiction": false,
+    "next_action": ""
+  },
+  "pass2_historical_claims": {
+    "title": "[CSE_DAIV BEAT][PERF][Didi][GNR-AP] request to lock base frequency with HT disabled",
+    "component": "platform",
+    "owner": "tiangeng",
+    "status": "implemented",
+    "report_type": "escape_analysis",
+    "reason": "",
+    "comments_count": 7
+  }
+}
