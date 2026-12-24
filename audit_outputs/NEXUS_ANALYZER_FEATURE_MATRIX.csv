@@ -1,6 +1,0 @@
-config,verdict,owner,confidence,mechanism,plan_present,plan_completion,merged_evidence,rca_semantics_match_baseline
-A_ALL_OFF,WORKING HYPOTHESIS,,57,,False,n/a,0,True
-B_TARGETED_SEARCH,WORKING HYPOTHESIS,,57,,True,SUCCESS,1,True
-C_CRASH_PARSER,WORKING HYPOTHESIS,,57,,True,NO_CAPABILITY_EXECUTED,0,True
-D_HANDBOOK,WORKING HYPOTHESIS,,57,,True,NO_CAPABILITY_EXECUTED,0,True
-E_VALIDATED_ON,WORKING HYPOTHESIS,,57,,True,SUCCESS,1,True

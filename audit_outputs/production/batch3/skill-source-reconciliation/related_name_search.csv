@@ -1,9 +1,0 @@
-name,exact_paths,disposition
-linux-kernel-oops,,NO_EXACT_MANIFEST_IN_SCOPED_TREES
-hsdes-plugin,,NO_EXACT_MANIFEST_IN_SCOPED_TREES
-bios-issue-analyzer,,NO_EXACT_MANIFEST_IN_SCOPED_TREES
-bios-post-code-decoder,https://github.com/intel-sandbox/DAIV_SKILLS@a53bf6bd64887d20f4a404d114605ea52bbe5dc9:bios-post-code-decoder/SKILL.md; https://github.com/intel-sandbox/intel_prompt@51076131c26e5c9784a92959bf6ec6153be8ca0f:skills/bios-post-code-decoder/SKILL.md,NAME_MATCH_ONLY
-bios-assertion-analysis,https://github.com/intel-sandbox/intel_prompt@51076131c26e5c9784a92959bf6ec6153be8ca0f:skills/bios-assertion-analysis/SKILL.md,NAME_MATCH_ONLY
-dmr-bios-expert,,NO_EXACT_MANIFEST_IN_SCOPED_TREES
-openbmc-redfish-plugin,,NO_EXACT_MANIFEST_IN_SCOPED_TREES
-redfish-mcp,,NO_EXACT_MANIFEST_IN_SCOPED_TREES

@@ -1,4 +1,0 @@
-hsd_id,domain,pass1_owner,pass1_owner_family,pass1_bank,pass1_mcacod,pass1_verdict,answer_key_exposure,validation_computable,notes
-14028673943,RAS,DDR_MCCHAN7 (Memory (Uncore)),ddr_mcchan7 (memory (uncore)),20,0x0090,WORKING HYPOTHESIS,CANNOT_GUARANTEE,NO,NEXUS reads ticket comments (historical conclusions) as context; blind isolation not guaranteed -> BLIND_VALIDATION_CONTAMINATED; no independent human answer key
-14028674018,RAS,IFU (Core),core,0,0x0134,WORKING HYPOTHESIS,CANNOT_GUARANTEE,NO,NEXUS reads ticket comments (historical conclusions) as context; blind isolation not guaranteed -> BLIND_VALIDATION_CONTAMINATED; no independent human answer key
-14028674006,RAS/CXL/RESET,IFU (Core),core,0,0x040A,WORKING HYPOTHESIS,CANNOT_GUARANTEE,NO,NEXUS reads ticket comments (historical conclusions) as context; blind isolation not guaranteed -> BLIND_VALIDATION_CONTAMINATED; no independent human answer key

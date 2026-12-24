@@ -1,2 +1,0 @@
-"commit","selection","isolation","data","action","live_run"
-"90222be79443058730af5592ab8c66d2103ceed7","deterministic; outcome-independent","local sentinel and namespace tests passed","OUTCOME_DATA_REQUIRED","Operator supplies approved blinded cases; freeze PASS1 before opening outcome namespace","NOT_AUTHORIZED"

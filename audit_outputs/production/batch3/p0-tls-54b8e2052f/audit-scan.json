@@ -1,8 +1,0 @@
-{
-  "scan_date": "2026-11-24",
-  "root": "C:\\Users\\rbalaji\\OneDrive - Intel Corporation\\Documents\\Intel\\projects_GHCP\\Auto_HSD_analyser_RDT and UPI\\audit_outputs\\production\\batch3",
-  "files_scanned": 97,
-  "findings": [],
-  "unexplained_secret_findings": 0,
-  "coverage": "Text-like files <=50MB; .git/.venv skipped; placeholder/env-var-name values and code reading configuration excluded; code expressions and test fixtures auto-classified; values never stored or printed."
-}

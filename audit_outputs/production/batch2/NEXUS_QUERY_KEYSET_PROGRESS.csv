@@ -1,5 +1,0 @@
-query,query_id,state,raw_rows,unique_rows,last_successful_id,total_reported_by_backend,completion_marker,definition_hash,checkpoint_hash
-Q1,16026853717,PAUSED_TIME_BUDGET,0,0,0,,,,45cb9432e580ec1a
-Q2,16027811005,PAUSED_MAX_PAGES,300,300,14019602533,53559,,,fc4c1e1e90653355
-Q3,16022833305,COMPLETE,31,31,22019799080,31,TOTAL_REACHED,,89a1964994024f05
-Q4,14012297882,PAUSED_TIME_BUDGET,0,0,0,,,,cd302f3875c8e7c3

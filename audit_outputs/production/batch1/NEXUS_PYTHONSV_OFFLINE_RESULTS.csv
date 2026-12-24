@@ -1,5 +1,0 @@
-fixture,register_records,valid_error_banks,uncorrected_banks,partial,writes_attempted,executed_remote,result
-uncorrected_fatal,2,3;6,3;6,False,0,False,PASS
-no_errors,2,,,False,0,False,PASS
-corrected_only,1,9,,False,0,False,PASS
-irrelevant_text,0,,,True,0,False,PASS

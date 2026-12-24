@@ -1,7 +1,0 @@
-server,version,tool,documentation_source,documented_behavior,qualification_disposition
-hsdes,3.3.0,scope,Installed hsdes/mcp/tools.py and input schema,Retrieves a saved query WHERE clause through get_query_scope,BLOCKED_PENDING_APPROVED_READ_REVIEW
-hsdes,3.3.0,attachments,Installed hsdes/mcp/tools.py and input schema,Lists attachment metadata through list_attachments,BLOCKED_PENDING_APPROVED_READ_REVIEW
-hsdes,3.3.0,comments,Installed hsdes/mcp/tools.py and input schema,Searches existing comment content through search_comments,BLOCKED_PENDING_APPROVED_READ_REVIEW
-hsdes,3.3.0,config,Installed hsdes/mcp/tools.py and input schema,Reports workspace query presets and feature settings,BLOCKED_PENDING_APPROVED_READ_REVIEW
-hsdes,3.3.0,auth,Installed hsdes/mcp/tools.py and input schema,May renew Kerberos credentials or launch a browser for SSPI refresh,BLOCKED_AUTH_SIDE_EFFECT
-hsdes,3.3.0,raw,Installed hsdes/mcp/tools.py and input schema,Accepts GET POST PUT DELETE with arbitrary REST path and body,BLOCKED_WRITE_CAPABLE

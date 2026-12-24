@@ -1,7 +1,0 @@
-{
-  "scan_date": "2026-11-06",
-  "files_scanned": 1469,
-  "candidate_filenames": [],
-  "unexplained_password_shaped_report_findings": 0,
-  "coverage": "Text-like files <=50MB in output, kb, autohsd_runs, audit_outputs; [REDACTED]/placeholder/env-var-name values excluded; values never stored or printed."
-}

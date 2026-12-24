@@ -1,5 +1,0 @@
-label,query_id,known_total,ids_checkpointed,transport,completion_state,error,last_successful_id,resume_capable,external_blocker,note
-Q1,16026853717,99048,0,OFFICIAL_HSDES_MCP_EQL_KEYSET,PAUSED_TIME_BUDGET,TimeoutError,0,"YES (checkpoint+ids file, definition hash verified)",HSDES backend times out on the first keyset page (100 and 10 rows); REST offset page 2 times out,Q1 total from Batch-1 REST report (unconfirmed this batch)
-Q2,16027811005,53559,300,OFFICIAL_HSDES_MCP_EQL_KEYSET,PAUSED_MAX_PAGES,,14019602533,"YES (checkpoint+ids file, definition hash verified)",None for resumability; remaining ids need a long resumable job,
-Q3,16022833305,31,31,OFFICIAL_HSDES_MCP_EQL_KEYSET,COMPLETE,,22019799080,"YES (checkpoint+ids file, definition hash verified)",None,
-Q4,14012297882,,0,OFFICIAL_HSDES_MCP_EQL_KEYSET,PAUSED_TIME_BUDGET,TimeoutError,0,"YES (checkpoint+ids file, definition hash verified)",HSDES backend times out on the first keyset page; not zero (Q3 is a stricter form with 31 rows),

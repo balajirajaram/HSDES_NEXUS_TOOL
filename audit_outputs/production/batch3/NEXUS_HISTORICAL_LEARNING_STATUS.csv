@@ -1,2 +1,0 @@
-scope,state,new_verified_patterns,new_verified_fixes,holdout_scored,reason
-Batch 3,NOT_QUALIFIED,0,0,0,No new blinded outcome-bearing wave; prior pilot restore is not learning evidence
