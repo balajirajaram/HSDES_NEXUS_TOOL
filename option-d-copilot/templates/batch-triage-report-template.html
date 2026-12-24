@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSDES NEXUS - Batch Triage Report</title>
+<style>
+:root {
+  --ink: #18212b;
+  --muted: #5d6975;
+  --paper: #ffffff;
+  --canvas: #edf1f4;
+  --line: #ccd4da;
+  --navy: #17324d;
+  --teal: #087e78;
+  --green: #287a4a;
+  --amber: #a66200;
+  --red: #a53b35;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--canvas);
+  font-family: "Aptos", "Segoe UI", sans-serif;
+  line-height: 1.45;
+}
+header {
+  color: #fff;
+  background: var(--navy);
+  padding: 28px clamp(18px, 4vw, 56px) 24px;
+  border-bottom: 5px solid var(--teal);
+}
+header h1 { margin: 0; font-size: clamp(24px, 3vw, 38px); letter-spacing: 0; }
+header p { margin: 6px 0 0; color: #d9e4ed; }
+main { width: min(1500px, 100%); margin: 0 auto; padding: 24px clamp(14px, 3vw, 36px) 48px; }
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.metric { background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--teal); padding: 16px; }
+.metric strong { display: block; font-size: 26px; }
+.metric span { color: var(--muted); font-size: 13px; }
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(180px, 280px);
+  gap: 10px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 12px;
+  margin-bottom: 18px;
+}
+input, select { width: 100%; border: 1px solid #9ca8b2; padding: 9px 10px; font: inherit; background: #fff; }
+.report-list { display: grid; gap: 16px; }
+.report {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--navy);
+  padding: 20px;
+}
+.report-head { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: start; }
+.report h2 { margin: 0 0 5px; font-size: 20px; }
+.report h2 a { color: var(--navy); text-decoration: none; }
+.report h2 a:hover { text-decoration: underline; }
+.meta { color: var(--muted); font-size: 13px; }
+.badge { display: inline-block; border: 1px solid currentColor; padding: 3px 8px; font-size: 12px; font-weight: 700; }
+.badge.high { color: var(--green); }
+.badge.medium { color: var(--amber); }
+.badge.low { color: var(--red); }
+.summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+section { border-top: 1px solid var(--line); padding-top: 12px; }
+section h3 { margin: 0 0 6px; color: var(--navy); font-size: 14px; text-transform: uppercase; }
+section p { margin: 0; white-space: pre-wrap; }
+details { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+summary { cursor: pointer; color: var(--teal); font-weight: 700; }
+.detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+.commands { font-family: "Cascadia Mono", Consolas, monospace; font-size: 12px; background: #f3f6f8; padding: 10px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.empty { color: var(--muted); font-style: italic; }
+footer { color: var(--muted); text-align: center; padding: 20px; font-size: 12px; }
+@media (max-width: 850px) {
+  .metrics { grid-template-columns: 1fr 1fr; }
+  .toolbar, .summary-grid, .detail-grid, .report-head { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>HSDES NEXUS - Batch Triage</h1>
+  <p>{{ total_hsds }} grounded HSD investigations from {{ input_file }} | Generated {{ generated_timestamp }}</p>
+</header>
+<main>
+  <div class="metrics" aria-label="Batch summary">
+    <div class="metric"><strong>{{ total_hsds }}</strong><span>Total HSDs</span></div>
+    <div class="metric"><strong>{{ tier1_sufficient_count }}</strong><span>High recommendation confidence</span></div>
+    <div class="metric"><strong>{{ tier12_needed_count }}</strong><span>Medium recommendation confidence</span></div>
+    <div class="metric"><strong>{{ cross_domain_count }}</strong><span>Cross-domain cases</span></div>
+  </div>
+
+  <div class="toolbar">
+    <label><span class="meta">Search HSDs</span><input id="search" type="search" placeholder="ID, title, component, root cause"></label>
+    <label><span class="meta">Component</span><select id="component"><option value="">All components</option>{% for component in unique_components %}<option>{{ component }}</option>{% endfor %}</select></label>
+  </div>
+
+  <div class="report-list" id="reports">
+  {% for row in rows %}
+    {% set accuracy = row.recommendation_accuracy|lower %}
+    {% set confidence = 'high' if 'high' in accuracy else ('medium' if 'medium' in accuracy else 'low') %}
+    <article class="report" data-component="{{ row.component }}" data-search="{{ row.hsd_id }} {{ row.title }} {{ row.component }} {{ row.actual_root_cause }} {{ row.verified_root_cause }}">
+      <div class="report-head">
+        <div>
+          <h2><a href="https://hsdes.intel.com/appstore/article-one/#/article/{{ row.hsd_id }}">{{ row.hsd_id }} - {{ row.title }}</a></h2>
+          <div class="meta">{{ row.component or 'Component unavailable' }} | {{ row.domain or 'Domain unavailable' }} | Owner: {{ row.owner or 'unassigned' }} | Submitted: {{ row.submitted_date or 'unknown' }}</div>
+        </div>
+        <span class="badge {{ confidence }}">{{ confidence|upper }} CONFIDENCE</span>
+      </div>
+
+      <div class="summary-grid">
+        <section><h3>Observed Symptom</h3><p>{{ row.initial_symptom or 'Not available' }}</p></section>
+        <section><h3>Verified Problem</h3><p>{{ row.verified_problem_statement or 'Not available' }}</p></section>
+        <section><h3>Ticket Root Cause</h3><p>{{ row.actual_root_cause or 'Not available' }}</p></section>
+        <section><h3>Verified Root Cause</h3><p>{{ row.verified_root_cause or 'Not available' }}</p></section>
+        <section><h3>Verified Fix</h3><p>{{ row.verified_fix or 'Not available' }}</p></section>
+        <section><h3>Test Relationship</h3><p>{{ row.how_testcase_encounters_defect or 'NGA test reference unavailable' }}</p></section>
+      </div>
+
+      <details>
+        <summary>Evidence, recommendations, and validation</summary>
+        <div class="detail-grid">
+          <section><h3>Collected Evidence</h3><p>{{ row.actual_logs_collected or 'Not available' }}</p></section>
+          <section><h3>ACD Verification</h3><p>{{ row.acd_verification or 'Coverage not established' }}</p></section>
+          <section><h3>Recommended Categories</h3><p>{{ row.recommended_log_categories or 'Not available' }}</p></section>
+          <section><h3>Recommendation Accuracy</h3><p>{{ row.recommendation_accuracy or 'Not rated' }}</p></section>
+          <section><h3>Rationale</h3><p>{{ row.recommendation_rationale or 'Not available' }}</p></section>
+          <section><h3>Iteration Savings</h3><p>{{ row.iteration_savings or 'Not quantified' }}</p></section>
+          <section><h3>Commands / Collection Actions</h3><p class="commands">{{ row.recommended_commands or 'No command strings supplied; see the response JSONL for structured actions.' }}</p></section>
+          <section><h3>Beyond SME</h3><p>{{ row.beyond_sme_recommendations or 'None' }}</p></section>
+        </div>
+      </details>
+    </article>
+  {% endfor %}
+  </div>
+  <p id="no-results" class="empty" hidden>No HSDs match the current filters.</p>
+</main>
+<footer>Read-only analysis. No HSDES write was attempted.</footer>
+<script>
+const search = document.getElementById('search');
+const component = document.getElementById('component');
+const reports = [...document.querySelectorAll('.report')];
+const empty = document.getElementById('no-results');
+function filterReports() {
+  const query = search.value.trim().toLowerCase();
+  const selected = component.value.toLowerCase();
+  let visible = 0;
+  for (const report of reports) {
+    const matchesText = !query || report.dataset.search.toLowerCase().includes(query);
+    const matchesComponent = !selected || report.dataset.component.toLowerCase() === selected;
+    report.hidden = !(matchesText && matchesComponent);
+    if (!report.hidden) visible += 1;
+  }
+  empty.hidden = visible !== 0;
+}
+search.addEventListener('input', filterReports);
+component.addEventListener('change', filterReports);
+</script>
+</body>
+</html>

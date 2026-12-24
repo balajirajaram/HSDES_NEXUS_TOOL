@@ -1,0 +1,51 @@
+{
+  "frameworks": {
+    "apei_einj": {
+      "name": "APEI EINJ",
+      "patterns": [
+        "APEI EINJ is enabled",
+        "APEI EINJ module load",
+        "inject:\\s*detected\\s+.*family\\s+\\d+\\s+model\\s+\\d+",
+        "quirks:\\s*hardening operating system settings for error handling"
+      ]
+    },
+    "fisher": {
+      "name": "fisher",
+      "patterns": [
+        "fisher:\\s*error injection workload exerciser",
+        "fisher:\\s*version:",
+        "fish:\\s*version:",
+        "['\"]?fisher_version['\"]?\\s*:"
+      ]
+    }
+  },
+  "injecting_test_suites": [
+    "ras-unified",
+    "ras-hard",
+    "ras-base"
+  ],
+  "injecting_subtest_keywords": [
+    "-poison",
+    "-correctable",
+    "-uncorrectable",
+    "patrol-scrub",
+    "partial-writes"
+  ],
+  "expected_behaviors": {
+    "memory-uncorrectable-non-fatal": {
+      "ras_class": "UCNA",
+      "expected": "consuming process receives SIGBUS and is killed; system REMAINS ALIVE; error logged as UCNA/SRAR",
+      "recovery_target": "process_termination"
+    },
+    "memory-correctable": {
+      "ras_class": "CE",
+      "expected": "hardware corrects the error; system REMAINS ALIVE; error logged as Correctable Error (CE) / CMCI",
+      "recovery_target": "transparent_correction"
+    },
+    "memory-uncorrectable-fatal": {
+      "ras_class": "FATAL",
+      "expected": "system executes fatal error recovery / MCE handler; reset / panic occurs as expected for fatal uncorrected error",
+      "recovery_target": "fatal_handling"
+    }
+  }
+}

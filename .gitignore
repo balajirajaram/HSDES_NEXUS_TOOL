@@ -51,3 +51,14 @@ ignore_info/
 src/output/
 Axon_Records/
 HSD_Logs_Details/
+
+# NEXUS generated execution artifacts
+audit_outputs/
+autohsd_runs/
+logs/
+release_evidence/
+bulk_*/
+
+# Local certificates and large generated files
+*.crt
+campaign_output*.txt

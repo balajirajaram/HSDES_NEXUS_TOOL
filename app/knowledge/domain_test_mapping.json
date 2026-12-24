@@ -1,0 +1,98 @@
+{
+  "PUNIT_POWER": {
+    "matches_owning_ip": ["PUNIT", "Pcode", "Acode", "PCU"],
+    "matches_mechanism": ["FIVR", "VR", "power", "IERR_NON_PM", "WATCHDOG", "S3M", "timeout"],
+    "description": "Power management, voltage regulation, PUnit firmware, and reset sequencing domain",
+    "suggested_test_categories": [
+      "Power and thermal stress content, including sandstone power-focused subtests and G3/AC cycling",
+      "Voltage margining and VR stress tools",
+      "PythonSV PUnit mailbox and global-status inspection (sv.socketN.uncore.punit.*)"
+    ],
+    "python_profiles": ["POWER_PUNIT"],
+    "historical_tools_seen": ["sandstone", "burnin", "Mixer"]
+  },
+  "CCF_COHERENCY": {
+    "matches_owning_ip": ["CCF", "CHA", "Mesh", "Uncore"],
+    "matches_mechanism": ["TOR_TIMEOUT", "coherency", "credit", "ring", "mesh", "3-strike", "watchdog"],
+    "description": "Cache/coherency fabric and ring/mesh interconnect domain",
+    "suggested_test_categories": [
+      "Coherency stress content across multi-socket ring and mesh paths",
+      "Credit-starvation and forward-progress stress tools",
+      "PythonSV CHA/CCF TOR, owner, and credit-status inspection"
+    ],
+    "python_profiles": ["UPI_FABRIC", "MCA_RAS"],
+    "historical_tools_seen": ["sandstone", "hammer-unified", "Mixer"]
+  },
+  "UPI_FABRIC": {
+    "matches_owning_ip": ["UPI", "KTI", "NCU", "Fabric"],
+    "matches_mechanism": ["UPI", "KTI", "CRC", "Phy Drift", "link", "credit", "retry", "coherency"],
+    "description": "Socket-to-socket UPI/KTI fabric links, retry, credit, and failover domain",
+    "suggested_test_categories": [
+      "Multi-socket link degradation, retry, and failover stress",
+      "Cold/warm reset and port-disable sequencing across UPI links",
+      "PythonSV UPI/KTI link, CRC, retry, and credit inspection"
+    ],
+    "python_profiles": ["UPI_FABRIC", "MCA_RAS"],
+    "historical_tools_seen": ["sandstone", "burnin", "unclassified"]
+  },
+  "CORE_FRONTEND": {
+    "matches_owning_ip": ["Core", "FE", "BPU", "IFU", "DCU", "MLC", "DTLB", "MSE", "HAM"],
+    "matches_mechanism": ["MCE", "MCERR", "3-strike", "parity", "instruction", "frontend", "BPU", "hang", "segfault"],
+    "description": "CPU core front-end, branch prediction, instruction fetch, and core-cache domain",
+    "suggested_test_categories": [
+      "Instruction-fetch, branch-tree, APX/AMX, and core stress workloads",
+      "Hammer-unified and Mixer content targeting front-end and BPU paths",
+      "PythonSV MCA/RAS and core/CHA status inspection"
+    ],
+    "python_profiles": ["MCA_RAS"],
+    "historical_tools_seen": ["sandstone", "hammer-unified", "Mixer", "burnin"]
+  },
+  "MEMORY_IMC": {
+    "matches_owning_ip": ["IMC", "Memory", "DDR", "DIMM", "M2M"],
+    "matches_mechanism": ["memory", "ECC", "DIMM", "DDR", "poison", "retry", "parity", "TME"],
+    "description": "Memory controller, DIMM/channel training, ECC, retry, and memory poison domain",
+    "suggested_test_categories": [
+      "Memory bandwidth, ECC, patrol, and stressapptest content",
+      "DIMM/channel training and reset-cycle workloads",
+      "PythonSV IMC/DDR status plus EDAC and RAS inspection"
+    ],
+    "python_profiles": ["MEMORY_IMC", "MCA_RAS"],
+    "historical_tools_seen": ["sandstone", "stress-ng", "Xprod", "unclassified"]
+  },
+  "PCIE_CXL": {
+    "matches_owning_ip": ["PCIe", "PXP", "CXL", "IEH", "IIO"],
+    "matches_mechanism": ["PCIe", "CXL", "AER", "LTSSM", "poison", "endpoint", "rootport"],
+    "description": "PCIe/CXL I/O links, AER, LTSSM, endpoint, and poisoned-transaction domain",
+    "suggested_test_categories": [
+      "PCIe/CXL enumeration, link-training, AER, and endpoint stress",
+      "I/O concurrency and poisoned-completion validation",
+      "PythonSV PCIe/CXL inspection plus lspci and AER evidence"
+    ],
+    "python_profiles": ["PCIE_CXL", "MCA_RAS"],
+    "historical_tools_seen": ["sandstone", "Xprod", "unclassified"]
+  },
+  "BIOS_BOOT": {
+    "matches_owning_ip": ["BIOS", "IFWI", "Boot", "Firmware", "ConfigROM"],
+    "matches_mechanism": ["boot", "POST", "firmware", "assert", "hang", "reset", "MCHECK", "EWL", "RC_FATAL"],
+    "description": "BIOS/IFWI initialization, POST progress, firmware error, and boot-stage domain",
+    "suggested_test_categories": [
+      "Cold/warm/G3 reset and boot-cycle stress",
+      "BIOS POST, firmware-init, and configuration regression content",
+      "Serial BIOS decode, POST checkpoint review, and BMC SEL inspection"
+    ],
+    "python_profiles": ["MCA_RAS", "POWER_PUNIT"],
+    "historical_tools_seen": ["sandstone", "burnin", "ras-unified", "unclassified"]
+  },
+  "UNCLASSIFIED": {
+    "matches_owning_ip": [],
+    "matches_mechanism": [],
+    "description": "Failure area not yet catalogued; use broad evidence collection to identify the implicated subsystem",
+    "suggested_test_categories": [
+      "Broad platform stress content selected from the ticket's workload context",
+      "Generic MCA/RAS and boot-log inspection",
+      "Add the newly identified failure class to this domain mapping"
+    ],
+    "python_profiles": ["MCA_RAS"],
+    "historical_tools_seen": ["unclassified"]
+  }
+}

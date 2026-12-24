@@ -1,0 +1,208 @@
+{
+  "mode": "offline",
+  "hsdes_enabled": true,
+  "family": null,
+  "kb_recall": {
+    "confidence": "Medium",
+    "best_score": 0.496,
+    "matches": [
+      {
+        "id": 236,
+        "sig_key": "SIERRA FOREST||rca_benchmark_15013397254_bank_mcacod_socket_not_auto",
+        "family": "Sierra Forest",
+        "stepping": "",
+        "unit": "",
+        "signature_text": "rca benchmark 15013397254 bank mcacod socket not auto parsed needs manual annotation srf a0 po ras vis exercising sandstone poison error injection resulting rob timeout few cmt modules",
+        "key_terms": "rca benchmark 15013397254 bank mcacod socket not auto parsed needs manual annotation srf a0 po ras vis exercising sandstone poison error injection resulting rob timeout few cmt modules",
+        "similar_hsds": [],
+        "root_cause": "",
+        "root_cause_confidence": "hypothesis",
+        "debug_steps": [],
+        "resolution": "",
+        "source_hsd": "14019137156",
+        "confidence_tag": "Medium",
+        "provenance": {
+          "source": "HSDES",
+          "timestamp": "2026-09-11T19:11:09Z",
+          "confidence_tag": "Medium"
+        },
+        "created_at": "2026-09-11T06:29:41Z",
+        "updated_at": "2026-09-11T19:11:09Z",
+        "hits": 33,
+        "match_score": 0.496,
+        "matched_terms": [
+          "injection",
+          "ras"
+        ]
+      },
+      {
+        "id": 88,
+        "sig_key": "CLEARWATER FOREST||cluster_ctrls_cwf_ap_a2_cs17ca101ms0504_2s_node_hang",
+        "family": "Clearwater Forest",
+        "stepping": "",
+        "unit": "",
+        "signature_text": "cluster ctrls cwf_ap a2 cs17ca101ms0504 2s node hang mec error mcacod 0x134 desc cache errors drd l0 mscod 0x7 desc none during rep string fuzz fast poison sub test ras unified",
+        "key_terms": "cluster ctrls cwf_ap a2 cs17ca101ms0504 2s node hang mec error mcacod 0x134 desc cache errors drd l0 mscod 0x7 desc none during rep string fuzz fast poison sub test ras unified",
+        "similar_hsds": [],
+        "root_cause": "PythonSV Extraction Status: PythonSV logs not extracted due to unknown reason 287320] Memory failure: 0x155e78: Sending SIGBUS to rep-string-fuzz:536051 due to hardware memory corruption 2026-01-01T07:37:43",
+        "root_cause_confidence": "hypothesis",
+        "debug_steps": [],
+        "resolution": "Dec 31 23:37:04 mcelog: Uncorrected DIMM memory error count exceeded threshold: 163 in 24h 2026-01-01T07:37:04 Dec 31 23:37:54 mcelog: Uncorrected DIMM memory error count exceeded threshold: 166 in 24h 2026-01-01T07:37:55",
+        "source_hsd": "14026720264",
+        "confidence_tag": "Medium",
+        "provenance": {
+          "source": "HSDES",
+          "timestamp": "2026-07-17T10:13:51Z",
+          "confidence_tag": "Medium"
+        },
+        "created_at": "2026-07-17T10:13:51Z",
+        "updated_at": "2026-07-17T10:13:51Z",
+        "hits": 0,
+        "match_score": 0.418,
+        "matched_terms": [
+          "unified",
+          "ras"
+        ]
+      },
+      {
+        "id": 89,
+        "sig_key": "CLEARWATER FOREST||cluster_ctrls_cwf_ap_b0_fl31ca102es0201_1s_evqs_node",
+        "family": "Clearwater Forest",
+        "stepping": "",
+        "unit": "",
+        "signature_text": "cluster ctrls cwf_ap b0 fl31ca102es0201 1s evqs node hang cpu error occurred ierr cpu cpu error occurred cpu early error h_cpu0_mon_fail_lvc1_n asserted during ras unified",
+        "key_terms": "cluster ctrls cwf_ap b0 fl31ca102es0201 1s evqs node hang cpu error occurred ierr cpu cpu error occurred cpu early error h_cpu0_mon_fail_lvc1_n asserted during ras unified",
+        "similar_hsds": [],
+        "root_cause": "PythonSV Extraction Status: PythonSV logs not extracted due to unknown reason Issue Reproduced again and collected MC Dump and FIVR Logs and found that all CORE FIVRs status is RED due to \"pwm_clk\" is set",
+        "root_cause_confidence": "hypothesis",
+        "debug_steps": [],
+        "resolution": "cannot_reproduce",
+        "source_hsd": "14026722830",
+        "confidence_tag": "Medium",
+        "provenance": {
+          "source": "HSDES",
+          "timestamp": "2026-07-17T10:13:52Z",
+          "confidence_tag": "Medium"
+        },
+        "created_at": "2026-07-17T10:13:52Z",
+        "updated_at": "2026-07-17T10:13:52Z",
+        "hits": 0,
+        "match_score": 0.418,
+        "matched_terms": [
+          "unified",
+          "ras"
+        ]
+      },
+      {
+        "id": 103,
+        "sig_key": "GRANITE RAPIDS||hung_cluster_flex_gnr_sp_b3_fl31ca102hs0506_2s_uplr5",
+        "family": "Granite Rapids",
+        "stepping": "",
+        "unit": "",
+        "signature_text": "hung cluster flex gnr_sp b3 fl31ca102hs0506 2s uplr5 main1 node hung dcu data ms load hitting poisoned data mlc kernel panic not syncing fatal local machine check rip 10 copy_page 0xb 0x20 during ras unified",
+        "key_terms": "hung cluster flex gnr_sp b3 fl31ca102hs0506 2s uplr5 main1 node hung dcu data ms load hitting poisoned data mlc kernel panic not syncing fatal local machine check rip 10 copy_page 0xb 0x20 during ras unified",
+        "similar_hsds": [],
+        "root_cause": "PythonSV Extraction Status: PythonSV logs not extracted due to [timeout]fl31ca102hs0506 fails to initiate PythonSV reason",
+        "root_cause_confidence": "hypothesis",
+        "debug_steps": [],
+        "resolution": "042046] mce: Uncorrected hardware memory error in user-access at 6c5824b680",
+        "source_hsd": "14028098990",
+        "confidence_tag": "Medium",
+        "provenance": {
+          "source": "HSDES",
+          "timestamp": "2026-07-20T06:57:19Z",
+          "confidence_tag": "Medium"
+        },
+        "created_at": "2026-07-20T06:57:19Z",
+        "updated_at": "2026-07-20T06:57:19Z",
+        "hits": 0,
+        "match_score": 0.418,
+        "matched_terms": [
+          "unified",
+          "ras"
+        ]
+      },
+      {
+        "id": 106,
+        "sig_key": "GRANITE RAPIDS||system_hung_cluster_flex_gnr_ap_b3_fl31ca103es0304_2s",
+        "family": "Granite Rapids",
+        "stepping": "",
+        "unit": "",
+        "signature_text": "system hung cluster flex gnr_ap b3 fl31ca103es0304 2s uplr5 node hung boot_progress entering_ssp during killer pod after ras unified",
+        "key_terms": "system hung cluster flex gnr_ap b3 fl31ca103es0304 2s uplr5 node hung boot_progress entering_ssp during killer pod after ras unified",
+        "similar_hsds": [],
+        "root_cause": "After set the CPU straps issue is not seen closing as no repro",
+        "root_cause_confidence": "confirmed",
+        "debug_steps": [],
+        "resolution": "After set the CPU straps issue is not seen closing as no repro",
+        "source_hsd": "14028098991",
+        "confidence_tag": "Medium",
+        "provenance": {
+          "source": "HSDES",
+          "timestamp": "2026-07-21T06:54:41Z",
+          "confidence_tag": "Medium"
+        },
+        "created_at": "2026-07-21T06:25:56Z",
+        "updated_at": "2026-07-21T06:54:41Z",
+        "hits": 2,
+        "match_score": 0.418,
+        "matched_terms": [
+          "unified",
+          "ras"
+        ]
+      }
+    ]
+  },
+  "target": {
+    "id": "16031736237",
+    "error": "Did not get exactly one Negotiate challenge from server."
+  },
+  "similar": [],
+  "attachments": [],
+  "attachments_fetched": 0,
+  "attachment_files": [],
+  "log_findings": null,
+  "comment_findings": null,
+  "reference_hsds_used": [],
+  "history_mode": true,
+  "transferred_sync": null,
+  "mcp_sources": [],
+  "sources": [
+    {
+      "name": "Self-learning Knowledge Base",
+      "kind": "Knowledge Base",
+      "detail": "5 prior case(s) matched (confidence: Medium); root cause and resolution reused where applicable.",
+      "ref": "kb/hsd_kb.sqlite"
+    }
+  ],
+  "axon_records": [],
+  "suggested_repro": {
+    "domain_key": "UNCLASSIFIED",
+    "domain_description": "Failure area not yet catalogued; use broad evidence collection to identify the implicated subsystem",
+    "suggested_test_categories": [
+      "Broad platform stress content selected from the ticket's workload context",
+      "Generic MCA/RAS and boot-log inspection",
+      "Add the newly identified failure class to this domain mapping"
+    ],
+    "python_profiles": [
+      "MCA_RAS"
+    ],
+    "ssh_commands": [
+      "mcelog --client"
+    ],
+    "historical_tools_seen": [
+      "unclassified"
+    ],
+    "domain_message": "Domain not yet catalogued -- add this failure class to domain_test_mapping.json",
+    "match_score": 0,
+    "historical": {
+      "match_type": "NO_MATCH",
+      "message": "No sufficiently similar historical case found in the Golden Corpus",
+      "results": []
+    }
+  },
+  "kb_action": {
+    "action": "created",
+    "sig_key": "||ras_unified_injection_cross_run_validation"
+  }
+}

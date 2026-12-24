@@ -1,0 +1,76 @@
+{
+  "GNR": {
+    "official_name": "Granite Rapids",
+    "codenames": ["Birch Stream"],
+    "aliases": [
+      "Granite Rapids Server",
+      "Granite Rapids",
+      "GNR_AP",
+      "GNR_SP",
+      "GNR-AP",
+      "GNR-SP",
+      "GNR AP",
+      "GNR SP",
+      "GNRSP",
+      "GNRD",
+      "Board.GNR.RVP",
+      "GNR",
+      "Granite Rapids-AP-UCC-X1",
+      "Granite Rapids-AP-UCC-X3",
+      "Granite Rapids-SP-HCC",
+      "Granite Rapids-SP-LCC",
+      "Granite Rapids-SP-XCC",
+      "Birch Stream Platform"
+    ],
+    "cluster": "CtrlS1"
+  },
+  "SRF": {
+    "official_name": "Sierra Forest",
+    "codenames": [],
+    "aliases": [
+      "Sierra Forest",
+      "SRF_AP",
+      "SRF_SP",
+      "SRF AP",
+      "SRF SP",
+      "Sierra Forest AP XDCC",
+      "Sierra Forest SP LCC",
+      "SRF",
+      "Birch Stream Platform SRF AP",
+      "Birch Stream Platform SRF SP"
+    ],
+    "cluster": "CtrlS1"
+  },
+  "CWF": {
+    "official_name": "Clearwater Forest",
+    "codenames": [],
+    "aliases": [
+      "Clearwater Forest",
+      "CWF_AP",
+      "CWF-AP",
+      "CWF AP",
+      "CTRLS CWF_AP",
+      "Clearwater Forest-AP-XDCC",
+      "CWF"
+    ],
+    "cluster": "cwf"
+  },
+  "DMR": {
+    "official_name": "Diamond Rapids",
+    "codenames": [],
+    "aliases": ["Diamond Rapids", "DMR"],
+    "cluster": null
+  },
+  "COR": {
+    "official_name": "Coral Rapids",
+    "codenames": [],
+    "aliases": ["Coral Rapids", "COR"],
+    "cluster": null
+  },
+  "SPR": {
+    "official_name": "Sapphire Rapids",
+    "codenames": ["Eagle Stream"],
+    "aliases": ["Sapphire Rapids", "Sapphire Rapids Processor", "SPR_SP", "SPR SP", "SPR-SP", "SPR", "EGS"],
+    "cluster": null
+  }
+}
